@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-12-24T10:00:00+07:00",
+  "items": [
+    {
+      "id": "ntf-example-tinh-bien",
+      "title": "Bảo trì lưới điện Tịnh Biên",
+      "body": "Dự kiến bảo trì ngày 26/12. Mở Tra cứu để xem khung giờ chi tiết.",
+      "targetUnits": ["Tịnh Biên"],
+      "audience": "all",
+      "priority": "normal",
+      "scheduledAt": "2026-12-25T08:00:00+07:00",
+      "deepLink": "/search",
+      "status": "scheduled"
+    },
+    {
+      "id": "ntf-example-all",
+      "title": "Nhắc theo dõi lịch cúp tuần này",
+      "body": "Kiểm tra Địa điểm yêu thích để nhận cảnh báo theo Điện lực của bạn.",
+      "targetUnits": [],
+      "audience": "free",
+      "priority": "low",
+      "scheduledAt": "2026-12-26T07:30:00+07:00",
+      "deepLink": "/",
+      "status": "draft"
+    }
+  ]
+}

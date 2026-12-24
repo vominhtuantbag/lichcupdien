@@ -1,8 +1,9 @@
 /**
  * Thông báo đẩy + lịch sử cục bộ.
- * - Native: expo-notifications (xin quyền, nhận push, badge)
- * - Web: Notification API nếu trình duyệt hỗ trợ; không thì chỉ lưu in-app
- * Lịch sử luôn lưu AsyncStorage; nếu có EXPO_PUBLIC_NOTIFICATIONS_API_URL thì đồng bộ thêm.
+ * - Native: expo-notifications (xin quyền, nhận push, badge, local khi có mục mới)
+ * - Web: hiện trong danh sách chuông; Notification API nếu trình duyệt hỗ trợ
+ * Ưu tiên snapshot GitHub `EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL`, cache theo `updatedAt`.
+ * Lọc `targetUnits` theo Địa điểm yêu thích và `audience` theo gói (mặc định free).
  */
 import Constants from 'expo-constants';
 import * as Device from 'expo-device';
@@ -10,9 +11,18 @@ import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 
 import { Env } from '@/config/env';
-import { fetchJson } from '@/services/cache';
+import { visibleFavoriteLocations } from '@/config/favorites';
+import { fetchJson, readCacheAllowStale, writeCache } from '@/services/cache';
 import { StorageKeys, storageGetJson, storageSetJson } from '@/services/storage';
-import type { AppNotification } from '@/types';
+import type { AppNotification, Facility } from '@/types';
+import type {
+  NotificationSnapshotFile,
+  ScheduledNotification,
+  UserPlan,
+} from '@/types/notification';
+import { unitKeysMatch } from '@/utils/normalize';
+
+const SNAPSHOT_CACHE_KEY = 'notifications:snapshot:v1';
 
 const SEED_NOTIFICATIONS: AppNotification[] = [
   {
@@ -44,7 +54,214 @@ if (Platform.OS !== 'web') {
   });
 }
 
-export async function loadNotificationHistory(): Promise<AppNotification[]> {
+function uniqueIds(ids: string[]): string[] {
+  return [...new Set(ids.filter(Boolean))];
+}
+
+async function loadIdList(key: string): Promise<string[]> {
+  const stored = await storageGetJson<string[]>(key);
+  return Array.isArray(stored) ? uniqueIds(stored) : [];
+}
+
+async function saveIdList(key: string, ids: string[]): Promise<void> {
+  await storageSetJson(key, uniqueIds(ids));
+}
+
+export async function loadUserPlan(): Promise<UserPlan> {
+  const stored = await storageGetJson<UserPlan>(StorageKeys.userPlan);
+  return stored === 'vip' ? 'vip' : 'free';
+}
+
+function isScheduledNotification(value: unknown): value is ScheduledNotification {
+  if (!value || typeof value !== 'object') return false;
+  const item = value as ScheduledNotification;
+  return (
+    typeof item.id === 'string' &&
+    typeof item.title === 'string' &&
+    typeof item.body === 'string' &&
+    Array.isArray(item.targetUnits) &&
+    (item.audience === 'all' || item.audience === 'free' || item.audience === 'vip') &&
+    (item.priority === 'low' || item.priority === 'normal' || item.priority === 'urgent') &&
+    typeof item.scheduledAt === 'string' &&
+    typeof item.deepLink === 'string' &&
+    (item.status === 'draft' || item.status === 'scheduled' || item.status === 'sent')
+  );
+}
+
+function parseSnapshotPayload(payload: unknown): NotificationSnapshotFile | null {
+  if (!payload || typeof payload !== 'object') return null;
+  const raw = payload as NotificationSnapshotFile;
+  if (raw.ok === false) return null;
+  if (typeof raw.updatedAt !== 'string' || !Array.isArray(raw.items)) return null;
+  return {
+    ok: raw.ok,
+    source: raw.source,
+    updatedAt: raw.updatedAt,
+    count: raw.items.length,
+    items: raw.items.filter(isScheduledNotification),
+  };
+}
+
+function isDue(item: ScheduledNotification, now = Date.now()): boolean {
+  const at = Date.parse(item.scheduledAt);
+  return Number.isFinite(at) && at <= now;
+}
+
+function matchesAudience(item: ScheduledNotification, plan: UserPlan): boolean {
+  if (item.audience === 'all') return true;
+  return item.audience === plan;
+}
+
+function facilityMatchesTarget(facility: Facility, target: string): boolean {
+  return (
+    unitKeysMatch(target, facility.unitName) ||
+    unitKeysMatch(target, facility.companyName) ||
+    unitKeysMatch(target, facility.ward) ||
+    unitKeysMatch(target, facility.district) ||
+    unitKeysMatch(target, facility.city)
+  );
+}
+
+function matchesTargetUnits(item: ScheduledNotification, facilities: Facility[]): boolean {
+  if (!item.targetUnits.length) return true;
+  const visible = visibleFavoriteLocations(facilities);
+  if (!visible.length) return false;
+  return item.targetUnits.some((target) => visible.some((facility) => facilityMatchesTarget(facility, target)));
+}
+
+function toAppNotification(item: ScheduledNotification, readIds: Set<string>): AppNotification {
+  return {
+    id: item.id,
+    title: item.title,
+    body: item.body,
+    createdAt: item.sentAt || item.scheduledAt,
+    read: readIds.has(item.id),
+    type: 'system',
+    deepLink: item.deepLink || undefined,
+    priority: item.priority,
+  };
+}
+
+function dedupeById(items: AppNotification[]): AppNotification[] {
+  const seen = new Set<string>();
+  const next: AppNotification[] = [];
+  for (const item of items) {
+    if (seen.has(item.id)) continue;
+    seen.add(item.id);
+    next.push(item);
+  }
+  return next;
+}
+
+async function loadNotificationSnapshot(force = false): Promise<NotificationSnapshotFile | null> {
+  const cached = await readCacheAllowStale<NotificationSnapshotFile>(SNAPSHOT_CACHE_KEY);
+  const cachedOk = cached?.data && typeof cached.data.updatedAt === 'string' ? cached.data : null;
+
+  if (!force && cachedOk && cached && !cached.expired) {
+    return cachedOk;
+  }
+
+  try {
+    const url = Env.notificationsSnapshotUrl;
+    const bust = `${url}${url.includes('?') ? '&' : '?'}t=${Date.now()}`;
+    const payload = await fetchJson<unknown>(bust);
+    const parsed = parseSnapshotPayload(payload);
+    if (!parsed) {
+      return cachedOk;
+    }
+    if (cachedOk && cachedOk.updatedAt === parsed.updatedAt) {
+      await writeCache(SNAPSHOT_CACHE_KEY, cachedOk, Env.notificationsCacheTtlMs);
+      return cachedOk;
+    }
+    await writeCache(SNAPSHOT_CACHE_KEY, parsed, Env.notificationsCacheTtlMs);
+    return parsed;
+  } catch {
+    return cachedOk;
+  }
+}
+
+async function syncNativeBadge(count: number): Promise<void> {
+  if (Platform.OS === 'web') return;
+  try {
+    await Notifications.setBadgeCountAsync(count);
+  } catch {
+    // badge không hỗ trợ
+  }
+}
+
+async function presentIncoming(items: AppNotification[]): Promise<void> {
+  const presented = await storageGetJson<string[]>(StorageKeys.notificationPresentedIds);
+  const currentIds = items.map((item) => item.id);
+
+  if (!Array.isArray(presented)) {
+    await saveIdList(StorageKeys.notificationPresentedIds, currentIds);
+    return;
+  }
+
+  const known = new Set(presented);
+  const fresh = items.filter((item) => !item.read && !known.has(item.id));
+  await saveIdList(StorageKeys.notificationPresentedIds, [...presented, ...currentIds]);
+  if (!fresh.length) return;
+
+  for (const item of fresh) {
+    if (Platform.OS === 'web') {
+      try {
+        if (typeof window !== 'undefined' && 'Notification' in window && window.Notification.permission === 'granted') {
+          new window.Notification(item.title, { body: item.body });
+        }
+      } catch {
+        // Web chỉ cần hiện trong danh sách chuông
+      }
+      continue;
+    }
+
+    try {
+      await Notifications.scheduleNotificationAsync({
+        content: {
+          title: item.title,
+          body: item.body,
+          data: { url: item.deepLink || '/notifications' },
+        },
+        trigger: null,
+      });
+    } catch {
+      // quyền hoặc nền tảng không hỗ trợ local notification
+    }
+  }
+}
+
+function filterSnapshotItems(
+  snapshot: NotificationSnapshotFile,
+  facilities: Facility[],
+  plan: UserPlan,
+  readIds: Set<string>,
+): AppNotification[] {
+  const mapped = snapshot.items
+    .filter((item) => item.status === 'sent' || item.status === 'scheduled')
+    .filter((item) => isDue(item))
+    .filter((item) => matchesAudience(item, plan))
+    .filter((item) => matchesTargetUnits(item, facilities))
+    .map((item) => toAppNotification(item, readIds))
+    .sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt));
+  return dedupeById(mapped);
+}
+
+export async function loadNotificationHistory(
+  facilities: Facility[] = [],
+  force = false,
+): Promise<AppNotification[]> {
+  const readIds = new Set(await loadIdList(StorageKeys.notificationReadIds));
+  const plan = await loadUserPlan();
+
+  if (Env.notificationsSnapshotUrl) {
+    const snapshot = await loadNotificationSnapshot(force);
+    const items = snapshot ? filterSnapshotItems(snapshot, facilities, plan, readIds) : [];
+    await presentIncoming(items);
+    await saveNotificationHistory(items);
+    await syncNativeBadge(unreadCount(items));
+    return items;
+  }
+
   const local = (await storageGetJson<AppNotification[]>(StorageKeys.notifications)) ?? [];
 
   if (Env.notificationsApiUrl) {
@@ -54,8 +271,12 @@ export async function loadNotificationHistory(): Promise<AppNotification[]> {
       );
       const items = Array.isArray(remote) ? remote : remote.items ?? [];
       if (items.length) {
-        await storageSetJson(StorageKeys.notifications, items);
-        return items;
+        const merged = dedupeById(
+          items.map((item) => ({ ...item, read: item.read || readIds.has(item.id) })),
+        );
+        await storageSetJson(StorageKeys.notifications, merged);
+        await syncNativeBadge(unreadCount(merged));
+        return merged;
       }
     } catch {
       // giữ local
@@ -66,7 +287,7 @@ export async function loadNotificationHistory(): Promise<AppNotification[]> {
     await storageSetJson(StorageKeys.notifications, SEED_NOTIFICATIONS);
     return SEED_NOTIFICATIONS;
   }
-  return local;
+  return local.map((item) => ({ ...item, read: item.read || readIds.has(item.id) }));
 }
 
 export async function saveNotificationHistory(items: AppNotification[]): Promise<void> {
@@ -75,14 +296,13 @@ export async function saveNotificationHistory(items: AppNotification[]): Promise
 
 export async function markAllNotificationsRead(items: AppNotification[]): Promise<AppNotification[]> {
   const next = items.map((item) => ({ ...item, read: true }));
+  const readIds = await loadIdList(StorageKeys.notificationReadIds);
+  await saveIdList(
+    StorageKeys.notificationReadIds,
+    [...readIds, ...items.map((item) => item.id)],
+  );
   await saveNotificationHistory(next);
-  if (Platform.OS !== 'web') {
-    try {
-      await Notifications.setBadgeCountAsync(0);
-    } catch {
-      // badge không hỗ trợ
-    }
-  }
+  await syncNativeBadge(0);
   return next;
 }
 
@@ -144,4 +364,10 @@ export async function registerForPushNotifications(): Promise<string | null> {
 
 export function unreadCount(items: AppNotification[]): number {
   return items.filter((item) => !item.read).length;
+}
+
+export function notificationDeepLink(data: unknown): string | null {
+  if (!data || typeof data !== 'object') return null;
+  const url = (data as { url?: unknown }).url;
+  return typeof url === 'string' && url.startsWith('/') ? url : null;
 }

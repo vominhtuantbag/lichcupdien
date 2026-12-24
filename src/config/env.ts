@@ -70,5 +70,12 @@ export const Env = {
   useMockOutages: toBool(process.env.EXPO_PUBLIC_USE_MOCK_OUTAGES, false),
 
   notificationsApiUrl: publicUrl(process.env.EXPO_PUBLIC_NOTIFICATIONS_API_URL),
+  /** JSON thông báo đã gửi trên GitHub (nhánh data). Cập nhật file không cần redeploy Vercel. */
+  notificationsSnapshotUrl: publicUrl(process.env.EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL),
+  notificationsCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_NOTIFICATIONS_CACHE_TTL_MS, 5 * 60 * 1000),
   easProjectId: trim(process.env.EXPO_PUBLIC_EAS_PROJECT_ID),
+
+  /** Supabase public — chỉ anon key. Service role chỉ dùng trên GitHub Actions. */
+  supabaseUrl: publicUrl(process.env.EXPO_PUBLIC_SUPABASE_URL),
+  supabaseAnonKey: trim(process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY),
 } as const;

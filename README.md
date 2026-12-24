@@ -54,7 +54,9 @@ src/
   types/
   store/
 server/                # Proxy Node (EVNSPC, ngày lễ) — deploy HTTPS riêng
+admin/                 # Công cụ nội bộ lên lịch thông báo (không gắn menu user)
 public/banners.example.json
+public/notifications-queue.example.json
 vercel.json            # Build Expo Web SPA trên Vercel
 ```
 
@@ -82,13 +84,17 @@ Xem đầy đủ trong [`.env.example`](./.env.example).
 | `EXPO_PUBLIC_BANNER_AUTO_SCROLL` | Tự cuộn carousel |
 | `EXPO_PUBLIC_WEATHER_CACHE_TTL_MS` | Cache thời tiết client (mặc định 30 phút) |
 | `EXPO_PUBLIC_NOTIFICATIONS_API_URL` | API lịch sử / đăng ký push |
+| `EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL` | `https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/notifications-latest.json`. Đổi file không cần redeploy Vercel. |
 | `EXPO_PUBLIC_EAS_PROJECT_ID` | EAS project id |
+| `EXPO_PUBLIC_SUPABASE_URL` | URL project Supabase để app đăng ký Expo Push Token |
+| `EXPO_PUBLIC_SUPABASE_ANON_KEY` | Anon key công khai. Không đưa service role lên Vercel. |
 
 ### Chỉ đặt trên máy chạy proxy (không đưa lên Vercel client)
 
 | Biến | Ý nghĩa |
 | --- | --- |
 | `GOOGLE_CALENDAR_API_KEY` | Key server cho `server/holidays-proxy.mjs` (không bắt buộc; thiếu key thì proxy đọc ICS công khai) |
+| `SUPABASE_URL` / `SUPABASE_SERVICE_ROLE_KEY` / `EXPO_ACCESS_TOKEN` | GitHub Actions secrets để đọc token và gửi Expo Push |
 
 Khi build production, `src/config/env.ts` loại URL `localhost`, `127.0.0.1` và `http://` để bản Vercel không gọi máy local.
 
@@ -133,6 +139,8 @@ Khi URL trống hoặc lỗi mạng, app dùng `src/config/defaultBanners.ts` v�
 - **Lịch vạn niên:** âm lịch, Can Chi, giờ hoàng đạo tính offline. Không scrape 24h.
 - **Ngày lễ:** proxy Google Calendar, hoặc API key nếu có; thiếu key/proxy thì dùng danh sách offline.
 - **EVNSPC:** ưu tiên snapshot `EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL` (GitHub nhánh `data` / Release), lọc `company` + `unit` trên client. Không có snapshot thì dùng proxy. App không gọi `cskh.evnspc.vn` từ trình duyệt để lấy lịch cúp. Workflow `.github/workflows/sync-outages.yml` cập nhật `outages-latest.json` lúc 00:00 giờ Việt Nam.
+- **Thông báo Admin:** tạo hàng đợi bằng [`admin/notifications-scheduler.html`](./admin/notifications-scheduler.html) (hoặc `/admin-notifications`, chỉ nội bộ), upload `notifications-queue.json` lên nhánh `data`. Workflow `.github/workflows/dispatch-notifications.yml` chạy mỗi 30 phút, xuất `notifications-latest.json` và đánh dấu `sent`. App đọc `EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL`, lọc theo Địa điểm yêu thích, hiện trong chuông Trang chủ.
+- **Cảnh báo tự động:** `sync-outages.yml` lúc 00:00 VN so sánh lịch cúp theo `company` + `unit`, ghi `outage-alerts-queue.json`. `dispatch-scheduled.yml` lúc 06:00 VN gom cảnh báo cúp trong ngày, lúc 19:00 VN kiểm tra dự báo ngày mai (`>= 36°C` / `<= 20°C`), hợp nhất vào `notifications-latest.json` và giữ tin thủ công `sent`/`sentAt`. Push chỉ gửi khi có secrets Supabase + `EXPO_ACCESS_TOKEN`. Người dùng bật/tắt 4 kênh `outage` / `weather` / `tips` / `promo` và đổi ngưỡng nhiệt độ trong Cá nhân → Cài đặt thông báo.
 
 Khi mất mạng, app hiện cache gần nhất hoặc thông báo trạng thái, không dùng số liệu giả (trừ khi `EXPO_PUBLIC_USE_MOCK_OUTAGES=true` lúc dev).
 

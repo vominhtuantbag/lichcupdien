@@ -1,0 +1,101 @@
+name: Dispatch scheduled auto alerts
+
+on:
+  schedule:
+    # 23:00 UTC = 06:00 giờ Việt Nam — cảnh báo cúp điện trong ngày
+    - cron: '0 23 * * *'
+    # 12:00 UTC = 19:00 giờ Việt Nam — cảnh báo nhiệt độ ngày mai
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'outage | weather | auto | both'
+        required: false
+        default: 'both'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dispatch-scheduled
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch data branch files
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/data"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git show origin/data:outages-latest.json > "$RUNNER_TEMP/data/outages-latest.json" || true
+            git show origin/data:notifications-latest.json > "$RUNNER_TEMP/data/notifications-latest.json" || true
+            git show origin/data:notifications-queue.json > "$RUNNER_TEMP/data/notifications-queue.json" || true
+            git show origin/data:outage-alerts-queue.json > "$RUNNER_TEMP/data/outage-alerts-queue.json" || true
+          else
+            echo "Chưa có nhánh data."
+          fi
+
+      - name: Build and merge auto alerts
+        env:
+          EXPO_ACCESS_TOKEN: ${{ secrets.EXPO_ACCESS_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          set -euo pipefail
+          MODE="${{ github.event.inputs.mode || 'auto' }}"
+          node server/notifications/dispatch-scheduled.mjs --mode "$MODE" --data-dir "$RUNNER_TEMP/data"
+
+      - name: Publish to data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ ! -s "$RUNNER_TEMP/data/notifications-latest.json" ]; then
+            echo "Không có notifications-latest.json, bỏ qua push."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git checkout -B data origin/data
+          else
+            git checkout --orphan data
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+
+          cp "$RUNNER_TEMP/data/notifications-latest.json" notifications-latest.json
+          if [ -s "$RUNNER_TEMP/data/outage-alerts-queue.json" ]; then
+            cp "$RUNNER_TEMP/data/outage-alerts-queue.json" outage-alerts-queue.json
+          fi
+          if [ -s "$RUNNER_TEMP/data/notifications-queue.json" ]; then
+            cp "$RUNNER_TEMP/data/notifications-queue.json" notifications-queue.json
+          fi
+          if [ -s "$RUNNER_TEMP/data/outages-latest.json" ]; then
+            cp "$RUNNER_TEMP/data/outages-latest.json" outages-latest.json
+          fi
+
+          git add notifications-latest.json
+          if [ -f outage-alerts-queue.json ]; then git add outage-alerts-queue.json; fi
+          if [ -f notifications-queue.json ]; then git add notifications-queue.json; fi
+          if [ -f outages-latest.json ]; then git add outages-latest.json; fi
+
+          if git diff --cached --quiet; then
+            echo "Feed không đổi, bỏ qua commit."
+          else
+            git commit -m "Dispatch scheduled auto alerts"
+            git push origin data
+          fi

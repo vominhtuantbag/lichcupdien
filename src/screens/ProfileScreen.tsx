@@ -1,10 +1,16 @@
 import { router } from 'expo-router';
-import { Pressable, StyleSheet, Switch, View } from 'react-native';
+import { useRef } from 'react';
+import { Pressable, ScrollView, StyleSheet, Switch, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/AppText';
 import { Colors, Layout, Radius, Spacing } from '@/config/theme';
 import { Env } from '@/config/env';
+import {
+  NOTIFICATION_CHANNELS,
+  NOTIFICATION_CHANNEL_LABELS,
+  type NotificationChannel,
+} from '@/config/notificationSettings';
 import { useTabBarInset } from '@/hooks/useTabBarInset';
 import { StorageKeys, storageSetJson } from '@/services/storage';
 import { useAppStore } from '@/store/appStore';
@@ -13,14 +19,31 @@ export function ProfileScreen() {
   const location = useAppStore((s) => s.location);
   const facilities = useAppStore((s) => s.facilities);
   const bannerAutoScroll = useAppStore((s) => s.bannerAutoScroll);
+  const notificationSettings = useAppStore((s) => s.notificationSettings);
+  const updateNotificationSettings = useAppStore((s) => s.updateNotificationSettings);
   const setLocationPickerVisible = useAppStore((s) => s.setLocationPickerVisible);
   const tabInset = useTabBarInset();
 
   const defaultFacility = facilities.find((item) => item.isDefault);
+  const hotDraft = useRef(String(notificationSettings.hotThresholdC));
+  const coldDraft = useRef(String(notificationSettings.coldThresholdC));
+
+  const setChannel = (channel: NotificationChannel, value: boolean) => {
+    void updateNotificationSettings({
+      ...notificationSettings,
+      channels: { ...notificationSettings.channels, [channel]: value },
+    });
+  };
+
+  const setThreshold = (key: 'hotThresholdC' | 'coldThresholdC', raw: string) => {
+    const parsed = Number(raw.replace(',', '.'));
+    if (!Number.isFinite(parsed)) return;
+    void updateNotificationSettings({ ...notificationSettings, [key]: parsed });
+  };
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
-      <View style={[styles.phone, { paddingBottom: tabInset }]}>
+      <ScrollView contentContainerStyle={[styles.phone, { paddingBottom: tabInset }]}>
         <AppText size={20} weight="800" color={Colors.primary}>
           Cá nhân
         </AppText>
@@ -72,6 +95,64 @@ export function ProfileScreen() {
         </View>
 
         <View style={styles.card}>
+          <AppText weight="800" color={Colors.primary}>
+            Cài đặt thông báo
+          </AppText>
+          {NOTIFICATION_CHANNELS.map((channel) => (
+            <View key={channel} style={styles.row}>
+              <View style={{ flex: 1 }}>
+                <AppText weight="600">{NOTIFICATION_CHANNEL_LABELS[channel]}</AppText>
+                <AppText size={12} color={Colors.textSecondary}>
+                  Kênh {channel}
+                </AppText>
+              </View>
+              <Switch
+                value={notificationSettings.channels[channel]}
+                onValueChange={(value) => setChannel(channel, value)}
+                trackColor={{ true: Colors.primary }}
+              />
+            </View>
+          ))}
+          <View style={styles.thresholdRow}>
+            <View style={styles.thresholdField}>
+              <AppText size={12} color={Colors.textSecondary}>
+                Ngưỡng nóng (°C)
+              </AppText>
+              <TextInput
+                defaultValue={String(notificationSettings.hotThresholdC)}
+                keyboardType="numeric"
+                onChangeText={(value) => {
+                  hotDraft.current = value;
+                }}
+                onBlur={() => setThreshold('hotThresholdC', hotDraft.current)}
+                onSubmitEditing={(event) => setThreshold('hotThresholdC', event.nativeEvent.text || hotDraft.current)}
+                style={styles.input}
+                accessibilityLabel="Ngưỡng nhiệt độ nóng"
+              />
+            </View>
+            <View style={styles.thresholdField}>
+              <AppText size={12} color={Colors.textSecondary}>
+                Ngưỡng lạnh (°C)
+              </AppText>
+              <TextInput
+                defaultValue={String(notificationSettings.coldThresholdC)}
+                keyboardType="numeric"
+                onChangeText={(value) => {
+                  coldDraft.current = value;
+                }}
+                onBlur={() => setThreshold('coldThresholdC', coldDraft.current)}
+                onSubmitEditing={(event) => setThreshold('coldThresholdC', event.nativeEvent.text || coldDraft.current)}
+                style={styles.input}
+                accessibilityLabel="Ngưỡng nhiệt độ lạnh"
+              />
+            </View>
+          </View>
+          <AppText size={12} color={Colors.textSecondary}>
+            Mặc định: nóng từ {36}°C, lạnh từ {20}°C. Có thể đổi theo nhu cầu.
+          </AppText>
+        </View>
+
+        <View style={styles.card}>
           <AppText weight="600">Cấu hình dữ liệu từ xa</AppText>
           <AppText size={12} color={Colors.textSecondary}>
             Banner: {Env.bannerJsonUrl ? 'đã cấu hình' : 'dùng mặc định'}
@@ -83,14 +164,14 @@ export function ProfileScreen() {
             EVNSPC: {Env.evnspcProxyUrl ? 'proxy' : 'dữ liệu mẫu'}
           </AppText>
         </View>
-      </View>
+      </ScrollView>
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: Colors.background },
-  phone: { flex: 1, width: '100%', maxWidth: Layout.maxContentWidth, alignSelf: 'center', padding: Spacing.lg, gap: 12 },
+  phone: { width: '100%', maxWidth: Layout.maxContentWidth, alignSelf: 'center', padding: Spacing.lg, gap: 12 },
   card: {
     backgroundColor: Colors.surface,
     borderRadius: Radius.md,
@@ -100,5 +181,23 @@ const styles = StyleSheet.create({
   row: {
     flexDirection: 'row',
     alignItems: 'center',
+  },
+  thresholdRow: {
+    flexDirection: 'row',
+    gap: 12,
+    marginTop: 4,
+  },
+  thresholdField: {
+    flex: 1,
+    gap: 4,
+  },
+  input: {
+    borderWidth: 1,
+    borderColor: Colors.border,
+    borderRadius: Radius.sm,
+    paddingHorizontal: 10,
+    paddingVertical: 8,
+    color: Colors.text,
+    backgroundColor: Colors.surfaceMuted,
   },
 });

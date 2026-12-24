@@ -2,6 +2,11 @@ import { create } from 'zustand';
 
 import { DEFAULT_FACILITIES } from '@/config/defaultFacilities';
 import { Env } from '@/config/env';
+import { MAX_FAVORITE_LOCATIONS, visibleFavoriteLocations } from '@/config/favorites';
+import {
+  DEFAULT_NOTIFICATION_SETTINGS,
+  type NotificationSettings,
+} from '@/config/notificationSettings';
 import { getBanners } from '@/services/bannerService';
 import { getCalendarInfo, getHolidaysInMonth, getOfflineCalendar } from '@/services/calendarService';
 import {
@@ -20,11 +25,17 @@ import {
   requestLocationPermission,
 } from '@/services/locationService';
 import {
+  filterNotificationsBySettings,
+  loadNotificationSettings,
+  saveNotificationSettings,
+} from '@/services/notificationPrefs';
+import {
   loadNotificationHistory,
   markAllNotificationsRead,
   registerForPushNotifications,
   unreadCount,
 } from '@/services/notificationService';
+import { setupNotificationChannels, syncPushTokenToSupabase } from '@/services/pushRegistration';
 import { StorageKeys, storageGetJson, storageSetJson } from '@/services/storage';
 import { getUnavailableWeather, getWeather } from '@/services/weatherService';
 import type {
@@ -39,7 +50,6 @@ import type {
   UserLocation,
   WeatherInfo,
 } from '@/types';
-import { MAX_FAVORITE_LOCATIONS, visibleFavoriteLocations } from '@/config/favorites';
 import { getCurrentWeekDays, hoChiMinhIsoDate, toIsoDate } from '@/utils/date';
 import { extractWardName } from '@/utils/locationParser';
 
@@ -62,6 +72,8 @@ interface AppState {
   weekOutages: OutageSlot[];
   outageSync: OutageSyncState;
   notifications: AppNotification[];
+  notificationSettings: NotificationSettings;
+  pushToken: string | null;
   bootstrap: () => Promise<void>;
   requestGps: () => Promise<void>;
   skipGps: () => Promise<void>;
@@ -71,6 +83,8 @@ interface AppState {
   setSelectedDayIso: (iso: string) => void;
   saveFacilities: (facilities: Facility[]) => Promise<void>;
   markNotificationsRead: () => Promise<void>;
+  refreshNotifications: (force?: boolean) => Promise<void>;
+  updateNotificationSettings: (settings: NotificationSettings) => Promise<void>;
   refreshOutages: (force?: boolean) => Promise<void>;
   refreshLocationAndWeather: () => Promise<void>;
 }
@@ -108,12 +122,15 @@ export const useAppStore = create<AppState>((set, get) => ({
   weekOutages: [],
   outageSync: { status: 'idle', message: 'Đang đồng bộ từ EVNSPC' },
   notifications: [],
+  notificationSettings: DEFAULT_NOTIFICATION_SETTINGS,
+  pushToken: null,
 
   bootstrap: async () => {
     set({ loading: true });
     const storedFacilities = await storageGetJson<Facility[]>(StorageKeys.facilities);
     const storedLocation = await storageGetJson<UserLocation>(StorageKeys.location);
     const storedAutoScroll = await storageGetJson<boolean>(StorageKeys.bannerAutoScroll);
+    const notificationSettings = await loadNotificationSettings();
     const facilities = (storedFacilities?.length ? storedFacilities : DEFAULT_FACILITIES).map(
       hydrateFacilityUnit,
     );
@@ -129,6 +146,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       selectedDayIso: todayIso,
       location: withWardLabel(storedLocation ?? getFallbackLocation()),
       bannerAutoScroll: storedAutoScroll ?? Env.bannerAutoScroll,
+      notificationSettings,
     });
 
     const permission = await getPermissionState();
@@ -156,10 +174,13 @@ export const useAppStore = create<AppState>((set, get) => ({
       getCalendarInfo(),
       getHolidaysInMonth(),
       getWeather(coords, false, location.ward),
-      loadNotificationHistory(),
+      loadNotificationHistory(facilities),
     ]);
 
-    await registerForPushNotifications();
+    await setupNotificationChannels();
+    const pushToken = await registerForPushNotifications();
+    await syncPushTokenToSupabase(pushToken, facilities, notificationSettings);
+    await get().refreshNotifications(true);
     await get().refreshOutages(true);
 
     set({
@@ -167,7 +188,10 @@ export const useAppStore = create<AppState>((set, get) => ({
       calendar,
       holidays,
       weather,
-      notifications,
+      pushToken,
+      notifications: get().notifications.length
+        ? get().notifications
+        : filterNotificationsBySettings(notifications, notificationSettings),
       hydrated: true,
       loading: false,
       locationLoading: false,
@@ -231,12 +255,26 @@ export const useAppStore = create<AppState>((set, get) => ({
       facilities: normalized,
       selectedFacilityId: defaultFacilityId(normalized),
     });
+    await get().refreshNotifications(true);
     await get().refreshOutages(true);
+    await syncPushTokenToSupabase(get().pushToken, normalized, get().notificationSettings);
   },
 
   markNotificationsRead: async () => {
     const next = await markAllNotificationsRead(get().notifications);
     set({ notifications: next });
+  },
+
+  refreshNotifications: async (force = false) => {
+    const notifications = await loadNotificationHistory(get().facilities, force);
+    set({ notifications: filterNotificationsBySettings(notifications, get().notificationSettings) });
+  },
+
+  updateNotificationSettings: async (settings) => {
+    const notificationSettings = await saveNotificationSettings(settings);
+    set({ notificationSettings });
+    await syncPushTokenToSupabase(get().pushToken, get().facilities, notificationSettings);
+    await get().refreshNotifications(true);
   },
 
   refreshOutages: async (force = false) => {

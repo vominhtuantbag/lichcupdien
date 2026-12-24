@@ -1,5 +1,7 @@
 /** Kiểu dữ liệu dùng chung cho toàn bộ ứng dụng Lịch Cúp Điện. */
 
+import type { NotificationPriority } from '@/types/notification';
+
 export type FacilityStatus = 'normal' | 'outage' | 'upcoming' | 'unknown';
 
 export type FacilityIcon = 'home' | 'people' | 'business' | 'store' | 'factory' | 'warehouse';
@@ -211,6 +213,16 @@ export interface FacilityOverview extends Facility {
   statusLabel: string;
 }
 
+export type {
+  NotificationAudience,
+  NotificationPriority,
+  NotificationQueueFile,
+  NotificationQueueStatus,
+  NotificationSnapshotFile,
+  ScheduledNotification,
+  UserPlan,
+} from '@/types/notification';
+
 export interface AppNotification {
   id: string;
   title: string;
@@ -218,6 +230,8 @@ export interface AppNotification {
   createdAt: string;
   read: boolean;
   type: 'outage' | 'weather' | 'system' | 'holiday';
+  deepLink?: string;
+  priority?: NotificationPriority;
 }
 
 export interface WeekDay {

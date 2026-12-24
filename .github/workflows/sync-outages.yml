@@ -46,6 +46,21 @@ jobs:
             console.log('Snapshot hợp lệ:', data.items.length, 'bản ghi,', data.updatedAt);
           "
 
+      - name: Diff outage changes into alert queue
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outage-diff"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git show origin/data:outages-latest.json > "$RUNNER_TEMP/outage-diff/outages-prev.json" || true
+            git show origin/data:outage-alerts-queue.json > "$RUNNER_TEMP/outage-diff/outage-alerts-queue.json" || true
+          fi
+          node server/notifications/diff-outages.mjs \
+            --prev "$RUNNER_TEMP/outage-diff/outages-prev.json" \
+            --next "$RUNNER_TEMP/outages-latest.json" \
+            --queue "$RUNNER_TEMP/outage-diff/outage-alerts-queue.json" \
+            --out "$RUNNER_TEMP/outage-alerts-queue.json"
+
       - name: Publish to data branch
         env:
           GH_TOKEN: ${{ github.token }}
@@ -63,12 +78,16 @@ jobs:
           fi
 
           cp "$RUNNER_TEMP/outages-latest.json" outages-latest.json
+          if [ -s "$RUNNER_TEMP/outage-alerts-queue.json" ]; then
+            cp "$RUNNER_TEMP/outage-alerts-queue.json" outage-alerts-queue.json
+          fi
           if [ ! -s outages-latest.json ]; then
             echo "File snapshot rỗng, không push."
             exit 1
           fi
 
           git add outages-latest.json
+          if [ -f outage-alerts-queue.json ]; then git add outage-alerts-queue.json; fi
           if git diff --cached --quiet; then
             echo "Snapshot không đổi, bỏ qua commit."
           else

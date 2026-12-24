@@ -1,0 +1,102 @@
+name: Dispatch scheduled notifications
+
+on:
+  schedule:
+    # Mỗi 30 phút
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dispatch-notifications
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch queue from data branch
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/notify"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git show origin/data:notifications-queue.json > "$RUNNER_TEMP/notify/notifications-queue.json" || true
+            git show origin/data:notifications-latest.json > "$RUNNER_TEMP/notify/notifications-latest.json" || true
+            git show origin/data:push-tokens.json > "$RUNNER_TEMP/notify/push-tokens.json" || true
+          else
+            echo "Chưa có nhánh data."
+          fi
+
+      - name: Prepare push tokens
+        id: tokens
+        env:
+          EXPO_PUSH_TOKENS: ${{ secrets.EXPO_PUSH_TOKENS }}
+        run: |
+          set -euo pipefail
+          if [ -n "${EXPO_PUSH_TOKENS:-}" ]; then
+            echo "tokens=$EXPO_PUSH_TOKENS" >> "$GITHUB_OUTPUT"
+          elif [ -s "$RUNNER_TEMP/notify/push-tokens.json" ]; then
+            TOKENS=$(node -e "const fs=require('fs'); const raw=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/notify/push-tokens.json','utf8')); const list=Array.isArray(raw)?raw:(raw.tokens||[]); console.log(list.filter(Boolean).join(','));")
+            echo "tokens=$TOKENS" >> "$GITHUB_OUTPUT"
+          else
+            echo "tokens=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Dispatch due notifications
+        env:
+          EXPO_ACCESS_TOKEN: ${{ secrets.EXPO_ACCESS_TOKEN }}
+          EXPO_PUSH_TOKENS: ${{ steps.tokens.outputs.tokens }}
+        run: |
+          set -euo pipefail
+          node server/notifications/dispatch.mjs \
+            --queue "$RUNNER_TEMP/notify/notifications-queue.json" \
+            --latest "$RUNNER_TEMP/notify/notifications-latest.json" \
+            --out-dir "$RUNNER_TEMP/notify"
+
+      - name: Publish to data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ ! -s "$RUNNER_TEMP/notify/notifications-latest.json" ] || [ ! -s "$RUNNER_TEMP/notify/notifications-queue.json" ]; then
+            echo "Không có file xuất bản, bỏ qua push."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git checkout -B data origin/data
+          else
+            git checkout --orphan data
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+
+          cp "$RUNNER_TEMP/notify/notifications-queue.json" notifications-queue.json
+          cp "$RUNNER_TEMP/notify/notifications-latest.json" notifications-latest.json
+
+          if [ ! -s notifications-latest.json ] || [ ! -s notifications-queue.json ]; then
+            echo "File thông báo rỗng, không push."
+            exit 1
+          fi
+
+          git add notifications-queue.json notifications-latest.json
+          if git diff --cached --quiet; then
+            echo "Hàng đợi không đổi, bỏ qua commit."
+          else
+            git commit -m "Dispatch scheduled notifications"
+            git push origin data
+          fi

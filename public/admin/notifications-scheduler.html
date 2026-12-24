@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin · Lên lịch thông báo</title>
+    <style>
+      :root {
+        --primary: #0f4c81;
+        --primary-soft: #e8f1f8;
+        --bg: #f4f7fb;
+        --surface: #ffffff;
+        --text: #102033;
+        --muted: #5b6b7c;
+        --border: #e6ecf5;
+        --danger: #d9483b;
+        --urgent: #d97706;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+      main {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 24px 16px 48px;
+      }
+      h1 { margin: 0 0 8px; color: var(--primary); font-size: 24px; }
+      .note { color: var(--muted); margin: 0 0 20px; line-height: 1.5; }
+      .layout { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 16px; }
+      @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 16px;
+      }
+      label { display: block; font-size: 13px; font-weight: 700; margin: 12px 0 6px; }
+      input, textarea, select {
+        width: 100%;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+        font: inherit;
+        background: #fff;
+      }
+      textarea { min-height: 88px; resize: vertical; }
+      .units { display: flex; flex-wrap: wrap; gap: 8px; }
+      .units label {
+        margin: 0;
+        font-weight: 600;
+        background: var(--primary-soft);
+        border-radius: 999px;
+        padding: 6px 10px;
+        display: flex;
+        gap: 6px;
+        align-items: center;
+      }
+      .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      button {
+        border: 0;
+        border-radius: 10px;
+        padding: 10px 14px;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .primary { background: var(--primary); color: #fff; }
+      .ghost { background: var(--primary-soft); color: var(--primary); }
+      .phone {
+        width: 280px;
+        margin: 0 auto;
+        background: #0b3a63;
+        border-radius: 28px;
+        padding: 18px 12px 24px;
+      }
+      .notif {
+        background: #fff;
+        border-radius: 16px;
+        padding: 12px;
+        box-shadow: 0 8px 24px rgba(15, 32, 51, 0.18);
+      }
+      .notif small { color: var(--muted); }
+      .queue { margin-top: 16px; }
+      .item {
+        border-top: 1px solid var(--border);
+        padding: 10px 0;
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .pill {
+        display: inline-block;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 12px;
+        background: var(--primary-soft);
+        color: var(--primary);
+      }
+      .status { min-height: 20px; color: var(--muted); font-size: 13px; margin-top: 8px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Admin · Lên lịch thông báo</h1>
+      <p class="note">
+        Công cụ nội bộ. Tạo JSON sạch, tải <code>notifications-queue.json</code> rồi cập nhật lên nhánh
+        <code>data</code> trên GitHub. Workflow sẽ xuất <code>notifications-latest.json</code> khi đến giờ gửi.
+        Không gắn vào menu người dùng.
+      </p>
+
+      <div class="layout">
+        <section class="card">
+          <label for="title">Tiêu đề</label>
+          <input id="title" maxlength="80" placeholder="Bảo trì lưới điện Tịnh Biên" />
+
+          <label for="body">Nội dung</label>
+          <textarea id="body" maxlength="240" placeholder="Nội dung hiện trên điện thoại"></textarea>
+
+          <label>Đơn vị áp dụng</label>
+          <div class="units">
+            <label><input type="checkbox" name="unit" value="" id="unit-all" checked /> Tất cả</label>
+            <label><input type="checkbox" name="unit" value="An Giang" /> An Giang</label>
+            <label><input type="checkbox" name="unit" value="Tịnh Biên" /> Tịnh Biên</label>
+            <label><input type="checkbox" name="unit" value="Châu Đốc" /> Châu Đốc</label>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="audience">Đối tượng</label>
+              <select id="audience">
+                <option value="all">all</option>
+                <option value="free">free</option>
+                <option value="vip">vip</option>
+              </select>
+            </div>
+            <div>
+              <label for="priority">Mức độ ưu tiên</label>
+              <select id="priority">
+                <option value="low">low</option>
+                <option value="normal" selected>normal</option>
+                <option value="urgent">urgent</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="scheduledAt">Ngày & giờ gửi (+07:00)</label>
+              <input id="scheduledAt" type="datetime-local" />
+            </div>
+            <div>
+              <label for="status">Trạng thái</label>
+              <select id="status">
+                <option value="draft">draft</option>
+                <option value="scheduled" selected>scheduled</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="deepLink">Deep link đích</label>
+          <input id="deepLink" value="/search" placeholder="/search" />
+
+          <div class="actions">
+            <button class="primary" type="button" id="addBtn">Thêm vào hàng đợi</button>
+            <button class="ghost" type="button" id="downloadBtn">Tải file notifications-queue.json</button>
+            <button class="ghost" type="button" id="copyBtn">Copy JSON</button>
+            <button class="ghost" type="button" id="importBtn">Nhập JSON có sẵn</button>
+            <input id="importFile" type="file" accept="application/json" hidden />
+          </div>
+          <div class="status" id="statusText"></div>
+
+          <div class="queue" id="queue"></div>
+        </section>
+
+        <aside class="card">
+          <strong>Xem trước trên điện thoại</strong>
+          <div class="phone" style="margin-top: 16px">
+            <div class="notif">
+              <small>Lịch Cúp Điện · bây giờ</small>
+              <div id="previewTitle" style="font-weight: 800; margin-top: 6px">Tiêu đề thông báo</div>
+              <div id="previewBody" style="color: #5b6b7c; margin-top: 4px; font-size: 14px">
+                Nội dung thông báo sẽ hiện ở đây.
+              </div>
+              <div style="margin-top: 8px">
+                <span class="pill" id="previewMeta">all · normal</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script>
+      const STORAGE_KEY = 'lcd.admin.notificationsQueue';
+      const els = {
+        title: document.getElementById('title'),
+        body: document.getElementById('body'),
+        audience: document.getElementById('audience'),
+        priority: document.getElementById('priority'),
+        scheduledAt: document.getElementById('scheduledAt'),
+        status: document.getElementById('status'),
+        deepLink: document.getElementById('deepLink'),
+        unitAll: document.getElementById('unit-all'),
+        previewTitle: document.getElementById('previewTitle'),
+        previewBody: document.getElementById('previewBody'),
+        previewMeta: document.getElementById('previewMeta'),
+        queue: document.getElementById('queue'),
+        statusText: document.getElementById('statusText'),
+        importFile: document.getElementById('importFile'),
+      };
+
+      function pad(n) { return String(n).padStart(2, '0'); }
+
+      function defaultLocalDateTime() {
+        const now = new Date();
+        return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}T${pad(now.getHours())}:${pad(now.getMinutes())}`;
+      }
+
+      function toPlus7(localValue) {
+        if (!localValue) return '';
+        const [date, time] = localValue.split('T');
+        const hhmm = (time || '00:00').slice(0, 5);
+        return `${date}T${hhmm}:00+07:00`;
+      }
+
+      function nowPlus7() {
+        const parts = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Asia/Ho_Chi_Minh',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hourCycle: 'h23',
+        }).formatToParts(new Date());
+        const get = (type) => parts.find((part) => part.type === type)?.value || '00';
+        return `${get('year')}-${get('month')}-${get('day')}T${get('hour')}:${get('minute')}:${get('second')}+07:00`;
+      }
+
+      function selectedUnits() {
+        if (els.unitAll.checked) return [];
+        return [...document.querySelectorAll('input[name="unit"]:checked')]
+          .map((input) => input.value)
+          .filter(Boolean);
+      }
+
+      function loadQueue() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : null;
+          if (parsed && Array.isArray(parsed.items)) return parsed;
+        } catch {}
+        return { updatedAt: nowPlus7(), items: [] };
+      }
+
+      function saveQueue(queue) {
+        queue.updatedAt = nowPlus7();
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(queue));
+        renderQueue(queue);
+      }
+
+      function queueFile(queue) {
+        return {
+          updatedAt: queue.updatedAt || nowPlus7(),
+          items: queue.items.map((item) => ({
+            id: item.id,
+            title: item.title,
+            body: item.body,
+            targetUnits: Array.isArray(item.targetUnits) ? item.targetUnits : [],
+            audience: item.audience,
+            priority: item.priority,
+            scheduledAt: item.scheduledAt,
+            deepLink: item.deepLink || '/',
+            status: item.status,
+            ...(item.sentAt ? { sentAt: item.sentAt } : {}),
+          })),
+        };
+      }
+
+      function setStatus(text) {
+        els.statusText.textContent = text;
+      }
+
+      function renderPreview() {
+        els.previewTitle.textContent = els.title.value.trim() || 'Tiêu đề thông báo';
+        els.previewBody.textContent = els.body.value.trim() || 'Nội dung thông báo sẽ hiện ở đây.';
+        const units = selectedUnits();
+        els.previewMeta.textContent = `${els.audience.value} · ${els.priority.value} · ${units.length ? units.join(', ') : 'Tất cả'}`;
+      }
+
+      function renderQueue(queue) {
+        if (!queue.items.length) {
+          els.queue.innerHTML = '<p class="note">Hàng đợi trống.</p>';
+          return;
+        }
+        els.queue.innerHTML = queue.items
+          .map((item, index) => {
+            const units = item.targetUnits.length ? item.targetUnits.join(', ') : 'Tất cả';
+            return `<div class="item">
+              <div>
+                <strong>${escapeHtml(item.title)}</strong>
+                <div class="note">${escapeHtml(item.scheduledAt)} · ${escapeHtml(item.status)} · ${escapeHtml(units)}</div>
+              </div>
+              <button class="ghost" type="button" data-remove="${index}">Xóa</button>
+            </div>`;
+          })
+          .join('');
+      }
+
+      function escapeHtml(value) {
+        return String(value)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function downloadJson(queue) {
+        const blob = new Blob([JSON.stringify(queueFile(queue), null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'notifications-queue.json';
+        a.click();
+        URL.revokeObjectURL(url);
+      }
+
+      document.querySelectorAll('input[name="unit"]').forEach((input) => {
+        input.addEventListener('change', () => {
+          if (input.id === 'unit-all' && input.checked) {
+            document.querySelectorAll('input[name="unit"]').forEach((other) => {
+              if (other.id !== 'unit-all') other.checked = false;
+            });
+          } else if (input.id !== 'unit-all' && input.checked) {
+            els.unitAll.checked = false;
+          }
+          if (!selectedUnits().length) els.unitAll.checked = true;
+          renderPreview();
+        });
+      });
+
+      ['input', 'change'].forEach((eventName) => {
+        document.querySelector('section').addEventListener(eventName, renderPreview);
+      });
+
+      document.getElementById('addBtn').addEventListener('click', () => {
+        const title = els.title.value.trim();
+        const body = els.body.value.trim();
+        const scheduledAt = toPlus7(els.scheduledAt.value);
+        if (!title || !body || !scheduledAt) {
+          setStatus('Cần tiêu đề, nội dung và thời gian gửi.');
+          return;
+        }
+        const queue = loadQueue();
+        queue.items.push({
+          id: `ntf-${Date.now()}`,
+          title,
+          body,
+          targetUnits: selectedUnits(),
+          audience: els.audience.value,
+          priority: els.priority.value,
+          scheduledAt,
+          deepLink: els.deepLink.value.trim() || '/',
+          status: els.status.value,
+        });
+        saveQueue(queue);
+        setStatus('Đã thêm vào hàng đợi.');
+      });
+
+      document.getElementById('downloadBtn').addEventListener('click', () => {
+        downloadJson(loadQueue());
+        setStatus('Đã tải notifications-queue.json');
+      });
+
+      document.getElementById('copyBtn').addEventListener('click', async () => {
+        const text = JSON.stringify(queueFile(loadQueue()), null, 2);
+        try {
+          await navigator.clipboard.writeText(text);
+          setStatus('Đã copy JSON.');
+        } catch {
+          setStatus('Không copy được. Hãy dùng nút Tải file.');
+        }
+      });
+
+      document.getElementById('importBtn').addEventListener('click', () => els.importFile.click());
+      els.importFile.addEventListener('change', async () => {
+        const file = els.importFile.files && els.importFile.files[0];
+        if (!file) return;
+        try {
+          const parsed = JSON.parse(await file.text());
+          const items = Array.isArray(parsed) ? parsed : parsed.items;
+          if (!Array.isArray(items)) throw new Error('JSON không có items');
+          saveQueue({ updatedAt: parsed.updatedAt || nowPlus7(), items });
+          setStatus('Đã nhập hàng đợi từ file.');
+        } catch (error) {
+          setStatus(error instanceof Error ? error.message : 'File JSON không hợp lệ.');
+        }
+        els.importFile.value = '';
+      });
+
+      els.queue.addEventListener('click', (event) => {
+        const button = event.target.closest('[data-remove]');
+        if (!button) return;
+        const queue = loadQueue();
+        queue.items.splice(Number(button.getAttribute('data-remove')), 1);
+        saveQueue(queue);
+      });
+
+      els.scheduledAt.value = defaultLocalDateTime();
+      renderPreview();
+      renderQueue(loadQueue());
+    </script>
+  </body>
+</html>
