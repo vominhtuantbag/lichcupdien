@@ -63,6 +63,8 @@ export const Env = {
   holidaysCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_HOLIDAYS_CACHE_TTL_MS, 24 * 60 * 60 * 1000),
 
   evnspcProxyUrl: publicUrl(process.env.EXPO_PUBLIC_EVNSPC_PROXY_URL),
+  /** JSON snapshot lịch cúp trên GitHub (nhánh data hoặc Release). Cập nhật file không cần redeploy Vercel. */
+  outagesSnapshotUrl: publicUrl(process.env.EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL),
   evnspcCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_EVNSPC_CACHE_TTL_MS, 30 * 60 * 1000),
   /** Chỉ dùng khi dev local và chưa chạy backend proxy. Production luôn false nếu không set. */
   useMockOutages: toBool(process.env.EXPO_PUBLIC_USE_MOCK_OUTAGES, false),

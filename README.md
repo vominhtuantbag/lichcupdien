@@ -68,7 +68,8 @@ Xem đầy đủ trong [`.env.example`](./.env.example).
 
 | Biến | Giá trị production |
 | --- | --- |
-| `EXPO_PUBLIC_EVNSPC_PROXY_URL` | URL HTTPS của EVNSPC proxy (không phải localhost) |
+| `EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL` | `https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/outages-latest.json` (hoặc Release `.../releases/download/outages-latest/outages-latest.json`). Đổi file không cần redeploy Vercel. |
+| `EXPO_PUBLIC_EVNSPC_PROXY_URL` | URL HTTPS của EVNSPC proxy nếu chưa dùng snapshot |
 | `EXPO_PUBLIC_USE_MOCK_OUTAGES` | `false` |
 | `EXPO_PUBLIC_HOLIDAYS_PROXY_URL` | URL HTTPS của holidays proxy (khuyến nghị) |
 | `EXPO_PUBLIC_GOOGLE_CALENDAR_API_KEY` | Tuỳ chọn nếu chưa có holidays proxy. Ưu tiên để key trên server. |
@@ -131,7 +132,7 @@ Khi URL trống hoặc lỗi mạng, app dùng `src/config/defaultBanners.ts` v�
 - **Trang chủ và chi tiết thời tiết:** Open-Meteo trực tiếp (`https://api.open-meteo.com/v1/forecast`, `timezone=Asia/Bangkok`, `forecast_days=15`), cache TTL 30 phút theo tọa độ/xã phường. Mất mạng thì hiện cache hoặc trạng thái rõ. Màn `/weather-detail` có 2 thẻ quảng cáo xen sau ngày 5 và 10, pha trăng offline; hiệu ứng giờ tôn trọng `prefers-reduced-motion`.
 - **Lịch vạn niên:** âm lịch, Can Chi, giờ hoàng đạo tính offline. Không scrape 24h.
 - **Ngày lễ:** proxy Google Calendar, hoặc API key nếu có; thiếu key/proxy thì dùng danh sách offline.
-- **EVNSPC:** chỉ qua `EXPO_PUBLIC_EVNSPC_PROXY_URL`. App không gọi `cskh.evnspc.vn` từ trình duyệt để lấy lịch cúp.
+- **EVNSPC:** ưu tiên snapshot `EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL` (GitHub nhánh `data` / Release), lọc `company` + `unit` trên client. Không có snapshot thì dùng proxy. App không gọi `cskh.evnspc.vn` từ trình duyệt để lấy lịch cúp. Workflow `.github/workflows/sync-outages.yml` cập nhật `outages-latest.json` lúc 00:00 giờ Việt Nam.
 
 Khi mất mạng, app hiện cache gần nhất hoặc thông báo trạng thái, không dùng số liệu giả (trừ khi `EXPO_PUBLIC_USE_MOCK_OUTAGES=true` lúc dev).
 

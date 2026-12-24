@@ -70,7 +70,7 @@ export function LookupScreen() {
     [companies, companyId],
   );
   const selectedUnit = useMemo(() => units.find((item) => item.id === unitId) ?? null, [units, unitId]);
-  const proxyReady = Boolean(Env.evnspcProxyUrl);
+  const proxyReady = Boolean(Env.evnspcProxyUrl || Env.outagesSnapshotUrl);
   const unitResultsLoading = tab === 'unit' && Boolean(unitId) && Boolean(selectedUnit) && outages === null && !error;
 
   useEffect(() => {
@@ -229,7 +229,7 @@ export function LookupScreen() {
               <AppText size={Type.caption} color={Colors.accent}>
                 {Env.useMockOutages
                   ? 'Chưa cấu hình proxy EVNSPC. Kết quả đang dùng dữ liệu mẫu.'
-                  : 'Chưa cấu hình máy chủ EVNSPC HTTPS. Không gọi trực tiếp cổng CSKH từ trình duyệt.'}
+                  : 'Chưa cấu hình snapshot GitHub hoặc máy chủ EVNSPC HTTPS. Không gọi trực tiếp cổng CSKH từ trình duyệt.'}
               </AppText>
             </View>
           ) : null}

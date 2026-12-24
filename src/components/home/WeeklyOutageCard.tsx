@@ -116,7 +116,7 @@ export function WeeklyOutageCard() {
         entering={reduceMotion ? undefined : FadeIn.duration(180)}
         exiting={reduceMotion ? undefined : FadeOut.duration(120)}
         style={styles.body}>
-        {outageSync.status === 'error' ? (
+        {outageSync.status === 'error' && outages.length === 0 ? (
           <View style={styles.empty}>
             <View style={[styles.emptyIcon, styles.emptyIconError]}>
               <Ionicons name="alert-circle" size={22} color={Colors.danger} />

@@ -1,0 +1,92 @@
+name: Sync EVNSPC outages
+
+on:
+  schedule:
+    # 17:00 UTC = 00:00 giờ Việt Nam
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-outages
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build snapshot
+        run: node server/evnspc-proxy/snapshot.mjs --out "$RUNNER_TEMP/outages-latest.json"
+
+      - name: Validate snapshot
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = process.env.RUNNER_TEMP + '/outages-latest.json';
+            const raw = fs.readFileSync(path, 'utf8');
+            if (!raw.trim()) {
+              console.error('Snapshot rỗng, không ghi đè.');
+              process.exit(1);
+            }
+            const data = JSON.parse(raw);
+            if (!data || !Array.isArray(data.items) || data.items.length === 0 || !data.updatedAt) {
+              console.error('Snapshot không hợp lệ hoặc không có bản ghi.');
+              process.exit(1);
+            }
+            console.log('Snapshot hợp lệ:', data.items.length, 'bản ghi,', data.updatedAt);
+          "
+
+      - name: Publish to data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git checkout -B data origin/data
+          else
+            git checkout --orphan data
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+
+          cp "$RUNNER_TEMP/outages-latest.json" outages-latest.json
+          if [ ! -s outages-latest.json ]; then
+            echo "File snapshot rỗng, không push."
+            exit 1
+          fi
+
+          git add outages-latest.json
+          if git diff --cached --quiet; then
+            echo "Snapshot không đổi, bỏ qua commit."
+          else
+            git commit -m "Update outages-latest.json"
+            git push origin data
+          fi
+
+      - name: Update GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view outages-latest >/dev/null 2>&1; then
+            gh release upload outages-latest "$RUNNER_TEMP/outages-latest.json" --clobber
+            gh release edit outages-latest --title "Outages snapshot" --notes "Cập nhật outages-latest.json lúc $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          else
+            gh release create outages-latest "$RUNNER_TEMP/outages-latest.json" \
+              --title "Outages snapshot" \
+              --notes "Snapshot lịch cúp EVNSPC. Client đọc file này hoặc nhánh data." \
+              --latest
+          fi
