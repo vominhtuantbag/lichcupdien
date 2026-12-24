@@ -1,0 +1,9 @@
+{
+  "name": "evnspc-proxy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs",
+    "test:tinh-bien": "node test-tinh-bien.mjs"
+  }
+}
