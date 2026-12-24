@@ -24,6 +24,8 @@ export interface WeatherInfo {
   temperatureC: number | null;
   condition: string;
   icon: WeatherIconName;
+  weatherCode?: number;
+  isDay?: boolean;
   humidity?: number;
   windKmh?: number;
   source: 'open-meteo' | 'cache' | 'unavailable';

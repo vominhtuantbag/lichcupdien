@@ -4,6 +4,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/AppText';
 import { Skeleton } from '@/components/ui/Skeleton';
+import { WeatherGlyph } from '@/components/weather/WeatherGlyph';
 import { Colors, Layout, Radius, Spacing, Type } from '@/config/theme';
 import { weatherLabel } from '@/services/weatherService';
 import { useAppStore, useUnreadCount } from '@/store/appStore';
@@ -40,7 +41,13 @@ export function HomeHeader() {
         accessibilityRole="button"
         accessibilityLabel="Thời tiết hiện tại"
         onPress={() => router.push('/weather-detail')}>
-        <View style={styles.weatherDot} />
+        <WeatherGlyph
+          icon={weather.icon}
+          weatherCode={weather.weatherCode}
+          isDay={weather.isDay ?? true}
+          size={14}
+          color={weatherMuted ? Colors.accent : Colors.primary}
+        />
         {weatherLoading ? (
           <Skeleton width={96} height={14} radius={7} />
         ) : (
@@ -110,12 +117,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 8,
     minWidth: 0,
-  },
-  weatherDot: {
-    width: 7,
-    height: 7,
-    borderRadius: Radius.pill,
-    backgroundColor: Colors.weatherDot,
   },
   bell: {
     width: Layout.iconButton,

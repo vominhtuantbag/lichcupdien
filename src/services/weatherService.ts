@@ -134,6 +134,8 @@ export function forecastToWeatherInfo(forecast: WeatherForecast): WeatherInfo {
     temperatureC: Math.round(forecast.current.temperatureC),
     condition: forecast.current.condition,
     icon: forecast.current.icon,
+    weatherCode: forecast.current.weatherCode,
+    isDay: forecast.current.isDay,
     humidity: forecast.current.humidity,
     windKmh: forecast.current.windKmh,
     source: forecast.source,
