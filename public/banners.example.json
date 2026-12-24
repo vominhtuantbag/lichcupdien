@@ -33,8 +33,8 @@
       "subtitle": "Nắng nóng, mưa dông có thể làm tăng nguy cơ sự cố lưới điện khu vực.",
       "imageUrl": "",
       "accent": "#1B4B8C",
-      "link": "https://www.windy.com/",
-      "linkType": "external"
+      "link": "/weather-detail",
+      "linkType": "internal"
     },
     {
       "id": "banner-5",

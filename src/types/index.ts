@@ -26,7 +26,7 @@ export interface WeatherInfo {
   icon: WeatherIconName;
   humidity?: number;
   windKmh?: number;
-  source: 'windy' | 'open-meteo' | 'cache' | 'unavailable';
+  source: 'open-meteo' | 'cache' | 'unavailable';
   updatedAt: string;
   message?: string;
 }

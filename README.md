@@ -48,12 +48,12 @@ src/
   app/                 # Expo Router (route)
   screens/             # Màn hình
   components/          # UI dùng lại
-  services/            # Adapter GPS, Windy, Open-Meteo, banner, lịch, EVNSPC, thông báo
+  services/            # Adapter GPS, Open-Meteo, banner, lịch, EVNSPC, thông báo
   hooks/
   config/
   types/
   store/
-server/                # Proxy Node (EVNSPC, Windy, ngày lễ) — deploy HTTPS riêng
+server/                # Proxy Node (EVNSPC, ngày lễ) — deploy HTTPS riêng
 public/banners.example.json
 vercel.json            # Build Expo Web SPA trên Vercel
 ```
@@ -69,7 +69,6 @@ Xem đầy đủ trong [`.env.example`](./.env.example).
 | Biến | Giá trị production |
 | --- | --- |
 | `EXPO_PUBLIC_EVNSPC_PROXY_URL` | URL HTTPS của EVNSPC proxy (không phải localhost) |
-| `EXPO_PUBLIC_WEATHER_PROXY_URL` | URL HTTPS của Windy weather proxy |
 | `EXPO_PUBLIC_USE_MOCK_OUTAGES` | `false` |
 | `EXPO_PUBLIC_HOLIDAYS_PROXY_URL` | URL HTTPS của holidays proxy (khuyến nghị) |
 | `EXPO_PUBLIC_GOOGLE_CALENDAR_API_KEY` | Tuỳ chọn nếu chưa có holidays proxy. Ưu tiên để key trên server. |
@@ -88,7 +87,6 @@ Xem đầy đủ trong [`.env.example`](./.env.example).
 
 | Biến | Ý nghĩa |
 | --- | --- |
-| `WINDY_API_KEY` | Key Windy Point Forecast cho `server/weather-proxy.mjs` |
 | `GOOGLE_CALENDAR_API_KEY` | Key server cho `server/holidays-proxy.mjs` (không bắt buộc; thiếu key thì proxy đọc ICS công khai) |
 
 Khi build production, `src/config/env.ts` loại URL `localhost`, `127.0.0.1` và `http://` để bản Vercel không gọi máy local.
@@ -101,13 +99,12 @@ Repo đã có [`vercel.json`](./vercel.json):
 - Output: `dist`
 - SPA rewrite về `/`
 
-Các proxy EVNSPC / Windy / ngày lễ **không chạy chung** trên Vercel static client. Deploy chúng ra host HTTPS riêng (Render, Railway, Fly.io, VPS), rồi dán URL vào biến Vercel ở trên.
+Các proxy EVNSPC / ngày lễ **không chạy chung** trên Vercel static client. Deploy chúng ra host HTTPS riêng (Render, Railway, Fly.io, VPS), rồi dán URL vào biến Vercel ở trên. Thời tiết gọi thẳng Open-Meteo, không cần proxy.
 
 Local:
 
 ```bash
 node server/evnspc-proxy/index.mjs
-node server/weather-proxy.mjs
 node server/holidays-proxy.mjs
 ```
 
@@ -131,8 +128,7 @@ Khi URL trống hoặc lỗi mạng, app dùng `src/config/defaultBanners.ts` v�
 
 ## Nguồn dữ liệu
 
-- **Trang chủ / thanh thời tiết:** proxy Windy (`EXPO_PUBLIC_WEATHER_PROXY_URL`), cache TTL, fallback bản lưu hoặc thông báo rõ khi proxy thiếu/lỗi.
-- **Chi tiết thời tiết (`/weather-detail`):** Open-Meteo trực tiếp, 15 ngày, 2 thẻ quảng cáo xen sau ngày 5 và 10, pha trăng offline. Hiệu ứng giờ tôn trọng `prefers-reduced-motion`.
+- **Trang chủ và chi tiết thời tiết:** Open-Meteo trực tiếp (`https://api.open-meteo.com/v1/forecast`, `timezone=Asia/Bangkok`, `forecast_days=15`), cache TTL 30 phút theo tọa độ/xã phường. Mất mạng thì hiện cache hoặc trạng thái rõ. Màn `/weather-detail` có 2 thẻ quảng cáo xen sau ngày 5 và 10, pha trăng offline; hiệu ứng giờ tôn trọng `prefers-reduced-motion`.
 - **Lịch vạn niên:** âm lịch, Can Chi, giờ hoàng đạo tính offline. Không scrape 24h.
 - **Ngày lễ:** proxy Google Calendar, hoặc API key nếu có; thiếu key/proxy thì dùng danh sách offline.
 - **EVNSPC:** chỉ qua `EXPO_PUBLIC_EVNSPC_PROXY_URL`. App không gọi `cskh.evnspc.vn` từ trình duyệt để lấy lịch cúp.

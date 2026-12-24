@@ -23,7 +23,7 @@ import { AppText } from '@/components/ui/AppText';
 import { resolveWeatherAds } from '@/config/weatherAds';
 import { Colors, Layout, Radius, Spacing, Type } from '@/config/theme';
 import { getFallbackLocation } from '@/services/locationService';
-import { getWeatherForecast } from '@/services/weatherService';
+import { forecastToWeatherInfo, getWeatherForecast } from '@/services/weatherService';
 import { useAppStore } from '@/store/appStore';
 import type { WeatherForecast } from '@/types';
 import { getMoonPhase } from '@/utils/moonPhase';
@@ -53,6 +53,7 @@ export function WeatherDetailScreen() {
       setForecast(result.forecast);
       setError(null);
       setStaleMessage(result.stale ? result.message ?? 'Đang dùng dữ liệu đã lưu' : null);
+      useAppStore.setState({ weather: forecastToWeatherInfo(result.forecast) });
     } else {
       setError(result.message ?? 'Không lấy được thời tiết Open-Meteo');
     }

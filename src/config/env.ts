@@ -53,8 +53,6 @@ export const Env = {
   bannerAutoScroll: toBool(process.env.EXPO_PUBLIC_BANNER_AUTO_SCROLL, true),
   bannerCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_BANNER_CACHE_TTL_MS, 6 * 60 * 60 * 1000),
 
-  /** Proxy Windy cho thanh thời tiết Trang chủ. API key chỉ nằm trên server. */
-  weatherProxyUrl: publicUrl(process.env.EXPO_PUBLIC_WEATHER_PROXY_URL),
   weatherCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_WEATHER_CACHE_TTL_MS, 30 * 60 * 1000),
 
   calendarProxyUrl: publicUrl(process.env.EXPO_PUBLIC_CALENDAR_PROXY_URL),

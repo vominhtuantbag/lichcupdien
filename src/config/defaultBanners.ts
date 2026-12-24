@@ -34,8 +34,8 @@ export const DEFAULT_BANNERS: BannerItem[] = [
     title: 'THỜI TIẾT & LƯỚI ĐIỆN',
     subtitle: 'Nắng nóng, mưa dông có thể làm tăng nguy cơ sự cố lưới điện khu vực.',
     accent: '#0F4C81',
-    link: 'https://www.windy.com/',
-    linkType: 'external',
+    link: '/weather-detail',
+    linkType: 'internal',
   },
   {
     id: 'banner-5',

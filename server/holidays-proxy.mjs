@@ -7,7 +7,7 @@
  *   GET /holidays?year=2026&month=12
  *   GET /?year=2026&month=12
  *
- * Cổng mặc định 8789 (8788 đang dùng cho weather-proxy cũ).
+ * Cổng mặc định 8789.
  */
 import http from 'node:http';
 
