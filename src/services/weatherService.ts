@@ -1,16 +1,7 @@
 /**
- * Adapter thời tiết Open-Meteo (miễn phí, không cần API key).
- *
- *   GET https://api.open-meteo.com/v1/forecast
- *     ?latitude=&longitude=
- *     &current=temperature_2m,apparent_temperature,weather_code,
- *              relative_humidity_2m,wind_speed_10m,wind_direction_10m,is_day
- *     &hourly=temperature_2m,weather_code,precipitation_probability,precipitation,is_day
- *     &daily=weather_code,temperature_2m_max,temperature_2m_min,
- *            precipitation_probability_max,precipitation_sum,
- *            wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant
- *     &forecast_days=15
- *     &timezone=Asia/Bangkok
+ * Thời tiết:
+ * - Trang chủ (`getWeather`): proxy Windy qua EXPO_PUBLIC_WEATHER_PROXY_URL
+ * - Chi tiết (`getWeatherForecast`): Open-Meteo trực tiếp, 15 ngày
  *
  * Cache AsyncStorage theo tọa độ + xã/phường, TTL 30 phút.
  * Lỗi mạng/timeout: trả cache gần nhất nếu có, không dùng số liệu giả.
@@ -76,6 +67,39 @@ const HOURLY_COUNT = 24;
 function cacheKey(coords: Coordinates, ward?: string): string {
   const place = normalizeUnitKey(ward) || 'unknown';
   return `weather:openmeteo:v2:${place}:${coords.latitude.toFixed(3)}:${coords.longitude.toFixed(3)}`;
+}
+
+function windyCacheKey(coords: Coordinates, ward?: string): string {
+  const place = normalizeUnitKey(ward) || 'unknown';
+  return `weather:windy:v1:${place}:${coords.latitude.toFixed(3)}:${coords.longitude.toFixed(3)}`;
+}
+
+interface WindyProxyResponse {
+  ok?: boolean;
+  error?: string;
+  temperatureC?: number;
+  condition?: string;
+  icon?: WeatherInfo['icon'];
+  humidity?: number;
+  windKmh?: number;
+  source?: string;
+  updatedAt?: string;
+  label?: string;
+}
+
+function isWeatherInfoCache(value: unknown): value is WeatherInfo {
+  if (!value || typeof value !== 'object') return false;
+  const weather = value as WeatherInfo;
+  return weather.temperatureC != null && Number.isFinite(weather.temperatureC);
+}
+
+function windyProxyUrl(coords: Coordinates): string {
+  const base = Env.weatherProxyUrl.replace(/\/$/, '');
+  const params = new URLSearchParams({
+    lat: String(coords.latitude),
+    lon: String(coords.longitude),
+  });
+  return `${base}${base.includes('?') ? '&' : '?'}${params.toString()}`;
 }
 
 function isNightHour(now = new Date()): boolean {
@@ -359,18 +383,63 @@ export async function getWeatherForecast(
   }
 }
 
+/** Thanh thời tiết Trang chủ: proxy Windy, cache TTL, fallback cache/unavailable rõ ràng. */
 export async function getWeather(
   coords: Coordinates,
   force = false,
   ward?: string,
 ): Promise<WeatherInfo> {
-  const result = await getWeatherForecast(coords, force, ward);
-  if (!result.forecast) {
-    return getUnavailableWeather(result.message);
+  const key = windyCacheKey(coords, ward);
+
+  if (!force) {
+    const cached = await readCache<WeatherInfo>(key);
+    if (cached && isWeatherInfoCache(cached)) {
+      return { ...cached, source: 'cache' };
+    }
   }
-  const weather = forecastToWeatherInfo(result.forecast);
-  if (result.stale && result.message) {
-    return { ...weather, message: result.message };
+
+  if (!Env.weatherProxyUrl) {
+    const stale = await readCacheAllowStale<WeatherInfo>(key);
+    if (stale?.data && isWeatherInfoCache(stale.data)) {
+      return {
+        ...stale.data,
+        source: 'cache',
+        message: 'Chưa cấu hình proxy thời tiết, đang dùng bản lưu gần nhất',
+      };
+    }
+    return getUnavailableWeather('Chưa cấu hình proxy thời tiết Windy');
   }
-  return weather;
+
+  try {
+    const payload = await fetchJson<WindyProxyResponse>(windyProxyUrl(coords), OPEN_METEO_TIMEOUT_MS);
+    if (payload.ok === false || payload.temperatureC == null || !Number.isFinite(payload.temperatureC)) {
+      throw new Error(payload.error || 'Proxy Windy không trả nhiệt độ');
+    }
+    const weather: WeatherInfo = {
+      temperatureC: Math.round(payload.temperatureC),
+      condition: payload.condition?.trim() || 'Đang cập nhật',
+      icon: payload.icon || 'unknown',
+      humidity: payload.humidity,
+      windKmh: payload.windKmh,
+      source: 'windy',
+      updatedAt: payload.updatedAt || new Date().toISOString(),
+    };
+    await writeCache(key, weather, Env.weatherCacheTtlMs);
+    return weather;
+  } catch (error) {
+    const aborted = error instanceof Error && error.name === 'AbortError';
+    const stale = await readCacheAllowStale<WeatherInfo>(key);
+    if (stale?.data && isWeatherInfoCache(stale.data)) {
+      return {
+        ...stale.data,
+        source: 'cache',
+        message: aborted
+          ? 'Hết thời gian chờ proxy Windy, đang dùng bản lưu gần nhất'
+          : 'Không kết nối được proxy Windy, đang dùng bản lưu gần nhất',
+      };
+    }
+    return getUnavailableWeather(
+      aborted ? 'Hết thời gian chờ proxy thời tiết Windy' : 'Không kết nối được proxy thời tiết Windy',
+    );
+  }
 }

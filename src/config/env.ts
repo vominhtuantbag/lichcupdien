@@ -1,7 +1,7 @@
 /**
  * Đọc biến môi trường Expo (EXPO_PUBLIC_*).
  * Truy cập tĩnh từng biến để Metro/Expo inline được lúc bundle.
- * EVNSPC: khi có proxy thì lấy lịch thật; khi trống thì fallback mẫu và UI ghi rõ.
+ * Production (Vercel): bỏ URL localhost/http để client không gọi máy local.
  */
 
 function trim(value: string | undefined): string {
@@ -19,27 +19,56 @@ function toBool(value: string | undefined, fallback: boolean): boolean {
   return raw === '1' || raw === 'true' || raw === 'yes';
 }
 
+function isProductionBundle(): boolean {
+  return process.env.NODE_ENV === 'production';
+}
+
+function isLoopbackHost(hostname: string): boolean {
+  const host = hostname.toLowerCase();
+  return host === 'localhost' || host === '127.0.0.1' || host === '::1' || host === '[::1]' || host.endsWith('.local');
+}
+
+/**
+ * URL công khai nhúng vào bundle.
+ * Dev: giữ nguyên (kể cả proxy local).
+ * Production: chỉ nhận HTTPS, loại localhost / 127.0.0.1.
+ */
+function publicUrl(value: string | undefined): string {
+  const raw = trim(value);
+  if (!raw) return '';
+  if (!isProductionBundle()) return raw.replace(/\/$/, '') || raw;
+
+  try {
+    const parsed = new URL(raw);
+    if (isLoopbackHost(parsed.hostname)) return '';
+    if (parsed.protocol !== 'https:') return '';
+    return raw.replace(/\/$/, '');
+  } catch {
+    return '';
+  }
+}
+
 export const Env = {
-  bannerJsonUrl: trim(process.env.EXPO_PUBLIC_BANNER_JSON_URL),
+  bannerJsonUrl: publicUrl(process.env.EXPO_PUBLIC_BANNER_JSON_URL),
   bannerAutoScroll: toBool(process.env.EXPO_PUBLIC_BANNER_AUTO_SCROLL, true),
   bannerCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_BANNER_CACHE_TTL_MS, 6 * 60 * 60 * 1000),
 
-  /** @deprecated Windy proxy không còn dùng; thời tiết lấy trực tiếp từ Open-Meteo. */
-  weatherProxyUrl: trim(process.env.EXPO_PUBLIC_WEATHER_PROXY_URL),
+  /** Proxy Windy cho thanh thời tiết Trang chủ. API key chỉ nằm trên server. */
+  weatherProxyUrl: publicUrl(process.env.EXPO_PUBLIC_WEATHER_PROXY_URL),
   weatherCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_WEATHER_CACHE_TTL_MS, 30 * 60 * 1000),
 
-  calendarProxyUrl: trim(process.env.EXPO_PUBLIC_CALENDAR_PROXY_URL),
+  calendarProxyUrl: publicUrl(process.env.EXPO_PUBLIC_CALENDAR_PROXY_URL),
   calendarCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_CALENDAR_CACHE_TTL_MS, 12 * 60 * 60 * 1000),
 
-  holidaysProxyUrl: trim(process.env.EXPO_PUBLIC_HOLIDAYS_PROXY_URL),
+  holidaysProxyUrl: publicUrl(process.env.EXPO_PUBLIC_HOLIDAYS_PROXY_URL),
   googleCalendarApiKey: trim(process.env.EXPO_PUBLIC_GOOGLE_CALENDAR_API_KEY),
   holidaysCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_HOLIDAYS_CACHE_TTL_MS, 24 * 60 * 60 * 1000),
 
-  evnspcProxyUrl: trim(process.env.EXPO_PUBLIC_EVNSPC_PROXY_URL),
+  evnspcProxyUrl: publicUrl(process.env.EXPO_PUBLIC_EVNSPC_PROXY_URL),
   evnspcCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_EVNSPC_CACHE_TTL_MS, 30 * 60 * 1000),
-  /** Chỉ dùng khi dev local và chưa chạy backend proxy. */
+  /** Chỉ dùng khi dev local và chưa chạy backend proxy. Production luôn false nếu không set. */
   useMockOutages: toBool(process.env.EXPO_PUBLIC_USE_MOCK_OUTAGES, false),
 
-  notificationsApiUrl: trim(process.env.EXPO_PUBLIC_NOTIFICATIONS_API_URL),
+  notificationsApiUrl: publicUrl(process.env.EXPO_PUBLIC_NOTIFICATIONS_API_URL),
   easProjectId: trim(process.env.EXPO_PUBLIC_EAS_PROJECT_ID),
 } as const;

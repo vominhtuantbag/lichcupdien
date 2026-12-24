@@ -11,7 +11,7 @@
  */
 import http from 'node:http';
 
-const PORT = Number(process.env.HOLIDAYS_PROXY_PORT || 8789);
+const PORT = Number(process.env.PORT || process.env.HOLIDAYS_PROXY_PORT || 8789);
 const TTL_MS = Number(process.env.HOLIDAYS_PROXY_TTL_MS || 12 * 60 * 60 * 1000);
 const API_KEY = String(process.env.GOOGLE_CALENDAR_API_KEY || process.env.EXPO_PUBLIC_GOOGLE_CALENDAR_API_KEY || '').trim();
 const CALENDAR_IDS = [

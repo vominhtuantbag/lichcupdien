@@ -532,8 +532,8 @@ export async function lookupByCustomerCode(customerCode: string): Promise<Custom
             'Không xác thực được mã khách hàng. Hãy liên hệ Điện lực hoặc xác thực chính chủ trên cổng CSKH EVNSPC.',
         };
       }
-    } catch {
-      // cổng CSKH yêu cầu xác thực — hướng dẫn người dùng
+    } catch (error) {
+      throw error instanceof Error ? error : new Error(evnspcUserMessage(error));
     }
   }
 

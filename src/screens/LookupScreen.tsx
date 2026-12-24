@@ -23,6 +23,7 @@ import { EVNSPC_PORTAL_URL } from '@/config/powerCompanies';
 import { Colors, Layout, Radius, Spacing, Type } from '@/config/theme';
 import { useTabBarInset } from '@/hooks/useTabBarInset';
 import {
+  evnspcUserMessage,
   fetchOutagesByUnit,
   getPowerCompanies,
   getPowerUnits,
@@ -62,6 +63,7 @@ export function LookupScreen() {
   const [resultSubtitle, setResultSubtitle] = useState('');
   const [outages, setOutages] = useState<OutageSlot[] | null>(null);
   const [portalVisible, setPortalVisible] = useState(false);
+  const [catalogNonce, setCatalogNonce] = useState(0);
 
   const selectedCompany = useMemo(
     () => companies.find((item) => item.id === companyId) ?? null,
@@ -78,16 +80,17 @@ export function LookupScreen() {
         if (cancelled) return;
         setCompanies(list);
         setCatalogLoading(false);
+        setError('');
       })
       .catch((err: unknown) => {
         if (cancelled) return;
         setCatalogLoading(false);
-        setError(err instanceof Error ? err.message : 'Không tải được danh sách công ty điện lực');
+        setError(evnspcUserMessage(err) || 'Không tải được danh sách công ty điện lực');
       });
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [catalogNonce]);
 
   useEffect(() => {
     if (!companyId) return;
@@ -102,12 +105,12 @@ export function LookupScreen() {
         if (cancelled) return;
         setUnits([]);
         setUnitsLoading(false);
-        setError(err instanceof Error ? err.message : 'Không tải được danh sách điện lực');
+        setError(evnspcUserMessage(err) || 'Không tải được danh sách điện lực');
       });
     return () => {
       cancelled = true;
     };
-  }, [companyId]);
+  }, [companyId, catalogNonce]);
 
   useEffect(() => {
     if (tab !== 'unit' || !selectedCompany || !selectedUnit) return;
@@ -129,12 +132,12 @@ export function LookupScreen() {
       .catch((err: unknown) => {
         if (cancelled) return;
         setOutages(null);
-        setError(err instanceof Error ? err.message : 'Không tra cứu được lịch cúp');
+        setError(evnspcUserMessage(err) || 'Không tra cứu được lịch cúp');
       });
     return () => {
       cancelled = true;
     };
-  }, [selectedCompany, selectedUnit, tab]);
+  }, [selectedCompany, selectedUnit, tab, catalogNonce]);
 
   const searchByCustomer = async () => {
     const code = customerCode.trim();
@@ -151,7 +154,7 @@ export function LookupScreen() {
       setOutages(lookup.outages ?? []);
     } catch (err) {
       setOutages(null);
-      setError(err instanceof Error ? err.message : 'Không tra cứu được mã khách hàng');
+      setError(evnspcUserMessage(err) || 'Không tra cứu được mã khách hàng');
     } finally {
       setSearching(false);
     }
@@ -224,7 +227,9 @@ export function LookupScreen() {
           {!proxyReady ? (
             <View style={styles.noticeWarn}>
               <AppText size={Type.caption} color={Colors.accent}>
-                Chưa cấu hình proxy EVNSPC. Kết quả đang dùng dữ liệu mẫu.
+                {Env.useMockOutages
+                  ? 'Chưa cấu hình proxy EVNSPC. Kết quả đang dùng dữ liệu mẫu.'
+                  : 'Chưa cấu hình máy chủ EVNSPC HTTPS. Không gọi trực tiếp cổng CSKH từ trình duyệt.'}
               </AppText>
             </View>
           ) : null}
@@ -327,6 +332,22 @@ export function LookupScreen() {
               <AppText size={Type.caption} color={Colors.danger}>
                 {error}
               </AppText>
+              <Pressable
+                style={styles.retryBtn}
+                onPress={() => {
+                  setError('');
+                  setCatalogLoading(true);
+                  setCatalogNonce((value) => value + 1);
+                  if (tab === 'customer' && customerCode.trim()) {
+                    void searchByCustomer();
+                  }
+                }}
+                accessibilityRole="button"
+                accessibilityLabel="Thử lại kết nối EVNSPC">
+                <AppText size={Type.caption} weight="700" color={Colors.primary}>
+                  Thử lại
+                </AppText>
+              </Pressable>
             </View>
           ) : null}
 
@@ -474,5 +495,13 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.dangerSoft,
     borderRadius: Radius.md,
     padding: Spacing.md,
+    gap: Spacing.sm,
+  },
+  retryBtn: {
+    alignSelf: 'flex-start',
+    backgroundColor: Colors.primarySoft,
+    borderRadius: Radius.pill,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
   },
 });

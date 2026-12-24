@@ -1,12 +1,12 @@
 /**
- * @deprecated Thời tiết Trang chủ đã chuyển sang Open-Meteo, không cần proxy Windy.
- * Giữ file này chỉ để tham chiếu lịch sử.
- *
- * Proxy thời tiết Windy Point Forecast.
+ * Proxy thời tiết Windy Point Forecast cho thanh Trang chủ.
  * App gọi GET /?lat=&lon= — API key chỉ nằm trên server (WINDY_API_KEY).
+ * Cache TTL 30 phút. CORS mở cho Expo Web / Vercel.
  *
  * Nguồn: https://www.windy.com/
  * API: POST https://api.windy.com/api/point-forecast/v2
+ *
+ * Deploy riêng (Render/Railway/Fly/VPS) với HTTPS. Không chạy trên Vercel static client.
  */
 import fs from 'node:fs';
 import http from 'node:http';
@@ -14,9 +14,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const PORT = Number(process.env.WEATHER_PROXY_PORT || 8788);
+const PORT = Number(process.env.PORT || process.env.WEATHER_PROXY_PORT || 8788);
 const WINDY_URL = 'https://api.windy.com/api/point-forecast/v2';
-const TTL_MS = 30 * 60 * 1000;
+const TTL_MS = Number(process.env.WEATHER_PROXY_TTL_MS || 30 * 60 * 1000);
 const cache = new Map();
 
 function loadDotEnv() {
@@ -188,10 +188,14 @@ const server = http.createServer(async (req, res) => {
   } catch (error) {
     const status = error.status || 502;
     console.error('[weather-proxy]', error.message);
+    if (hit?.data) {
+      send(res, 200, { ok: true, ...hit.data, cached: true, stale: true });
+      return;
+    }
     send(res, status, { ok: false, error: error.message || 'Không lấy được thời tiết Windy', status });
   }
 });
 
 server.listen(PORT, '0.0.0.0', () => {
-  console.log(`[weather-proxy] listening on http://127.0.0.1:${PORT}`);
+  console.log(`[weather-proxy] listening on 0.0.0.0:${PORT}`);
 });

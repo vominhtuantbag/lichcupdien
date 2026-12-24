@@ -17,7 +17,7 @@ npm install
 copy .env.example .env
 ```
 
-Điền các biến trong `.env` nếu đã có backend proxy. App vẫn chạy được khi để trống nhờ mock/fallback.
+Điền các biến trong `.env` nếu đã có backend proxy. Production không dùng `localhost` / `127.0.0.1`.
 
 ## Chạy ứng dụng
 
@@ -39,7 +39,7 @@ Sau `npx expo start`:
 
 - Android: nhấn `a` hoặc quét QR bằng Expo Go
 - iOS: nhấn `i` (macOS) hoặc quét QR bằng Camera / Expo Go
-- Web: nhấn `w` hoặc mở URL localhost do Metro in ra
+- Web: nhấn `w` hoặc mở URL local do Metro in ra
 
 ## Cấu trúc thư mục
 
@@ -48,31 +48,68 @@ src/
   app/                 # Expo Router (route)
   screens/             # Màn hình
   components/          # UI dùng lại
-  services/            # Adapter GPS, Open-Meteo, banner, lịch, EVNSPC, thông báo
+  services/            # Adapter GPS, Windy, Open-Meteo, banner, lịch, EVNSPC, thông báo
   hooks/
   config/
   types/
   store/
+server/                # Proxy Node (EVNSPC, Windy, ngày lễ) — deploy HTTPS riêng
 public/banners.example.json
+vercel.json            # Build Expo Web SPA trên Vercel
 ```
 
 ## Biến môi trường
 
 Xem đầy đủ trong [`.env.example`](./.env.example).
 
+### Bắt buộc trên Vercel (Web client)
+
+Đặt tại Vercel → Project → Settings → Environment Variables, rồi Redeploy. Các biến `EXPO_PUBLIC_*` được nhúng lúc **build**.
+
+| Biến | Giá trị production |
+| --- | --- |
+| `EXPO_PUBLIC_EVNSPC_PROXY_URL` | URL HTTPS của EVNSPC proxy (không phải localhost) |
+| `EXPO_PUBLIC_WEATHER_PROXY_URL` | URL HTTPS của Windy weather proxy |
+| `EXPO_PUBLIC_USE_MOCK_OUTAGES` | `false` |
+| `EXPO_PUBLIC_HOLIDAYS_PROXY_URL` | URL HTTPS của holidays proxy (khuyến nghị) |
+| `EXPO_PUBLIC_GOOGLE_CALENDAR_API_KEY` | Tuỳ chọn nếu chưa có holidays proxy. Ưu tiên để key trên server. |
+
+### Tuỳ chọn trên Vercel
+
 | Biến | Ý nghĩa |
 | --- | --- |
 | `EXPO_PUBLIC_BANNER_JSON_URL` | JSON 5 banner (GitHub Raw / Supabase / Firebase) |
 | `EXPO_PUBLIC_BANNER_AUTO_SCROLL` | Tự cuộn carousel |
-| `EXPO_PUBLIC_WEATHER_CACHE_TTL_MS` | Cache thời tiết Open-Meteo (mặc định 30 phút) |
-| `EXPO_PUBLIC_CALENDAR_PROXY_URL` | Proxy lịch vạn niên 24h |
-| `EXPO_PUBLIC_HOLIDAYS_PROXY_URL` | Proxy ngày lễ |
-| `EXPO_PUBLIC_GOOGLE_CALENDAR_API_KEY` | Google Calendar Holidays (dev) |
-| `EXPO_PUBLIC_EVNSPC_PROXY_URL` | Proxy lịch cúp EVNSPC |
+| `EXPO_PUBLIC_WEATHER_CACHE_TTL_MS` | Cache thời tiết client (mặc định 30 phút) |
 | `EXPO_PUBLIC_NOTIFICATIONS_API_URL` | API lịch sử / đăng ký push |
-| `GOOGLE_CALENDAR_API_KEY` | Key server cho proxy ngày lễ |
-| `EXPO_PUBLIC_WEATHER_PROXY_URL` | Deprecated — không còn dùng |
-| `WINDY_API_KEY` | Deprecated — không còn dùng |
+| `EXPO_PUBLIC_EAS_PROJECT_ID` | EAS project id |
+
+### Chỉ đặt trên máy chạy proxy (không đưa lên Vercel client)
+
+| Biến | Ý nghĩa |
+| --- | --- |
+| `WINDY_API_KEY` | Key Windy Point Forecast cho `server/weather-proxy.mjs` |
+| `GOOGLE_CALENDAR_API_KEY` | Key server cho `server/holidays-proxy.mjs` (không bắt buộc; thiếu key thì proxy đọc ICS công khai) |
+
+Khi build production, `src/config/env.ts` loại URL `localhost`, `127.0.0.1` và `http://` để bản Vercel không gọi máy local.
+
+## Deploy Vercel (Web)
+
+Repo đã có [`vercel.json`](./vercel.json):
+
+- Build: `npx expo export -p web`
+- Output: `dist`
+- SPA rewrite về `/`
+
+Các proxy EVNSPC / Windy / ngày lễ **không chạy chung** trên Vercel static client. Deploy chúng ra host HTTPS riêng (Render, Railway, Fly.io, VPS), rồi dán URL vào biến Vercel ở trên.
+
+Local:
+
+```bash
+node server/evnspc-proxy/index.mjs
+node server/weather-proxy.mjs
+node server/holidays-proxy.mjs
+```
 
 ## Chỉnh 5 banner bằng Google Sheets / JSON
 
@@ -92,42 +129,42 @@ Khi URL trống hoặc lỗi mạng, app dùng `src/config/defaultBanners.ts` v�
 - Native dùng `expo-location` + reverse geocoding để lấy phường/xã.
 - Web: Geolocation trình duyệt; reverse geocode qua Nominatim; luôn có fallback chọn tay phường/xã.
 
-## Nguồn dữ liệu ngoài (qua proxy)
+## Nguồn dữ liệu
 
-App không scrape HTML trực tiếp từ trình duyệt (CORS). Hãy dựng backend nhỏ:
+- **Trang chủ / thanh thời tiết:** proxy Windy (`EXPO_PUBLIC_WEATHER_PROXY_URL`), cache TTL, fallback bản lưu hoặc thông báo rõ khi proxy thiếu/lỗi.
+- **Chi tiết thời tiết (`/weather-detail`):** Open-Meteo trực tiếp, 15 ngày, 2 thẻ quảng cáo xen sau ngày 5 và 10, pha trăng offline. Hiệu ứng giờ tôn trọng `prefers-reduced-motion`.
+- **Lịch vạn niên:** âm lịch, Can Chi, giờ hoàng đạo tính offline. Không scrape 24h.
+- **Ngày lễ:** proxy Google Calendar, hoặc API key nếu có; thiếu key/proxy thì dùng danh sách offline.
+- **EVNSPC:** chỉ qua `EXPO_PUBLIC_EVNSPC_PROXY_URL`. App không gọi `cskh.evnspc.vn` từ trình duyệt để lấy lịch cúp.
 
-- Open-Meteo (trực tiếp, không cần API key): https://api.open-meteo.com/v1/forecast — Trang chủ lấy current; màn hình `/weather-detail` lấy thêm hourly 24 giờ và daily 15 ngày.
-- Lịch vạn niên: https://www.24h.com.vn/lich-van-nien-c936.html
-- EVNSPC: https://cskh.evnspc.vn/TraCuu/LichNgungGiamCungCapDien
-- Ngày lễ Google Calendar: `node server/holidays-proxy.mjs` rồi đặt `EXPO_PUBLIC_HOLIDAYS_PROXY_URL=http://127.0.0.1:8789`. Proxy gọi Calendar API khi có `GOOGLE_CALENDAR_API_KEY`, nếu không thì đọc lịch ICS công khai. App cache theo tháng và có fallback offline.
-
-`EXPO_PUBLIC_WEATHER_PROXY_URL` và `WINDY_API_KEY` đã deprecated. Khi mất mạng hoặc Open-Meteo lỗi, app hiện cache gần nhất hoặc thông báo **Chưa có dữ liệu mới** thay vì số liệu giả. Bấm chip thời tiết trên Trang chủ để mở `/weather-detail`. Âm lịch luôn có thuật toán offline dự phòng.
+Khi mất mạng, app hiện cache gần nhất hoặc thông báo trạng thái, không dùng số liệu giả (trừ khi `EXPO_PUBLIC_USE_MOCK_OUTAGES=true` lúc dev).
 
 ## EVNSPC — không scrape trực tiếp từ app/trình duyệt
 
 Cổng CSKH EVNSPC dùng HTML, CORS và cơ chế bảo mật/xác thực. App **không** gọi thẳng trang này từ trình duyệt hoặc WebView để lấy JSON lịch cúp.
 
-Repo đã kèm proxy local tại `server/evnspc-proxy` (cache TTL 45 phút):
+Repo đã kèm proxy tại `server/evnspc-proxy` (cache TTL 45 phút):
 
 ```bash
 node server/evnspc-proxy/index.mjs
 node server/evnspc-proxy/test-tinh-bien.mjs
 ```
 
-Đặt `EXPO_PUBLIC_EVNSPC_PROXY_URL=http://127.0.0.1:8787` rồi khởi động lại Metro. Endpoint:
+Local: `EXPO_PUBLIC_EVNSPC_PROXY_URL=http://127.0.0.1:8787`. Production: URL HTTPS public.
+
+Endpoint:
 
 - `GET {EXPO_PUBLIC_EVNSPC_PROXY_URL}/companies`
 - `GET {EXPO_PUBLIC_EVNSPC_PROXY_URL}/units?companyId=&company=`
 - `GET {EXPO_PUBLIC_EVNSPC_PROXY_URL}/outages?companyId=&unitId=&company=&unit=&from=&to=`
 - `GET {EXPO_PUBLIC_EVNSPC_PROXY_URL}/customer?code=` (tuỳ chọn; mã khách hàng thường cần xác thực chính chủ)
 
-Tra cứu theo **Mã khách hàng** trên cổng CSKH có thể yêu cầu liên hệ Điện lực hoặc đăng nhập chính chủ. App chỉ lưu mã, hướng dẫn mở cổng, và dùng cache nếu backend đã đồng bộ được.
-
-Khi `EXPO_PUBLIC_EVNSPC_PROXY_URL` trống, Trang chủ hiện **Chưa cấu hình proxy / Fallback mẫu**. Khi proxy đã cấu hình mà lỗi, app báo lỗi thật, không thay bằng dữ liệu mẫu.
+Khi proxy thiếu hoặc lỗi, UI báo trạng thái kết nối và có nút **Thử lại**. Map `company` / `unit` được giữ khi thêm cơ sở; đổi cơ sở mặc định sẽ ghi lại AsyncStorage và làm mới lịch tuần.
 
 ## Kiểm tra chất lượng
 
 ```bash
 npx @expo/agent-cli typecheck
 npx @expo/agent-cli lint
+npx expo export --platform web
 ```

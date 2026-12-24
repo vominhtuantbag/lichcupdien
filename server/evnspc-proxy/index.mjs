@@ -11,7 +11,7 @@
 import http from 'node:http';
 import { fetchCompanies, fetchOutages, fetchUnits } from './scrape.mjs';
 
-const PORT = Number(process.env.EVNSPC_PROXY_PORT || 8787);
+const PORT = Number(process.env.PORT || process.env.EVNSPC_PROXY_PORT || 8787);
 const TTL_MS = Number(process.env.EVNSPC_PROXY_TTL_MS || 45 * 60 * 1000);
 const cache = new Map();
 

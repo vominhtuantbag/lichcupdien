@@ -18,6 +18,7 @@ import { AppText } from '@/components/ui/AppText';
 import { EVNSPC_PORTAL_URL } from '@/config/powerCompanies';
 import { Colors, Layout, Radius, Spacing } from '@/config/theme';
 import {
+  evnspcUserMessage,
   getPowerCompanies,
   getPowerUnits,
   lookupByCustomerCode,
@@ -221,6 +222,7 @@ function AddSiteSheet({
   const [unitsReadyFor, setUnitsReadyFor] = useState('');
   const [saving, setSaving] = useState(false);
   const [catalogError, setCatalogError] = useState('');
+  const [catalogNonce, setCatalogNonce] = useState(0);
   const [picker, setPicker] = useState<'company' | 'unit' | null>(null);
   const loadingUnits = Boolean(companyId) && unitsReadyFor !== companyId;
 
@@ -239,12 +241,12 @@ function AddSiteSheet({
       })
       .catch((error: unknown) => {
         if (cancelled) return;
-        setCatalogError(error instanceof Error ? error.message : 'Không tải được danh mục EVNSPC');
+        setCatalogError(evnspcUserMessage(error) || 'Không tải được danh mục EVNSPC');
       });
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [catalogNonce]);
 
   useEffect(() => {
     if (!companyId) return;
@@ -261,12 +263,12 @@ function AddSiteSheet({
         if (cancelled) return;
         setUnits([]);
         setUnitsReadyFor(companyId);
-        setCatalogError(error instanceof Error ? error.message : 'Không tải được danh sách điện lực');
+        setCatalogError(evnspcUserMessage(error) || 'Không tải được danh sách điện lực');
       });
     return () => {
       cancelled = true;
     };
-  }, [companyId]);
+  }, [companyId, catalogNonce]);
 
   const selectedCompany = useMemo(
     () => companies.find((item) => item.id === companyId) ?? null,
@@ -367,9 +369,23 @@ function AddSiteSheet({
 
           <ScrollView contentContainerStyle={styles.sheetBody} keyboardShouldPersistTaps="handled">
             {catalogError ? (
-              <AppText size={12} color={Colors.danger}>
-                {catalogError}
-              </AppText>
+              <View style={styles.catalogError}>
+                <AppText size={12} color={Colors.danger}>
+                  {catalogError}
+                </AppText>
+                <Pressable
+                  onPress={() => {
+                    setCatalogError('');
+                    setUnitsReadyFor('');
+                    setCatalogNonce((value) => value + 1);
+                  }}
+                  accessibilityRole="button"
+                  accessibilityLabel="Thử lại kết nối EVNSPC">
+                  <AppText size={12} weight="700" color={Colors.primary}>
+                    Thử lại
+                  </AppText>
+                </Pressable>
+              </View>
             ) : null}
             {tab === 'unit' ? (
               <>
@@ -626,6 +642,12 @@ const styles = StyleSheet.create({
     padding: Spacing.md,
   },
   noticeText: { flex: 1 },
+  catalogError: {
+    backgroundColor: Colors.dangerSoft,
+    borderRadius: Radius.md,
+    padding: Spacing.md,
+    gap: 8,
+  },
   portalBtn: {
     flexDirection: 'row',
     alignItems: 'center',

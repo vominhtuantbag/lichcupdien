@@ -2,11 +2,8 @@
  * Adapter lịch vạn niên + ngày lễ trong tháng.
  *
  * Lịch vạn niên:
- * Nguồn tham chiếu: https://www.24h.com.vn/lich-van-nien-c936.html
- * App không scrape trực tiếp 24h (CORS + HTML). Backend proxy nên trả JSON:
- *   GET {EXPO_PUBLIC_CALENDAR_PROXY_URL}?date=YYYY-MM-DD
- *   { "solarDate": "23/12/2026", "lunarDate": "15/11/2026", "canChiDay": "..." }
- * Nếu proxy thiếu/lỗi: tính âm lịch offline (Hồ Ngọc Đức, UTC+7).
+ * Âm lịch, Can Chi và giờ hoàng đạo tính offline (Hồ Ngọc Đức, UTC+7).
+ * Không scrape 24h.com.vn và không phụ thuộc proxy lịch.
  *
  * Ngày lễ:
  * 1. Proxy EXPO_PUBLIC_HOLIDAYS_PROXY_URL?year=&month=
@@ -19,19 +16,9 @@
 import { Env } from '@/config/env';
 import { filterHolidaysInMonth, getFallbackHolidays } from '@/config/holidays';
 import { fetchJson, readCache, readCacheAllowStale, writeCache } from '@/services/cache';
-import { convertSolar2Lunar, getCanChiYear } from '@/services/lunarCalendar';
+import { convertSolar2Lunar, getCanChiDay } from '@/services/lunarCalendar';
 import type { CalendarInfo, HolidayItem } from '@/types';
 import { formatLunar, formatSolar, pad2, toIsoDate } from '@/utils/date';
-
-interface CalendarProxyResponse {
-  solarDate?: string;
-  lunarDate?: string;
-  lunarDay?: number;
-  lunarMonth?: number;
-  lunarYear?: number;
-  leap?: boolean;
-  canChiDay?: string;
-}
 
 export function getOfflineCalendar(date = new Date()): CalendarInfo {
   const lunar = convertSolar2Lunar(date.getDate(), date.getMonth() + 1, date.getFullYear());
@@ -39,41 +26,17 @@ export function getOfflineCalendar(date = new Date()): CalendarInfo {
     solarDate: formatSolar(date),
     lunarDate: formatLunar(lunar.day, lunar.month, lunar.year),
     lunar,
-    canChiDay: getCanChiYear(lunar.year),
+    canChiDay: getCanChiDay(date.getDate(), date.getMonth() + 1, date.getFullYear()),
     source: 'offline',
   };
 }
 
+/** Âm lịch / Can Chi luôn tính offline — không phụ thuộc scrape 24h. */
 export async function getCalendarInfo(date = new Date()): Promise<CalendarInfo> {
   const iso = toIsoDate(date);
   const cacheKey = `calendar:${iso}`;
   const cached = await readCache<CalendarInfo>(cacheKey);
-  if (cached) return { ...cached, source: 'cache' };
-
-  if (Env.calendarProxyUrl) {
-    try {
-      const url = `${Env.calendarProxyUrl}${Env.calendarProxyUrl.includes('?') ? '&' : '?'}date=${iso}`;
-      const payload = await fetchJson<CalendarProxyResponse>(url);
-      const offline = getOfflineCalendar(date);
-      const lunar = {
-        day: payload.lunarDay ?? offline.lunar.day,
-        month: payload.lunarMonth ?? offline.lunar.month,
-        year: payload.lunarYear ?? offline.lunar.year,
-        leap: payload.leap ?? offline.lunar.leap,
-      };
-      const info: CalendarInfo = {
-        solarDate: payload.solarDate || offline.solarDate,
-        lunarDate: payload.lunarDate || formatLunar(lunar.day, lunar.month, lunar.year),
-        lunar,
-        canChiDay: payload.canChiDay || offline.canChiDay,
-        source: '24h',
-      };
-      await writeCache(cacheKey, info, Env.calendarCacheTtlMs);
-      return info;
-    } catch {
-      // rơi xuống offline
-    }
-  }
+  if (cached?.lunar && cached.solarDate) return { ...cached, source: cached.source === 'offline' ? 'offline' : 'cache' };
 
   const offline = getOfflineCalendar(date);
   await writeCache(cacheKey, offline, Env.calendarCacheTtlMs);
@@ -125,6 +88,7 @@ export function normalizeHolidays(items: HolidayItem[]): HolidayItem[] {
 }
 
 async function fetchGoogleHolidays(year: number, month: number): Promise<HolidayItem[]> {
+  if (!Env.googleCalendarApiKey) return [];
   const { timeMin, timeMax } = monthRange(year, month);
   for (const calendarId of GOOGLE_VN_HOLIDAY_CALENDARS) {
     const url =
@@ -191,7 +155,7 @@ export async function getHolidaysForMonth(year: number, month: number): Promise<
         return list;
       }
     } catch {
-      // CORS hoặc key sai → cache cũ / fallback
+      // CORS, key sai hoặc thiếu quyền → cache cũ / fallback offline
     }
   }
 
