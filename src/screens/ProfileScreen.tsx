@@ -161,7 +161,14 @@ export function ProfileScreen() {
             Thời tiết: Open-Meteo
           </AppText>
           <AppText size={12} color={Colors.textSecondary}>
-            EVNSPC: {Env.evnspcProxyUrl ? 'proxy' : 'dữ liệu mẫu'}
+            EVNSPC:{' '}
+            {Env.outagesSnapshotUrl
+              ? 'snapshot GitHub'
+              : Env.evnspcProxyUrl
+                ? 'proxy'
+                : Env.useMockOutages
+                  ? 'dữ liệu mẫu'
+                  : 'chưa cấu hình'}
           </AppText>
         </View>
       </ScrollView>

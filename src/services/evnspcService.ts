@@ -12,6 +12,8 @@
  *   GET {base}/outages?companyId=&unitId=&company=&unit=&from=&to=
  *   GET {base}/customer?code=
  */
+import { Platform } from 'react-native';
+
 import { Env } from '@/config/env';
 import {
   EVNSPC_PORTAL_URL,
@@ -96,9 +98,10 @@ function allowMockOutages(): boolean {
 
 function logEvnspc(level: 'info' | 'warn', message: string, extra?: Record<string, unknown>) {
   const payload = {
-    proxy: Env.evnspcProxyUrl || '(trống)',
-    snapshot: Env.outagesSnapshotUrl || '(trống)',
-    mock: Env.useMockOutages,
+    platform: Platform.OS,
+    evnspcProxyUrl: Env.evnspcProxyUrl || '(trống)',
+    outagesSnapshotUrl: Env.outagesSnapshotUrl || '(trống)',
+    useMockOutages: Env.useMockOutages,
     ...extra,
   };
   if (level === 'warn') console.warn(`[evnspc] ${message}`, payload);
@@ -655,12 +658,19 @@ export async function fetchOutagesByUnit(
   }
 
   if (Env.outagesSnapshotUrl) {
-    const loaded = await loadOutageSnapshot(force);
-    const company = names?.companyName || findSeedCompany(companyId)?.name || companyId;
-    const unit = names?.unitName || findSeedUnit(unitId)?.name || unitId;
-    const items = filterSnapshotItems(loaded.snapshot.items, weekRange, company, unit);
-    await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
-    return items;
+    try {
+      const loaded = await loadOutageSnapshot(force);
+      const company = names?.companyName || findSeedCompany(companyId)?.name || companyId;
+      const unit = names?.unitName || findSeedUnit(unitId)?.name || unitId;
+      const items = filterSnapshotItems(loaded.snapshot.items, weekRange, company, unit);
+      await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
+      return items;
+    } catch (error) {
+      if (!Env.evnspcProxyUrl) throw error;
+      logEvnspc('warn', 'unit-snapshot-failed-using-proxy', {
+        raw: error instanceof Error ? error.message : String(error),
+      });
+    }
   }
 
   if (Env.evnspcProxyUrl) {
@@ -770,15 +780,22 @@ export async function getOutages(params: {
   if (cached) return cached;
 
   if (Env.outagesSnapshotUrl) {
-    const loaded = await loadOutageSnapshot();
-    const items = filterSnapshotItems(
-      loaded.snapshot.items,
-      { from: params.from, to: params.to },
-      undefined,
-      params.ward,
-    );
-    await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
-    return items;
+    try {
+      const loaded = await loadOutageSnapshot();
+      const items = filterSnapshotItems(
+        loaded.snapshot.items,
+        { from: params.from, to: params.to },
+        undefined,
+        params.ward,
+      );
+      await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
+      return items;
+    } catch (error) {
+      if (!Env.evnspcProxyUrl) throw error;
+      logEvnspc('warn', 'outages-snapshot-failed-using-proxy', {
+        raw: error instanceof Error ? error.message : String(error),
+      });
+    }
   }
 
   if (Env.evnspcProxyUrl) {
@@ -828,28 +845,38 @@ export async function getWeeklyOutagesForFacilities(
   const range = { from: week[0].isoDate, to: week[6].isoDate };
 
   try {
+    logEvnspc('info', 'weekly-sync-start', { force, facilities: facilities.length });
+
     if (!hasLiveOutageSource()) {
+      logEvnspc('warn', 'unconfigured-no-proxy-or-snapshot');
       return mockOrUnconfigured(range);
     }
 
     if (Env.outagesSnapshotUrl) {
-      const loaded = await loadOutageSnapshot(force);
-      const items = filterSnapshotForFacilities(loaded.snapshot.items, range, facilities);
-      if (loaded.stale) {
+      try {
+        const loaded = await loadOutageSnapshot(force);
+        const items = filterSnapshotForFacilities(loaded.snapshot.items, range, facilities);
+        if (loaded.stale) {
+          return {
+            items,
+            sync: {
+              status: 'error',
+              updatedAt: loaded.snapshot.updatedAt,
+              recordCount: items.length,
+              message: loaded.message || `Cập nhật lúc ${formatUpdatedAt(loaded.snapshot.updatedAt)} · chưa kết nối được bản mới`,
+            },
+          };
+        }
         return {
           items,
-          sync: {
-            status: 'error',
-            updatedAt: loaded.snapshot.updatedAt,
-            recordCount: items.length,
-            message: loaded.message || `Cập nhật lúc ${formatUpdatedAt(loaded.snapshot.updatedAt)} · chưa kết nối được bản mới`,
-          },
+          sync: liveSyncState(loaded.snapshot.updatedAt, items.length),
         };
+      } catch (error) {
+        if (!Env.evnspcProxyUrl) throw error;
+        logEvnspc('warn', 'weekly-snapshot-failed-using-proxy', {
+          raw: error instanceof Error ? error.message : String(error),
+        });
       }
-      return {
-        items,
-        sync: liveSyncState(loaded.snapshot.updatedAt, items.length),
-      };
     }
 
     if (!facilities.length) {
@@ -912,13 +939,19 @@ export async function getWeeklyOutagesForFacilities(
       const stale = await staleSnapshotResult(facilities, range);
       if (stale) return stale;
     }
-    if (allowMockOutages() && !hasLiveOutageSource()) return mockOrUnconfigured(range);
+    if (!hasLiveOutageSource()) {
+      logEvnspc('warn', 'unconfigured-no-proxy-or-snapshot');
+      return mockOrUnconfigured(range);
+    }
     if (allowMockOutages()) {
-      logEvnspc('warn', 'proxy-failed-using-mock', {
+      logEvnspc('warn', 'live-source-failed-using-mock', {
         raw: error instanceof Error ? error.message : String(error),
       });
       return mockOrUnconfigured(range);
     }
+    logEvnspc('warn', 'live-source-failed', {
+      raw: error instanceof Error ? error.message : String(error),
+    });
     return { items: [], sync: errorSyncState(error) };
   }
 }

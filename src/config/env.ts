@@ -1,8 +1,17 @@
 /**
  * Đọc biến môi trường Expo (EXPO_PUBLIC_*).
  * Truy cập tĩnh từng biến để Metro/Expo inline được lúc bundle.
- * Production (Vercel): bỏ URL localhost/http để client không gọi máy local.
+ * Production (Vercel / APK release): bỏ URL localhost/http để client không gọi máy local.
  */
+import { Platform } from 'react-native';
+
+/** Snapshot lịch cúp công khai trên GitHub nhánh data. Dùng khi production chưa set URL. */
+export const DEFAULT_OUTAGES_SNAPSHOT_URL =
+  'https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/outages-latest.json';
+
+/** Snapshot thông báo công khai trên GitHub nhánh data. Dùng khi production chưa set URL. */
+export const DEFAULT_NOTIFICATIONS_SNAPSHOT_URL =
+  'https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/notifications-latest.json';
 
 function trim(value: string | undefined): string {
   return typeof value === 'string' ? value.trim() : '';
@@ -48,6 +57,21 @@ function publicUrl(value: string | undefined): string {
   }
 }
 
+function productionSnapshotUrl(resolved: string, fallback: string): string {
+  if (resolved) return resolved;
+  return isProductionBundle() ? fallback : '';
+}
+
+const resolvedEvnspcProxyUrl = publicUrl(process.env.EXPO_PUBLIC_EVNSPC_PROXY_URL);
+const resolvedOutagesSnapshotUrl = productionSnapshotUrl(
+  publicUrl(process.env.EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL),
+  DEFAULT_OUTAGES_SNAPSHOT_URL,
+);
+const resolvedNotificationsSnapshotUrl = productionSnapshotUrl(
+  publicUrl(process.env.EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL),
+  DEFAULT_NOTIFICATIONS_SNAPSHOT_URL,
+);
+
 export const Env = {
   bannerJsonUrl: publicUrl(process.env.EXPO_PUBLIC_BANNER_JSON_URL),
   bannerAutoScroll: toBool(process.env.EXPO_PUBLIC_BANNER_AUTO_SCROLL, true),
@@ -62,16 +86,16 @@ export const Env = {
   googleCalendarApiKey: trim(process.env.EXPO_PUBLIC_GOOGLE_CALENDAR_API_KEY),
   holidaysCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_HOLIDAYS_CACHE_TTL_MS, 24 * 60 * 60 * 1000),
 
-  evnspcProxyUrl: publicUrl(process.env.EXPO_PUBLIC_EVNSPC_PROXY_URL),
+  evnspcProxyUrl: resolvedEvnspcProxyUrl,
   /** JSON snapshot lịch cúp trên GitHub (nhánh data hoặc Release). Cập nhật file không cần redeploy Vercel. */
-  outagesSnapshotUrl: publicUrl(process.env.EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL),
+  outagesSnapshotUrl: resolvedOutagesSnapshotUrl,
   evnspcCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_EVNSPC_CACHE_TTL_MS, 30 * 60 * 1000),
   /** Chỉ dùng khi dev local và chưa chạy backend proxy. Production luôn false nếu không set. */
   useMockOutages: toBool(process.env.EXPO_PUBLIC_USE_MOCK_OUTAGES, false),
 
   notificationsApiUrl: publicUrl(process.env.EXPO_PUBLIC_NOTIFICATIONS_API_URL),
   /** JSON thông báo đã gửi trên GitHub (nhánh data). Cập nhật file không cần redeploy Vercel. */
-  notificationsSnapshotUrl: publicUrl(process.env.EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL),
+  notificationsSnapshotUrl: resolvedNotificationsSnapshotUrl,
   notificationsCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_NOTIFICATIONS_CACHE_TTL_MS, 5 * 60 * 1000),
   easProjectId: trim(process.env.EXPO_PUBLIC_EAS_PROJECT_ID),
 
@@ -79,3 +103,11 @@ export const Env = {
   supabaseUrl: publicUrl(process.env.EXPO_PUBLIC_SUPABASE_URL),
   supabaseAnonKey: trim(process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY),
 } as const;
+
+console.info('[env] resolved', {
+  platform: Platform.OS,
+  production: isProductionBundle(),
+  evnspcProxyUrl: Env.evnspcProxyUrl || '(trống)',
+  outagesSnapshotUrl: Env.outagesSnapshotUrl || '(trống)',
+  useMockOutages: Env.useMockOutages,
+});

@@ -17,7 +17,7 @@ npm install
 copy .env.example .env
 ```
 
-Điền các biến trong `.env` nếu đã có backend proxy. Production không dùng `localhost` / `127.0.0.1`.
+Điền các biến trong `.env` nếu đã có backend proxy. Production Web và APK không dùng `localhost` / `127.0.0.1`.
 
 ## Chạy ứng dụng
 
@@ -96,7 +96,26 @@ Xem đầy đủ trong [`.env.example`](./.env.example).
 | `GOOGLE_CALENDAR_API_KEY` | Key server cho `server/holidays-proxy.mjs` (không bắt buộc; thiếu key thì proxy đọc ICS công khai) |
 | `SUPABASE_URL` / `SUPABASE_SERVICE_ROLE_KEY` / `EXPO_ACCESS_TOKEN` | GitHub Actions secrets để đọc token và gửi Expo Push |
 
-Khi build production, `src/config/env.ts` loại URL `localhost`, `127.0.0.1` và `http://` để bản Vercel không gọi máy local.
+Khi build production, `src/config/env.ts` loại URL `localhost`, `127.0.0.1` và `http://` để bản Vercel / APK không gọi máy local. Nếu `EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL` trống lúc release, app dùng snapshot GitHub mặc định `https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/outages-latest.json`. Chỉ báo **Chưa cấu hình** khi cả proxy lẫn snapshot đều không dùng được.
+
+### EAS Build (APK preview / production)
+
+`.env` local bị gitignore nên **không** lên máy EAS. Profile `preview` (APK) và `production` trong [`eas.json`](./eas.json) đã gắn `environment` tương ứng và các URL snapshot HTTPS công khai.
+
+Trước khi build lại APK, dán thêm vào Expo → Project → Environment variables cho **preview** và **production**:
+
+| Biến | Giá trị |
+| --- | --- |
+| `EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL` | `https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/outages-latest.json` |
+| `EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL` | `https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/notifications-latest.json` |
+| `EXPO_PUBLIC_USE_MOCK_OUTAGES` | `false` |
+| `EXPO_PUBLIC_EAS_PROJECT_ID` | `a38b6963-d9c7-46c8-a882-7de7b1e32c0b` |
+| `EXPO_PUBLIC_SUPABASE_URL` | URL project Supabase |
+| `EXPO_PUBLIC_SUPABASE_ANON_KEY` | Anon / publishable key |
+| `EXPO_PUBLIC_HOLIDAYS_PROXY_URL` | URL HTTPS holidays proxy nếu có |
+| `EXPO_PUBLIC_EVNSPC_PROXY_URL` | URL HTTPS EVNSPC proxy nếu chưa dùng snapshot |
+
+Không dán `http://127.0.0.1:8787` hay `http://127.0.0.1:8789` vào EAS.
 
 ## Deploy Vercel (Web)
 
@@ -155,7 +174,7 @@ node server/evnspc-proxy/index.mjs
 node server/evnspc-proxy/test-tinh-bien.mjs
 ```
 
-Local: `EXPO_PUBLIC_EVNSPC_PROXY_URL=http://127.0.0.1:8787`. Production: URL HTTPS public.
+Local: `EXPO_PUBLIC_EVNSPC_PROXY_URL=http://127.0.0.1:8787`. Production / APK: snapshot GitHub HTTPS, hoặc URL proxy HTTPS.
 
 Endpoint:
 
