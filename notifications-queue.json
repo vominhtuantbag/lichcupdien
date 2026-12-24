@@ -1,0 +1,13 @@
+[
+  {
+    "id": "test-001",
+    "title": "Test thông báo Lịch Cúp Điện",
+    "body": "Kiểm tra chuông thông báo trên Web thành công!",
+    "targetUnits": [],
+    "audience": "all",
+    "priority": "normal",
+    "scheduledAt": "2026-12-24T19:00:00+07:00",
+    "deepLink": "/",
+    "status": "scheduled"
+  }
+]
