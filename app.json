@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Lịch Cúp Điện",
-    "slug": "lichcupdien",
+    "slug": "lich-cup-dien",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
