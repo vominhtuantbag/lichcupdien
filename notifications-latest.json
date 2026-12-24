@@ -1,9 +1,25 @@
 {
   "ok": true,
   "source": "github-snapshot",
-  "updatedAt": "2026-12-24T13:12:07.501Z",
-  "count": 1,
+  "updatedAt": "2026-12-25T01:20:07+07:00",
+  "count": 2,
   "items": [
+    {
+      "id": "auto-outage-dien-luc-long-thanh-2026-12-25",
+      "title": "Hôm nay cúp điện · Điện lực Long Thành",
+      "body": "Điện lực Long Thành có lịch ngừng cung cấp điện: 04:00 - 05:30.",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-25T01:20:07+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-25T01:20:07+07:00",
+      "channel": "outage",
+      "date": "2026-12-25"
+    },
     {
       "id": "test-001",
       "title": "Test thông báo Lịch Cúp Điện",
