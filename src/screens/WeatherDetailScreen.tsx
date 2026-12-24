@@ -22,18 +22,20 @@ import { WeatherHeroCard } from '@/components/weather/WeatherHeroCard';
 import { AppText } from '@/components/ui/AppText';
 import { resolveWeatherAds } from '@/config/weatherAds';
 import { Colors, Layout, Radius, Spacing, Type } from '@/config/theme';
+import { useTabBarInset } from '@/hooks/useTabBarInset';
 import { getFallbackLocation } from '@/services/locationService';
 import { forecastToWeatherInfo, getWeatherForecast } from '@/services/weatherService';
 import { useAppStore } from '@/store/appStore';
 import type { WeatherForecast } from '@/types';
 import { getMoonPhase } from '@/utils/moonPhase';
 
-export function WeatherDetailScreen() {
+export function WeatherDetailScreen({ asTab = false }: { asTab?: boolean }) {
   const location = useAppStore((s) => s.location);
   const banners = useAppStore((s) => s.banners);
   const refreshLocationAndWeather = useAppStore((s) => s.refreshLocationAndWeather);
   const locationLoading = useAppStore((s) => s.locationLoading);
   const insets = useSafeAreaInsets();
+  const tabInset = useTabBarInset();
 
   const [forecast, setForecast] = useState<WeatherForecast | null>(null);
   const [loading, setLoading] = useState(true);
@@ -43,7 +45,7 @@ export function WeatherDetailScreen() {
 
   const ads = useMemo(() => resolveWeatherAds(banners), [banners]);
   const moon = getMoonPhase();
-  const bottomPad = STICKY_AD_HEIGHT + Math.max(insets.bottom, 8) + Spacing.lg;
+  const bottomPad = STICKY_AD_HEIGHT + Math.max(insets.bottom, 8) + Spacing.lg + (asTab ? tabInset : 0);
   const latitude = location.coords?.latitude;
   const longitude = location.coords?.longitude;
   const ward = location.ward;
@@ -103,13 +105,17 @@ export function WeatherDetailScreen() {
     <SafeAreaView style={styles.safe} edges={['top']}>
       <View style={styles.phone}>
         <View style={styles.header}>
-          <Pressable
-            style={styles.iconBtn}
-            onPress={() => router.back()}
-            accessibilityRole="button"
-            accessibilityLabel="Quay lại Trang chủ">
-            <Ionicons name="chevron-back" size={22} color={Colors.primary} />
-          </Pressable>
+          {asTab ? (
+            <View style={styles.iconBtn} />
+          ) : (
+            <Pressable
+              style={styles.iconBtn}
+              onPress={() => router.back()}
+              accessibilityRole="button"
+              accessibilityLabel="Quay lại Trang chủ">
+              <Ionicons name="chevron-back" size={22} color={Colors.primary} />
+            </Pressable>
+          )}
           <AppText size={Type.title} weight="800" numberOfLines={1} style={styles.ward}>
             {location.displayName}
           </AppText>
@@ -170,7 +176,7 @@ export function WeatherDetailScreen() {
           </ScrollView>
         ) : null}
 
-        <StickyBottomAdBanner ad={ads.sticky} />
+        <StickyBottomAdBanner ad={ads.sticky} bottomOffset={asTab ? tabInset : 0} />
       </View>
     </SafeAreaView>
   );

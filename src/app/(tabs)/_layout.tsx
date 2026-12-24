@@ -6,7 +6,6 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/AppText';
 import { Colors, Layout, Radius, Shadow, Spacing, Type } from '@/config/theme';
-import { useUnreadCount } from '@/store/appStore';
 
 const TABS: {
   name: string;
@@ -15,15 +14,14 @@ const TABS: {
   iconActive: keyof typeof Ionicons.glyphMap;
 }[] = [
   { name: 'index', label: 'Trang chủ', icon: 'home-outline', iconActive: 'home' },
+  { name: 'weather', label: 'Thời tiết', icon: 'partly-sunny-outline', iconActive: 'partly-sunny' },
   { name: 'search', label: 'Tra cứu', icon: 'search-outline', iconActive: 'search' },
-  { name: 'map', label: 'Bản đồ', icon: 'location-outline', iconActive: 'location' },
-  { name: 'notifications', label: 'Thông báo', icon: 'notifications-outline', iconActive: 'notifications' },
+  { name: 'calendar', label: 'Lịch vạn niên', icon: 'calendar-outline', iconActive: 'calendar' },
   { name: 'profile', label: 'Cá nhân', icon: 'person-outline', iconActive: 'person' },
 ];
 
 function CustomTabBar({ state, navigateToTab }: BottomTabBarProps) {
   const insets = useSafeAreaInsets();
-  const unread = useUnreadCount();
 
   return (
     <View pointerEvents="box-none" style={[styles.dock, { paddingBottom: Math.max(insets.bottom, Spacing.sm) }]}>
@@ -35,9 +33,10 @@ function CustomTabBar({ state, navigateToTab }: BottomTabBarProps) {
         />
         <View style={styles.barTint} />
         <View style={styles.bar}>
-          {state.routes.map((route, index) => {
-            const meta = TABS.find((tab) => tab.name === route.name);
-            if (!meta) return null;
+          {TABS.map((meta) => {
+            const index = state.routes.findIndex((route) => route.name === meta.name);
+            const route = state.routes[index];
+            if (!route) return null;
             const focused = state.index === index;
             return (
               <Pressable
@@ -52,12 +51,12 @@ function CustomTabBar({ state, navigateToTab }: BottomTabBarProps) {
                     size={20}
                     color={focused ? Colors.primary : Colors.tabInactive}
                   />
-                  {meta.name === 'notifications' && unread > 0 ? <View style={styles.dot} /> : null}
                 </View>
                 <AppText
                   size={Type.micro}
                   weight={focused ? '700' : '500'}
-                  color={focused ? Colors.primary : Colors.tabInactive}>
+                  color={focused ? Colors.primary : Colors.tabInactive}
+                  numberOfLines={1}>
                   {meta.label}
                 </AppText>
               </Pressable>
@@ -78,10 +77,12 @@ export default function TabsLayout() {
         tabBarStyle: { position: 'absolute', backgroundColor: 'transparent', borderTopWidth: 0, elevation: 0 },
       }}>
       <Tabs.Screen name="index" options={{ title: 'Trang chủ' }} />
+      <Tabs.Screen name="weather" options={{ title: 'Thời tiết' }} />
       <Tabs.Screen name="search" options={{ title: 'Tra cứu' }} />
-      <Tabs.Screen name="map" options={{ title: 'Bản đồ' }} />
-      <Tabs.Screen name="notifications" options={{ title: 'Thông báo' }} />
+      <Tabs.Screen name="calendar" options={{ title: 'Lịch vạn niên' }} />
       <Tabs.Screen name="profile" options={{ title: 'Cá nhân' }} />
+      <Tabs.Screen name="map" options={{ href: null }} />
+      <Tabs.Screen name="notifications" options={{ href: null }} />
     </Tabs>
   );
 }
@@ -128,14 +129,5 @@ const styles = StyleSheet.create({
   },
   iconWrapActive: {
     backgroundColor: Colors.primarySoft,
-  },
-  dot: {
-    position: 'absolute',
-    top: 2,
-    right: 4,
-    width: 7,
-    height: 7,
-    borderRadius: 4,
-    backgroundColor: Colors.danger,
   },
 });

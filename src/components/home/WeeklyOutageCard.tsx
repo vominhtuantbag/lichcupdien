@@ -4,6 +4,7 @@ import Animated, { FadeIn, FadeOut, LinearTransition } from 'react-native-reanim
 
 import { BentoCard } from '@/components/ui/BentoCard';
 import { AppText } from '@/components/ui/AppText';
+import { visibleFavoriteLocations } from '@/config/favorites';
 import { Colors, Layout, Radius, Spacing, Type } from '@/config/theme';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { useWeekDays } from '@/hooks/useWeekDays';
@@ -16,7 +17,7 @@ export function WeeklyOutageCard() {
   const reduceMotion = useReducedMotion();
   const selectedDayIso = useAppStore((s) => s.selectedDayIso);
   const setSelectedDayIso = useAppStore((s) => s.setSelectedDayIso);
-  const facilities = useAppStore((s) => s.facilities);
+  const facilities = visibleFavoriteLocations(useAppStore((s) => s.facilities));
   const selectedFacilityId = useAppStore((s) => s.selectedFacilityId);
   const setSelectedFacilityId = useAppStore((s) => s.setSelectedFacilityId);
   const weekOutages = useAppStore((s) => s.weekOutages);

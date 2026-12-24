@@ -15,6 +15,11 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { EvnspcPortalModal } from '@/components/EvnspcPortalModal';
 import { AppText } from '@/components/ui/AppText';
+import {
+  FREE_FAVORITE_LIMIT_MESSAGE,
+  MAX_FAVORITE_LOCATIONS,
+  canAddFavoriteLocation,
+} from '@/config/favorites';
 import { EVNSPC_PORTAL_URL } from '@/config/powerCompanies';
 import { Colors, Layout, Radius, Spacing } from '@/config/theme';
 import {
@@ -42,6 +47,8 @@ function iconForName(name: string): FacilityIcon {
 export function TrackedSitesScreen() {
   const facilities = useAppStore((s) => s.facilities);
   const saveFacilities = useAppStore((s) => s.saveFacilities);
+  const canAdd = canAddFavoriteLocation(facilities.length);
+  const overLimit = facilities.length > MAX_FAVORITE_LOCATIONS;
 
   const [addVisible, setAddVisible] = useState(false);
   const [renameTarget, setRenameTarget] = useState<Facility | null>(null);
@@ -86,11 +93,18 @@ export function TrackedSitesScreen() {
             <Ionicons name="chevron-back" size={24} color={Colors.primary} />
           </Pressable>
           <AppText size={18} weight="800" color={Colors.primary}>
-            Quản lý cơ sở theo dõi
+            Địa điểm yêu thích
           </AppText>
         </View>
 
         <ScrollView contentContainerStyle={styles.content}>
+          {overLimit ? (
+            <View style={styles.limitNotice}>
+              <AppText size={12} color={Colors.accent}>
+                Đang lưu {facilities.length} địa điểm. Trang chủ chỉ hiện {MAX_FAVORITE_LOCATIONS} mục đầu. Hãy xóa bớt để còn tối đa {MAX_FAVORITE_LOCATIONS} địa điểm.
+              </AppText>
+            </View>
+          ) : null}
           {facilities.map((item) => (
             <View key={item.id} style={styles.card}>
               <View style={styles.cardMeta}>
@@ -139,15 +153,25 @@ export function TrackedSitesScreen() {
           ))}
 
           <Pressable
-            style={styles.addBtn}
-            onPress={() => setAddVisible(true)}
+            style={[styles.addBtn, !canAdd && styles.addBtnDisabled]}
+            onPress={() => {
+              if (!canAdd) return;
+              setAddVisible(true);
+            }}
+            disabled={!canAdd}
             accessibilityRole="button"
-            accessibilityLabel="Thêm cơ sở">
+            accessibilityState={{ disabled: !canAdd }}
+            accessibilityLabel="Thêm địa điểm">
             <Ionicons name="add" size={20} color="#fff" />
             <AppText color="#fff" weight="700">
-              Thêm cơ sở
+              + Thêm địa điểm
             </AppText>
           </Pressable>
+          {!canAdd ? (
+            <AppText size={12} color={Colors.textSecondary} style={styles.limitHint}>
+              {FREE_FAVORITE_LIMIT_MESSAGE}
+            </AppText>
+          ) : null}
         </ScrollView>
       </View>
 
@@ -158,6 +182,7 @@ export function TrackedSitesScreen() {
           onClose={() => setAddVisible(false)}
           onOpenPortal={openPortal}
           onSave={async (facility) => {
+            if (!canAddFavoriteLocation(facilities.length)) return;
             await saveFacilities([...facilities, facility]);
             setAddVisible(false);
           }}
@@ -168,7 +193,7 @@ export function TrackedSitesScreen() {
         <View style={styles.overlay}>
           <View style={styles.dialog}>
             <AppText weight="800" color={Colors.primary}>
-              Sửa tên cơ sở
+              Sửa tên địa điểm
             </AppText>
             <TextInput
               value={renameValue}
@@ -339,7 +364,7 @@ function AddSiteSheet({
           <View style={styles.sheetHandle} />
           <View style={styles.sheetHead}>
             <AppText size={17} weight="800" color={Colors.primary}>
-              Thêm cơ sở
+              Thêm địa điểm
             </AppText>
             <Pressable onPress={onClose} hitSlop={8}>
               <Ionicons name="close" size={22} color={Colors.textSecondary} />
@@ -479,7 +504,7 @@ function AddSiteSheet({
               accessibilityLabel="Lưu cơ sở"
               onPress={() => void (tab === 'unit' ? submitUnit() : submitCustomer())}>
               <AppText color="#fff" weight="700">
-                {saving ? 'Đang lưu...' : 'Lưu cơ sở'}
+                {saving ? 'Đang lưu...' : 'Lưu địa điểm'}
               </AppText>
             </Pressable>
           </ScrollView>
@@ -559,6 +584,17 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     flexDirection: 'row',
     gap: 6,
+  },
+  addBtnDisabled: {
+    opacity: 0.45,
+  },
+  limitNotice: {
+    backgroundColor: Colors.accentSoft,
+    borderRadius: Radius.md,
+    padding: Spacing.md,
+  },
+  limitHint: {
+    textAlign: 'center',
   },
   overlay: {
     flex: 1,

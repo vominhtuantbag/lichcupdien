@@ -6,6 +6,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/AppText';
 import { Colors, Layout, Radius, Spacing, Type } from '@/config/theme';
+import { useTabBarInset } from '@/hooks/useTabBarInset';
 import { getHolidaysForMonth } from '@/services/calendarService';
 import { convertSolar2Lunar } from '@/services/lunarCalendar';
 import type { HolidayItem } from '@/types';
@@ -24,7 +25,8 @@ function sameDay(a: Date, b: Date): boolean {
   return toIsoDate(a) === toIsoDate(b);
 }
 
-export function PerpetualCalendarScreen() {
+export function PerpetualCalendarScreen({ asTab = false }: { asTab?: boolean }) {
+  const tabInset = useTabBarInset();
   const today = useMemo(() => new Date(), []);
   const [selected, setSelected] = useState(() => new Date());
   const [holidays, setHolidays] = useState<HolidayItem[]>([]);
@@ -59,14 +61,18 @@ export function PerpetualCalendarScreen() {
     <SafeAreaView style={styles.safe} edges={['top']}>
       <View style={styles.phone}>
         <View style={styles.header}>
-          <Pressable
-            onPress={() => router.back()}
-            accessibilityRole="button"
-            accessibilityLabel="Quay lại"
-            hitSlop={8}
-            style={styles.iconBtn}>
-            <Ionicons name="chevron-back" size={22} color={Colors.primary} />
-          </Pressable>
+          {asTab ? (
+            <View style={styles.iconBtn} />
+          ) : (
+            <Pressable
+              onPress={() => router.back()}
+              accessibilityRole="button"
+              accessibilityLabel="Quay lại"
+              hitSlop={8}
+              style={styles.iconBtn}>
+              <Ionicons name="chevron-back" size={22} color={Colors.primary} />
+            </Pressable>
+          )}
           <AppText size={20} weight="800" color={Colors.primary} style={styles.headerTitle}>
             Lịch Vạn Niên
           </AppText>
@@ -81,7 +87,9 @@ export function PerpetualCalendarScreen() {
           </Pressable>
         </View>
 
-        <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
+        <ScrollView
+          contentContainerStyle={[styles.content, asTab ? { paddingBottom: tabInset } : null]}
+          showsVerticalScrollIndicator={false}>
           <View style={styles.hero}>
             <View style={styles.heroNav}>
               <Pressable

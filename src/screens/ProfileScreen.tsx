@@ -49,7 +49,7 @@ export function ProfileScreen() {
           </AppText>
           <Pressable onPress={() => router.push('/facilities')}>
             <AppText color={Colors.primary} weight="600">
-              Quản lý cơ sở theo dõi
+              Quản lý địa điểm yêu thích
             </AppText>
           </Pressable>
         </View>

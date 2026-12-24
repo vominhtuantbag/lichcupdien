@@ -39,7 +39,8 @@ import type {
   UserLocation,
   WeatherInfo,
 } from '@/types';
-import { getCurrentWeekDays, toIsoDate } from '@/utils/date';
+import { MAX_FAVORITE_LOCATIONS, visibleFavoriteLocations } from '@/config/favorites';
+import { getCurrentWeekDays, hoChiMinhIsoDate, toIsoDate } from '@/utils/date';
 import { extractWardName } from '@/utils/locationParser';
 
 interface AppState {
@@ -217,6 +218,9 @@ export const useAppStore = create<AppState>((set, get) => ({
 
   saveFacilities: async (facilities) => {
     const hydrated = facilities.map(hydrateFacilityUnit);
+    if (hydrated.length > get().facilities.length && hydrated.length > MAX_FAVORITE_LOCATIONS) {
+      return;
+    }
     const normalized = hydrated.map((item, index) => ({
       ...item,
       isDefault: item.isDefault || (index === 0 && !hydrated.some((f) => f.isDefault)),
@@ -282,11 +286,16 @@ export function useFacilityOverviews(): FacilityOverview[] {
   const facilities = useAppStore((state) => state.facilities);
   const weekOutages = useAppStore((state) => state.weekOutages);
   const outageSync = useAppStore((state) => state.outageSync);
-  return buildFacilityOverview(facilities, weekOutages, toIsoDate(new Date()), outageSync);
+  return buildFacilityOverview(
+    visibleFavoriteLocations(facilities),
+    weekOutages,
+    hoChiMinhIsoDate(),
+    outageSync,
+  );
 }
 
 export function useSelectedFacility(): Facility | undefined {
-  const facilities = useAppStore((state) => state.facilities);
+  const facilities = visibleFavoriteLocations(useAppStore((state) => state.facilities));
   const selectedFacilityId = useAppStore((state) => state.selectedFacilityId);
   return facilities.find((item) => item.id === selectedFacilityId) ?? facilities[0];
 }

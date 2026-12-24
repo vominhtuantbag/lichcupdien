@@ -1,6 +1,6 @@
 /** Kiểu dữ liệu dùng chung cho toàn bộ ứng dụng Lịch Cúp Điện. */
 
-export type FacilityStatus = 'normal' | 'outage' | 'unknown';
+export type FacilityStatus = 'normal' | 'outage' | 'upcoming' | 'unknown';
 
 export type FacilityIcon = 'home' | 'people' | 'business' | 'store' | 'factory' | 'warehouse';
 

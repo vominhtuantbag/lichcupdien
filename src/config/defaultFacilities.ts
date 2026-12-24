@@ -1,6 +1,6 @@
 import type { Facility } from '@/types';
 
-/** 3 cơ sở theo dõi mặc định theo đơn vị quản lý EVNSPC. */
+/** 2 địa điểm yêu thích mặc định theo đơn vị quản lý EVNSPC (bản miễn phí). */
 export const DEFAULT_FACILITIES: Facility[] = [
   {
     id: 'facility-home',
@@ -30,21 +30,6 @@ export const DEFAULT_FACILITIES: Facility[] = [
     companyName: 'Công ty Điện lực An Giang',
     unitId: 'ag-thoi-son',
     unitName: 'Điện lực Thới Sơn',
-    lookupMode: 'unit',
-  },
-  {
-    id: 'facility-company',
-    name: 'Công ty',
-    ward: 'Phường Châu Đốc',
-    district: 'Châu Đốc',
-    city: 'An Giang',
-    icon: 'business',
-    isDefault: false,
-    coords: { latitude: 10.7051, longitude: 105.1172 },
-    companyId: 'pc-an-giang',
-    companyName: 'Công ty Điện lực An Giang',
-    unitId: 'ag-chau-doc',
-    unitName: 'Điện lực Châu Đốc',
     lookupMode: 'unit',
   },
 ];

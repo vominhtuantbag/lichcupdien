@@ -937,22 +937,31 @@ export function buildFacilityOverview(
         statusLabel: sync.message || 'Chưa kết nối máy chủ EVNSPC',
       };
     }
-    const related = outages.filter((item) => outageMatchesFacility(item, facility));
+    const related = outages
+      .filter((item) => outageMatchesFacility(item, facility))
+      .slice()
+      .sort((a, b) => a.date.localeCompare(b.date) || a.startTime.localeCompare(b.startTime));
     const todayOutage = related.find((item) => item.date === todayIso);
-    const upcoming = related.find((item) => item.date >= todayIso);
+    const upcoming = related.find((item) => item.date > todayIso);
     if (todayOutage) {
+      const timeRange =
+        todayOutage.startTime && todayOutage.endTime
+          ? ` · ${todayOutage.startTime} - ${todayOutage.endTime}`
+          : '';
       return {
         ...facility,
         status: 'outage',
-        statusLabel: `Cúp ${todayOutage.startTime} - ${todayOutage.endTime}`,
+        statusLabel: `Hôm nay cúp${timeRange}`,
       };
     }
     if (upcoming) {
       const [, month, day] = upcoming.date.split('-');
+      const timeRange =
+        upcoming.startTime && upcoming.endTime ? ` | ${upcoming.startTime} - ${upcoming.endTime}` : '';
       return {
         ...facility,
-        status: 'outage',
-        statusLabel: `Cúp ${day}/${month} | ${upcoming.startTime} - ${upcoming.endTime}`,
+        status: 'upcoming',
+        statusLabel: `Sắp tới · ${day}/${month}${timeRange}`,
       };
     }
     return {

@@ -4,6 +4,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { BentoCard } from '@/components/ui/BentoCard';
 import { AppText } from '@/components/ui/AppText';
+import { MAX_FAVORITE_LOCATIONS } from '@/config/favorites';
 import { Colors, Layout, Radius, Spacing, Type } from '@/config/theme';
 import { useAppStore, useFacilityOverviews } from '@/store/appStore';
 import type { FacilityIcon } from '@/types';
@@ -40,11 +41,11 @@ export function TrackedSitesCard() {
           onPress={() => router.push('/facilities')}
           style={styles.headerLeft}>
           <AppText size={Type.title} weight="800">
-            Cơ sở theo dõi
+            Địa điểm yêu thích
           </AppText>
           <View style={styles.countPill}>
             <AppText size={Type.micro} weight="700" color={Colors.primary} tabular>
-              {facilities.length}/{facilities.length}
+              {facilities.length}/{MAX_FAVORITE_LOCATIONS}
             </AppText>
           </View>
         </Pressable>
@@ -79,19 +80,29 @@ export function TrackedSitesCard() {
         {facilities.map((item) => {
           const active = item.id === selectedFacilityId;
           const outage = item.status === 'outage';
+          const upcoming = item.status === 'upcoming';
           const unknown = item.status === 'unknown';
+          const statusColor = outage
+            ? Colors.danger
+            : upcoming
+              ? Colors.upcoming
+              : unknown
+                ? Colors.accent
+                : Colors.success;
           return (
             <Pressable
               key={item.id}
               accessibilityRole="button"
               onPress={() => setSelectedFacilityId(item.id)}
               style={[styles.row, active && styles.rowActive]}>
-              <View style={[styles.iconWrap, outage && styles.iconWrapOutage, unknown && styles.iconWrapUnknown]}>
-                <Ionicons
-                  name={ICONS[item.icon]}
-                  size={18}
-                  color={outage ? Colors.danger : unknown ? Colors.accent : Colors.primary}
-                />
+              <View
+                style={[
+                  styles.iconWrap,
+                  outage && styles.iconWrapOutage,
+                  upcoming && styles.iconWrapUpcoming,
+                  unknown && styles.iconWrapUnknown,
+                ]}>
+                <Ionicons name={ICONS[item.icon]} size={18} color={statusColor} />
               </View>
               <View style={styles.meta}>
                 <AppText size={Type.body} weight="700" numberOfLines={1}>
@@ -100,13 +111,15 @@ export function TrackedSitesCard() {
                 <View
                   style={[
                     styles.statusPill,
-                    outage ? styles.statusOutage : unknown ? styles.statusUnknown : styles.statusOk,
+                    outage
+                      ? styles.statusOutage
+                      : upcoming
+                        ? styles.statusUpcoming
+                        : unknown
+                          ? styles.statusUnknown
+                          : styles.statusOk,
                   ]}>
-                  <AppText
-                    size={Type.micro}
-                    weight="700"
-                    color={outage ? Colors.danger : unknown ? Colors.accent : Colors.success}
-                    numberOfLines={1}>
+                  <AppText size={Type.micro} weight="700" color={statusColor} numberOfLines={1}>
                     {item.statusLabel}
                   </AppText>
                 </View>
@@ -182,6 +195,9 @@ const styles = StyleSheet.create({
   iconWrapOutage: {
     backgroundColor: Colors.dangerSoft,
   },
+  iconWrapUpcoming: {
+    backgroundColor: Colors.upcomingSoft,
+  },
   iconWrapUnknown: {
     backgroundColor: Colors.accentSoft,
   },
@@ -202,6 +218,9 @@ const styles = StyleSheet.create({
   },
   statusUnknown: {
     backgroundColor: Colors.accentSoft,
+  },
+  statusUpcoming: {
+    backgroundColor: Colors.upcomingSoft,
   },
   statusOutage: {
     backgroundColor: Colors.dangerSoft,

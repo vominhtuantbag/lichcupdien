@@ -9,12 +9,13 @@ export const STICKY_AD_HEIGHT = 72;
 
 interface StickyBottomAdBannerProps {
   ad: WeatherAdItem;
+  bottomOffset?: number;
 }
 
-export function StickyBottomAdBanner({ ad }: StickyBottomAdBannerProps) {
+export function StickyBottomAdBanner({ ad, bottomOffset = 0 }: StickyBottomAdBannerProps) {
   const insets = useSafeAreaInsets();
   return (
-    <View style={[styles.wrap, { paddingBottom: Math.max(insets.bottom, 8) }]}>
+    <View style={[styles.wrap, { bottom: bottomOffset, paddingBottom: Math.max(insets.bottom, 8) }]}>
       <AdSlotCard ad={ad} variant="sticky" />
     </View>
   );
