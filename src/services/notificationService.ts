@@ -13,6 +13,7 @@ import { Platform } from 'react-native';
 import { Env } from '@/config/env';
 import { visibleFavoriteLocations } from '@/config/favorites';
 import { fetchJson, readCacheAllowStale, writeCache } from '@/services/cache';
+import { markReadIds, syncReadIdsFromDeviceState } from '@/services/deviceStateService';
 import { StorageKeys, storageGetJson, storageSetJson } from '@/services/storage';
 import type { AppNotification, Facility } from '@/types';
 import type {
@@ -56,11 +57,6 @@ if (Platform.OS !== 'web') {
 
 function uniqueIds(ids: string[]): string[] {
   return [...new Set(ids.filter(Boolean))];
-}
-
-async function loadIdList(key: string): Promise<string[]> {
-  const stored = await storageGetJson<string[]>(key);
-  return Array.isArray(stored) ? uniqueIds(stored) : [];
 }
 
 async function saveIdList(key: string, ids: string[]): Promise<void> {
@@ -250,7 +246,7 @@ export async function loadNotificationHistory(
   facilities: Facility[] = [],
   force = false,
 ): Promise<AppNotification[]> {
-  const readIds = new Set(await loadIdList(StorageKeys.notificationReadIds));
+  const readIds = new Set(await syncReadIdsFromDeviceState());
   const plan = await loadUserPlan();
 
   if (Env.notificationsSnapshotUrl) {
@@ -258,7 +254,7 @@ export async function loadNotificationHistory(
     const items = snapshot ? filterSnapshotItems(snapshot, facilities, plan, readIds) : [];
     await presentIncoming(items);
     await saveNotificationHistory(items);
-    await syncNativeBadge(unreadCount(items));
+    await syncNativeBadge(unreadCount(items, [...readIds]));
     return items;
   }
 
@@ -272,10 +268,10 @@ export async function loadNotificationHistory(
       const items = Array.isArray(remote) ? remote : remote.items ?? [];
       if (items.length) {
         const merged = dedupeById(
-          items.map((item) => ({ ...item, read: item.read || readIds.has(item.id) })),
+          items.map((item) => ({ ...item, read: readIds.has(item.id) })),
         );
         await storageSetJson(StorageKeys.notifications, merged);
-        await syncNativeBadge(unreadCount(merged));
+        await syncNativeBadge(unreadCount(merged, [...readIds]));
         return merged;
       }
     } catch {
@@ -284,26 +280,39 @@ export async function loadNotificationHistory(
   }
 
   if (!local.length) {
-    await storageSetJson(StorageKeys.notifications, SEED_NOTIFICATIONS);
-    return SEED_NOTIFICATIONS;
+    const seeded = SEED_NOTIFICATIONS.map((item) => ({ ...item, read: readIds.has(item.id) }));
+    await storageSetJson(StorageKeys.notifications, seeded);
+    await syncNativeBadge(unreadCount(seeded, [...readIds]));
+    return seeded;
   }
-  return local.map((item) => ({ ...item, read: item.read || readIds.has(item.id) }));
+  const restored = local.map((item) => ({ ...item, read: readIds.has(item.id) }));
+  await syncNativeBadge(unreadCount(restored, [...readIds]));
+  return restored;
 }
 
 export async function saveNotificationHistory(items: AppNotification[]): Promise<void> {
   await storageSetJson(StorageKeys.notifications, items);
 }
 
-export async function markAllNotificationsRead(items: AppNotification[]): Promise<AppNotification[]> {
-  const next = items.map((item) => ({ ...item, read: true }));
-  const readIds = await loadIdList(StorageKeys.notificationReadIds);
-  await saveIdList(
-    StorageKeys.notificationReadIds,
-    [...readIds, ...items.map((item) => item.id)],
-  );
+export async function markNotificationsReadByIds(
+  items: AppNotification[],
+  ids: string[],
+): Promise<{ items: AppNotification[]; readIds: string[] }> {
+  const idSet = new Set(ids);
+  const next = items.map((item) => (idSet.has(item.id) ? { ...item, read: true } : item));
+  const readIds = await markReadIds(ids);
   await saveNotificationHistory(next);
-  await syncNativeBadge(0);
-  return next;
+  await syncNativeBadge(unreadCount(next, readIds));
+  return { items: next, readIds };
+}
+
+export async function markAllNotificationsRead(
+  items: AppNotification[],
+): Promise<{ items: AppNotification[]; readIds: string[] }> {
+  return markNotificationsReadByIds(
+    items,
+    items.map((item) => item.id),
+  );
 }
 
 export async function registerForPushNotifications(): Promise<string | null> {
@@ -362,8 +371,9 @@ export async function registerForPushNotifications(): Promise<string | null> {
   }
 }
 
-export function unreadCount(items: AppNotification[]): number {
-  return items.filter((item) => !item.read).length;
+export function unreadCount(items: AppNotification[], readIds: string[] = []): number {
+  const read = new Set(readIds);
+  return items.filter((item) => !read.has(item.id)).length;
 }
 
 export function notificationDeepLink(data: unknown): string | null {

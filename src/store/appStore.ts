@@ -29,9 +29,12 @@ import {
   loadNotificationSettings,
   saveNotificationSettings,
 } from '@/services/notificationPrefs';
+import { getOrCreateDeviceId } from '@/services/deviceId';
+import { loadLocalReadIds } from '@/services/deviceStateService';
 import {
   loadNotificationHistory,
   markAllNotificationsRead,
+  markNotificationsReadByIds,
   registerForPushNotifications,
   unreadCount,
 } from '@/services/notificationService';
@@ -72,6 +75,7 @@ interface AppState {
   weekOutages: OutageSlot[];
   outageSync: OutageSyncState;
   notifications: AppNotification[];
+  readIds: string[];
   notificationSettings: NotificationSettings;
   pushToken: string | null;
   bootstrap: () => Promise<void>;
@@ -83,6 +87,7 @@ interface AppState {
   setSelectedDayIso: (iso: string) => void;
   saveFacilities: (facilities: Facility[]) => Promise<void>;
   markNotificationsRead: () => Promise<void>;
+  markNotificationRead: (id: string) => Promise<void>;
   refreshNotifications: (force?: boolean) => Promise<void>;
   updateNotificationSettings: (settings: NotificationSettings) => Promise<void>;
   refreshOutages: (force?: boolean) => Promise<void>;
@@ -122,11 +127,13 @@ export const useAppStore = create<AppState>((set, get) => ({
   weekOutages: [],
   outageSync: { status: 'idle', message: 'Đang đồng bộ từ EVNSPC' },
   notifications: [],
+  readIds: [],
   notificationSettings: DEFAULT_NOTIFICATION_SETTINGS,
   pushToken: null,
 
   bootstrap: async () => {
     set({ loading: true });
+    await getOrCreateDeviceId();
     const storedFacilities = await storageGetJson<Facility[]>(StorageKeys.facilities);
     const storedLocation = await storageGetJson<UserLocation>(StorageKeys.location);
     const storedAutoScroll = await storageGetJson<boolean>(StorageKeys.bannerAutoScroll);
@@ -192,6 +199,7 @@ export const useAppStore = create<AppState>((set, get) => ({
       notifications: get().notifications.length
         ? get().notifications
         : filterNotificationsBySettings(notifications, notificationSettings),
+      readIds: get().readIds.length ? get().readIds : await loadLocalReadIds(),
       hydrated: true,
       loading: false,
       locationLoading: false,
@@ -262,12 +270,21 @@ export const useAppStore = create<AppState>((set, get) => ({
 
   markNotificationsRead: async () => {
     const next = await markAllNotificationsRead(get().notifications);
-    set({ notifications: next });
+    set({ notifications: next.items, readIds: next.readIds });
+  },
+
+  markNotificationRead: async (id) => {
+    const next = await markNotificationsReadByIds(get().notifications, [id]);
+    set({ notifications: next.items, readIds: next.readIds });
   },
 
   refreshNotifications: async (force = false) => {
     const notifications = await loadNotificationHistory(get().facilities, force);
-    set({ notifications: filterNotificationsBySettings(notifications, get().notificationSettings) });
+    const readIds = await loadLocalReadIds();
+    set({
+      notifications: filterNotificationsBySettings(notifications, get().notificationSettings),
+      readIds,
+    });
   },
 
   updateNotificationSettings: async (settings) => {
@@ -317,7 +334,7 @@ export const useAppStore = create<AppState>((set, get) => ({
 }));
 
 export function useUnreadCount(): number {
-  return useAppStore((state) => unreadCount(state.notifications));
+  return useAppStore((state) => unreadCount(state.notifications, state.readIds));
 }
 
 export function useFacilityOverviews(): FacilityOverview[] {
