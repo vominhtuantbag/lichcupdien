@@ -17183,3 +17183,19 @@
     "Công ty Điện lực Đồng Nai / Điện lực Định Quán: EVNSPC /TraCuu/GetDanhMucDienLuc?pMA_DVICTREN=PB01 HTTP 500"
   ]
 }
+{
+  "updatedAt": "2026-12-24T18:51:42+07:00",
+  "items": [
+    {
+      "id": "ntf-1798113102247",
+      "title": "Thông báo cúp điện",
+      "body": "Tịnh Biên cúp điẹn vào chủ nhật 27/12/2026",
+      "targetUnits": [],
+      "audience": "all",
+      "priority": "normal",
+      "scheduledAt": "2026-12-24T18:40:00+07:00",
+      "deepLink": "/search",
+      "status": "scheduled"
+    }
+  ]
+}
