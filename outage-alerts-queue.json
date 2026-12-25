@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:21:19+07:00",
+  "updatedAt": "2026-12-25T21:51:05.203Z",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -4368,6 +4368,4726 @@
       "changeType": "new",
       "status": "queued",
       "createdAt": "2026-12-24T21:49:00.590Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-07-30-08-10",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|07:30|08:10",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "08:10",
+      "area": "Một phần KP Tân Đồng, phường Bình Phước, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-07-30-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|07:30|11:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "11:30",
+      "area": "Một phần KP Tân Xuân 1, phường Bình Phước, tp Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-08-15-08-55",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|08:15|08:55",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:15",
+      "endTime": "08:55",
+      "area": "Một phần KP Tân Đồng,phường Bình Phước, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-09-00-09-40",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|09:00|09:40",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "09:40",
+      "area": "Một phần KP Tân Đồng, phường Bình Phước, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-10-00-10-50",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|10:00|10:50",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:00",
+      "endTime": "10:50",
+      "area": "Một phần KP Tân Đồng, phường Bình Phước, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-10-55-11-35",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|10:55|11:35",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:55",
+      "endTime": "11:35",
+      "area": "Một phần KP Tân Đồng, phường Bình Phước, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-13-00-16-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|13:00|16:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "16:30",
+      "area": "Một phần KP Tân Phú 1 phường Bình Phước, tp Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-13-15-14-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|13:15|14:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:15",
+      "endTime": "14:00",
+      "area": "Một phần KP Tân Đồng, phường Bình",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-14-20-15-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|14:20|15:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:20",
+      "endTime": "15:00",
+      "area": "Một phần KP Tân Đồng, phường Bình Phước, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-15-05-15-45",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|15:05|15:45",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:05",
+      "endTime": "15:45",
+      "area": "Một phần KP Tân Thiện, phường Bình Phước, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-15-55-16-35",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Xoài|2026-12-30|15:55|16:35",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Xoài",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:55",
+      "endTime": "16:35",
+      "area": "Một phần KP Tân Thiện, phường Bình Phước, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.200Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-00-08-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|08:00|08:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:00",
+      "endTime": "08:30",
+      "area": "Một phần xã Bù Đăng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-00-08-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|08:00|08:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:00",
+      "endTime": "08:20",
+      "area": "Một phần xã Bom Bo TP Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-00-09-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|08:00|09:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:00",
+      "endTime": "09:30",
+      "area": "Một phần xã Nghĩa Trung, thành phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-30-08-50",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|08:30|08:50",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:30",
+      "endTime": "08:50",
+      "area": "Một phần xã Bom Bo TP Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-50-09-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|08:50|09:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:50",
+      "endTime": "09:20",
+      "area": "Một phần xã Bù Đăng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-09-00-09-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|09:00|09:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "09:00",
+      "endTime": "09:20",
+      "area": "1 KH Nguyễn Thanh Tùng xã Bom Bo TP Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-09-30-09-50",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|09:30|09:50",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "09:30",
+      "endTime": "09:50",
+      "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-09-40-10-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|09:40|10:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "09:40",
+      "endTime": "10:00",
+      "area": "Một phần xã Bom Bo TP Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-00-10-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|10:00|10:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "10:00",
+      "endTime": "10:20",
+      "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-30-10-50",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|10:30|10:50",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "10:30",
+      "endTime": "10:50",
+      "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-30-12-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|10:30|12:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "area": "Một phần xã Bù Đăng, thành phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-40-11-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|10:40|11:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "10:40",
+      "endTime": "11:00",
+      "area": "Một phần xã Đak Nhau TP Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-11-10-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|11:10|11:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "11:10",
+      "endTime": "11:30",
+      "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-11-40-12-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|11:40|12:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "11:40",
+      "endTime": "12:00",
+      "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-13-30-14-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|13:30|14:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "area": "Một phần xã Thọ Sơn. Thành Phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-14-20-14-50",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|14:20|14:50",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "14:20",
+      "endTime": "14:50",
+      "area": "Một phần xã Thọ Sơn. Thành Phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-14-30-15-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|14:30|15:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "area": "Một phần xã Đak Nhau TP Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-15-30-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-29|15:30|16:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "area": "Một phần xã Thọ Sơn TP Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-08-00-11-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|08:00|11:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "area": "Một phần xã Bù Đăng, thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-08-00-08-50",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|08:00|08:50",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "08:50",
+      "area": "Một phần xã Bù Đăng, thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-08-00-08-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|08:00|08:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "08:20",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-08-00-10-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|08:00|10:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "10:00",
+      "area": "Một phần xã Bù Đăng, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-08-30-10-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|08:30|10:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "10:00",
+      "area": "Một phần xã Thọ Sơn, thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-08-40-09-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|08:40|09:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:40",
+      "endTime": "09:00",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-09-00-09-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|09:00|09:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "09:20",
+      "area": "Một phần xã Nghĩa Trung, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-09-10-09-50",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|09:10|09:50",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:10",
+      "endTime": "09:50",
+      "area": "Một phần xã Bù Đăng, thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-09-10-09-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|09:10|09:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:10",
+      "endTime": "09:30",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-09-40-10-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|09:40|10:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:40",
+      "endTime": "10:00",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-10-00-10-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|10:00|10:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:00",
+      "endTime": "10:20",
+      "area": "Một phần xã Nghĩa Trung, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-10-10-10-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|10:10|10:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:10",
+      "endTime": "10:30",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-10-30-12-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|10:30|12:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:30",
+      "endTime": "12:30",
+      "area": "Một phần xã Bù Đăng, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-10-40-11-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|10:40|11:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:40",
+      "endTime": "11:00",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-10-40-12-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|10:40|12:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:40",
+      "endTime": "12:00",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-11-00-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|11:00|11:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "area": "Một phần xã Nghĩa Trung, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-11-10-12-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|11:10|12:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:10",
+      "endTime": "12:00",
+      "area": "Một phần xã Bù Đăng, thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-11-10-11-40",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|11:10|11:40",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:10",
+      "endTime": "11:40",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-13-30-13-50",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|13:30|13:50",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "13:50",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-13-30-14-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|13:30|14:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-14-00-14-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|14:00|14:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:00",
+      "endTime": "14:20",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-14-20-14-40",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|14:20|14:40",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:20",
+      "endTime": "14:40",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-14-40-15-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|14:40|15:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:40",
+      "endTime": "15:00",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-15-00-15-20",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|15:00|15:20",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:00",
+      "endTime": "15:20",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-15-30-16-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|15:30|16:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:30",
+      "endTime": "16:30",
+      "area": "Một phần xã Phước Sơn, thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-15-30-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Bù Đăng|2026-12-30|15:30|16:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Bù Đăng",
+      "targetUnits": [
+        "Điện lực Bù Đăng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "area": "Một phần xã Phước Sơn, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Ph-2026-12-30-08-00-16-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Đồng Phú|2026-12-30|08:00|16:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Đồng Phú",
+      "targetUnits": [
+        "Điện lực Đồng Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:30",
+      "area": "Một phần KP Tân Hà, phường Đồng Phú và một KP Tiến Hưng 3, phường Bình Phước, Tp Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-H-n-Qu-n-2026-12-30-07-00-18-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Hớn Quản|2026-12-30|07:00|18:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Hớn Quản",
+      "targetUnits": [
+        "Điện lực Hớn Quản"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "18:30",
+      "area": "Một phần Ấp Hưng Phát, xã Tân Hưng, thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-n-Bi-n-2026-12-30-07-45-14-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trấn Biên|2026-12-30|07:45|14:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trấn Biên",
+      "targetUnits": [
+        "Điện lực Trấn Biên"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:45",
+      "endTime": "14:00",
+      "area": "một phần P.Tân Triều, TP.Đồng Nai – Khu vực P.Tân Phong trước đây",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-D-u-Gi-y-2026-12-30-07-00-17-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Dầu Giây|2026-12-30|07:00|17:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Dầu Giây",
+      "targetUnits": [
+        "Điện lực Dầu Giây"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:30",
+      "area": "Một phần Ấp Dốc Mơ - Xã Thống Nhất - thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-D-u-Gi-y-2026-12-30-07-30-17-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Dầu Giây|2026-12-30|07:30|17:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Dầu Giây",
+      "targetUnits": [
+        "Điện lực Dầu Giây"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:30",
+      "area": "Một phần Ấp Dốc Mơ 2, Bạch Lâm - Xã Thống Nhất - thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-D-u-Gi-y-2026-12-30-07-45-17-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Dầu Giây|2026-12-30|07:45|17:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Dầu Giây",
+      "targetUnits": [
+        "Điện lực Dầu Giây"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:45",
+      "endTime": "17:30",
+      "area": "Một phần ấp Quang Trung - xã Gia Kiệm - thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-An-2026-12-27-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trị An|2026-12-27|08:00|16:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trị An",
+      "targetUnits": [
+        "Điện lực Trị An"
+      ],
+      "date": "2026-12-27",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần Ấp Cây Xoài, xã Tân An, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-An-2026-12-30-06-30-16-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trị An|2026-12-30|06:30|16:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trị An",
+      "targetUnits": [
+        "Điện lực Trị An"
+      ],
+      "date": "2026-12-30",
+      "startTime": "06:30",
+      "endTime": "16:30",
+      "area": "Một phần khu phố Vĩnh An 1, phường Trị An, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-An-2026-12-30-07-30-16-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trị An|2026-12-30|07:30|16:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trị An",
+      "targetUnits": [
+        "Điện lực Trị An"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "16:30",
+      "area": "Một phần ấp Tân An, xã Tân An, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Kh-nh-2026-12-26-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Khánh|2026-12-26|07:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Khánh",
+      "targetUnits": [
+        "Điện lực Long Khánh"
+      ],
+      "date": "2026-12-26",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Mất điện một phần phường Long Khánh, một phần phường Xuân Lập, thành phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Kh-nh-2026-12-29-07-30-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Khánh|2026-12-29|07:30|11:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Khánh",
+      "targetUnits": [
+        "Điện lực Long Khánh"
+      ],
+      "date": "2026-12-29",
+      "startTime": "07:30",
+      "endTime": "11:30",
+      "area": "Mất điện một phần khu phố Tín Nghĩa, phường Bình Lộc, thành phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-30-08-00-11-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Xuân Lộc|2026-12-30|08:00|11:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Xuân Lộc",
+      "targetUnits": [
+        "Điện lực Xuân Lộc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "area": "Một phần ấp Xuân Tiến - xã Xuân Phú",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-30-08-30-15-45",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Xuân Lộc|2026-12-30|08:30|15:45",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Xuân Lộc",
+      "targetUnits": [
+        "Điện lực Xuân Lộc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "15:45",
+      "area": "Một phần ấp Xuân Định - xã Xuân Định.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-30-10-15-12-45",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Xuân Lộc|2026-12-30|10:15|12:45",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Xuân Lộc",
+      "targetUnits": [
+        "Điện lực Xuân Lộc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:15",
+      "endTime": "12:45",
+      "area": "Một phần khu phố Việt Kiều - phường Xuân Lộc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-30-13-30-16-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Xuân Lộc|2026-12-30|13:30|16:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Xuân Lộc",
+      "targetUnits": [
+        "Điện lực Xuân Lộc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "16:30",
+      "area": "Một phần ấp Xuân Phú-xã Xuân Phú",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-30-07-00-16-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Định Quán|2026-12-30|07:00|16:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Định Quán",
+      "targetUnits": [
+        "Điện lực Định Quán"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "16:30",
+      "area": "Một phần ấp Ba Tầng , Suối Soon, Phú Vinh 2, Phú Vinh 3 , Phú Vinh 4 - xã Phú Vinh - TP. Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-30-07-45-15-45",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Định Quán|2026-12-30|07:45|15:45",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Định Quán",
+      "targetUnits": [
+        "Điện lực Định Quán"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:45",
+      "endTime": "15:45",
+      "area": "Một phần Khu Phố 1 - Phường Tân Phú (tương ứng với một phần Khu phố Tân Phú 3 cũ).",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-30-09-00-12-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Định Quán|2026-12-30|09:00|12:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Định Quán",
+      "targetUnits": [
+        "Điện lực Định Quán"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "12:30",
+      "area": "Một phần ấp Phú Cường - xã Thống Nhất (tương ứng với một phần ấp Phú Tâm và Tam Bung cũ).",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-30-10-15-13-45",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Định Quán|2026-12-30|10:15|13:45",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Định Quán",
+      "targetUnits": [
+        "Điện lực Định Quán"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:15",
+      "endTime": "13:45",
+      "area": "Một phần ấp Phú Cường, Bến Nôm - xã Thống Nhất (tương ứng với một phần ấp Phú Cường và Phú Tân cũ).",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-27-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Thành|2026-12-27|07:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Thành",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "date": "2026-12-27",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Thành phố Đồng Nai: Một phần ấp 1C – xã Phước Thái",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Thành|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Thành",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Thành phố Đồng Nai: Một phần ấp Thanh Nguyên - xã An Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-30-08-00-12-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Thành|2026-12-30|08:00|12:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Thành",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "area": "Thành phố Đồng Nai: Một phần khu phố Tân Cang - phường Phước Tân",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-30-16-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Thành|2026-12-30|16:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Thành",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "area": "Thành phố Đồng Nai: Một phần ấp Thái Hiệp Thành - xã Long Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-26-08-00-13-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Nhơn Trạch|2026-12-26|08:00|13:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Nhơn Trạch",
+      "targetUnits": [
+        "Điện lực Nhơn Trạch"
+      ],
+      "date": "2026-12-26",
+      "startTime": "08:00",
+      "endTime": "13:00",
+      "area": "Một phần Khu phố Long Tân, phường Nhơn Trạch",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-26-08-00-14-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Nhơn Trạch|2026-12-26|08:00|14:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Nhơn Trạch",
+      "targetUnits": [
+        "Điện lực Nhơn Trạch"
+      ],
+      "date": "2026-12-26",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "area": "Một phần Khu phố Long Tân, phường Nhơn Trạch",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-26-08-00-14-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Nhơn Trạch|2026-12-26|08:00|14:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Nhơn Trạch",
+      "targetUnits": [
+        "Điện lực Nhơn Trạch"
+      ],
+      "date": "2026-12-26",
+      "startTime": "08:00",
+      "endTime": "14:30",
+      "area": "Một phần Khu phố Long Tân, phường Nhơn Trạch",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-26-09-00-15-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Nhơn Trạch|2026-12-26|09:00|15:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Nhơn Trạch",
+      "targetUnits": [
+        "Điện lực Nhơn Trạch"
+      ],
+      "date": "2026-12-26",
+      "startTime": "09:00",
+      "endTime": "15:00",
+      "area": "Một phần ấp Phú Hữu, xã Đại Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-27-08-00-14-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Nhơn Trạch|2026-12-27|08:00|14:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Nhơn Trạch",
+      "targetUnits": [
+        "Điện lực Nhơn Trạch"
+      ],
+      "date": "2026-12-27",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "area": "Một phần Khu phố Phú Thạnh, phường Nhơn Trạch",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-C-m-M-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Cẩm Mỹ|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Cẩm Mỹ",
+      "targetUnits": [
+        "Điện lực Cẩm Mỹ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Ấp 4, 5,14,15 Xã Sông Ray, Thành phố Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-ng-Bom-2026-12-26-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trảng Bom|2026-12-26|08:00|16:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trảng Bom",
+      "targetUnits": [
+        "Điện lực Trảng Bom"
+      ],
+      "date": "2026-12-26",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần ấp Bùi Chu thuộc xã Bình Minh, TP. Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-28-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Bình|2026-12-28|07:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Bình",
+      "targetUnits": [
+        "Điện lực Long Bình"
+      ],
+      "date": "2026-12-28",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Một phần khu vực phường Long Bình, Long Hưng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-29-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Bình|2026-12-29|07:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Bình",
+      "targetUnits": [
+        "Điện lực Long Bình"
+      ],
+      "date": "2026-12-29",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Một phần khu vực phường Trảng Dài",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Bình|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Bình",
+      "targetUnits": [
+        "Điện lực Long Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Một phần khu vực phường Hố Nai, Long Bình",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Tuy-Phong-2026-12-30-07-00-13-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Tuy Phong|2026-12-30|07:00|13:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Tuy Phong",
+      "targetUnits": [
+        "Điện lực Tuy Phong"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "13:00",
+      "area": "Thôn Hiệp Đức 2, một phần thôn Lâm Lộc- xã Phan Rí Cửa",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-La-Gi-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực La Gi|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực La Gi",
+      "targetUnits": [
+        "Điện lực La Gi"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Khu vực nhà thờ Bình An - Phường La Gi - Tỉnh Lâm Đồng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-La-Gi-2026-12-30-14-30-17-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực La Gi|2026-12-30|14:30|17:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực La Gi",
+      "targetUnits": [
+        "Điện lực La Gi"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:30",
+      "endTime": "17:00",
+      "area": "Một phần đường Hùng Vương - Phường La Gi - Tỉnh Lâm Đồng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-o-L-c-2026-12-30-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Bảo Lộc|2026-12-30|08:00|16:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Bảo Lộc",
+      "targetUnits": [
+        "Điện lực Bảo Lộc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "- Nhánh rẽ trụ 478/101/105/32/42/31 vào hướng Thôn 9 Tân Lạc - Xã Bảo Lâm 2",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-o-L-c-2026-12-30-08-30-14-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Bảo Lộc|2026-12-30|08:30|14:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Bảo Lộc",
+      "targetUnits": [
+        "Điện lực Bảo Lộc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "14:00",
+      "area": "- Nhánh rẽ trụ 471/56/85/1 vào hướng đường ỷ Lan - Đại Lào - Mã trạm - tên trạm: 030240517 - 471/56/53 Chợ Đại Lào & 030240518 - 471/56/53/13 Đại Lào",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-n-D-ng-2026-12-30-08-00-16-30",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đơn Dương|2026-12-30|08:00|16:30",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đơn Dương",
+      "targetUnits": [
+        "Điện lực Đơn Dương"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:30",
+      "area": "Một phần thôn Nghĩa Lập 2 thuộc xã Đơn Dương.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-n-D-ng-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đơn Dương|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đơn Dương",
+      "targetUnits": [
+        "Điện lực Đơn Dương"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Một phần thôn Suối Thông B thuộc xã Đơn Dương.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-n-D-ng-2026-12-30-09-30-13-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đơn Dương|2026-12-30|09:30|13:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đơn Dương",
+      "targetUnits": [
+        "Điện lực Đơn Dương"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:30",
+      "endTime": "13:00",
+      "area": "Một phần thôn Suối Thông B thuộc xã Đơn Dương.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-n-D-ng-2026-12-30-13-00-17-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đơn Dương|2026-12-30|13:00|17:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đơn Dương",
+      "targetUnits": [
+        "Điện lực Đơn Dương"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "area": "Một phần thôn Suối Thông B thuộc xã Đơn Dương.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-c-Tr-ng-2026-12-30-10-30-14-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đức Trọng|2026-12-30|10:30|14:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đức Trọng",
+      "targetUnits": [
+        "Điện lực Đức Trọng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:30",
+      "endTime": "14:00",
+      "area": "Mất điện một phần khu vực khu Công Nghiệp Phú Hội thuộc xã Đức Trọng(gồm Cty Lâm Sản Đà Lạt, Cty Thép LUTUS - LUTUS 2, Cty ONE WAY OGANIC, Cty APEX, Cty NICOTEX, Cty Dệt may và vớ Apex).",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Huoai-2026-12-29-08-00-09-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đạ Huoai|2026-12-29|08:00|09:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đạ Huoai",
+      "targetUnits": [
+        "Điện lực Đạ Huoai"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "area": "Một phần thôn 4 xã Đạ Huoai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-o-L-m-2026-12-30-08-30-16-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Bảo Lâm|2026-12-30|08:30|16:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Bảo Lâm",
+      "targetUnits": [
+        "Điện lực Bảo Lâm"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "16:00",
+      "area": "Xã Bảo Lâm 5",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-R-L-p-2026-12-30-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk R'Lấp|2026-12-30|08:00|16:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk R'Lấp",
+      "targetUnits": [
+        "Điện lực Đắk R'Lấp"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần xã Kiến Đức Tỉnh Lâm Đồng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2026-12-30-08-00-15-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2026-12-30|08:00|15:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "15:00",
+      "area": "Công ty TNHH Điện Lê Hòa",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Song-2026-12-30-07-30-15-30",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Song|2026-12-30|07:30|15:30",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Song",
+      "targetUnits": [
+        "Điện lực Đắk Song"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "15:30",
+      "area": "Công ty TNHH Nông nghiệp công nghệ cao Gia Long tại Thôn 6, Xã Đức An, tỉnh Lâm Đồng,",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-G-D-U-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC GÒ DẦU|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC GÒ DẦU",
+      "targetUnits": [
+        "ĐIỆN LỰC GÒ DẦU"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Ấp 6 xã Truông Mít; ấp Rộc A xã Thạnh Đức",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-TR-NG-B-NG-2026-12-30-07-30-16-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TRẢNG BÀNG|2026-12-30|07:30|16:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TRẢNG BÀNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TRẢNG BÀNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "16:30",
+      "area": "Khu phố An Bình phường An Tịnh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-D-NG-MINH-CH-U-2026-12-30-08-00-09-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC DƯƠNG MINH CHÂU|2026-12-30|08:00|09:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC DƯƠNG MINH CHÂU",
+      "targetUnits": [
+        "ĐIỆN LỰC DƯƠNG MINH CHÂU"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "area": "Ấp Phước Lễ xã Cầu Khởi; ấp Bàu Sen xã Lộc Ninh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-D-NG-MINH-CH-U-2026-12-30-09-00-10-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC DƯƠNG MINH CHÂU|2026-12-30|09:00|10:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC DƯƠNG MINH CHÂU",
+      "targetUnits": [
+        "ĐIỆN LỰC DƯƠNG MINH CHÂU"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "area": "Ấp Phước Bình xã Dương Minh Châu",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-D-NG-MINH-CH-U-2026-12-30-16-30-17-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC DƯƠNG MINH CHÂU|2026-12-30|16:30|17:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC DƯƠNG MINH CHÂU",
+      "targetUnits": [
+        "ĐIỆN LỰC DƯƠNG MINH CHÂU"
+      ],
+      "date": "2026-12-30",
+      "startTime": "16:30",
+      "endTime": "17:00",
+      "area": "Khu phố Ninh Phước, Ninh Bình, Bàu Năng, Ninh Phú phường Ninh Thạnh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-30-08-30-09-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN BIÊN|2026-12-30|08:30|09:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN BIÊN",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN BIÊN"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "09:30",
+      "area": "Nguyễn Thanh Trọng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-30-09-30-10-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN BIÊN|2026-12-30|09:30|10:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN BIÊN",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN BIÊN"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:30",
+      "endTime": "10:30",
+      "area": "Trường Mầm Non Hoa Hồng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-30-10-30-11-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN BIÊN|2026-12-30|10:30|11:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN BIÊN",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN BIÊN"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:30",
+      "endTime": "11:30",
+      "area": "Hồ Thu Thúy",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-30-14-00-15-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN BIÊN|2026-12-30|14:00|15:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN BIÊN",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN BIÊN"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "area": "Phạm Xuân Đường",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-30-15-00-16-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN BIÊN|2026-12-30|15:00|16:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN BIÊN",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN BIÊN"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "area": "Nguyễn Thị Hồng Mai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-H-A-TH-NH-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC HÒA THÀNH|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC HÒA THÀNH",
+      "targetUnits": [
+        "ĐIỆN LỰC HÒA THÀNH"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Khu phố Trường Ân phường Long Hoa",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-AN-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN AN|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN AN",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN AN"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Đường Nguyễn Văn Nhâm, Khu Phố Bình Trung, phường Tân An, tỉnh Tây Ninh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-AN-2026-12-30-17-00-17-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN AN|2026-12-30|17:00|17:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN AN",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN AN"
+      ],
+      "date": "2026-12-30",
+      "startTime": "17:00",
+      "endTime": "17:30",
+      "area": "CCN Tú Phương, phường Khánh Hậu, tỉnh Tây Ninh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-H-A-2026-12-26-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC ĐỨC HÒA|2026-12-26|08:00|17:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC ĐỨC HÒA",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HÒA"
+      ],
+      "date": "2026-12-26",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Ấp Mới 2, xã Mỹ Hạnh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-H-A-2026-12-30-08-00-12-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC ĐỨC HÒA|2026-12-30|08:00|12:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC ĐỨC HÒA",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HÒA"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "area": "Ấp Bàu Sen, xã Đức Lập",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-H-A-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC ĐỨC HÒA|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC ĐỨC HÒA",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HÒA"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Ấp Rừng Sến, xã Đức Lập",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-GIU-C-2026-12-30-14-25-15-10",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC CẦN GIUỘC|2026-12-30|14:25|15:10",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC CẦN GIUỘC",
+      "targetUnits": [
+        "ĐIỆN LỰC CẦN GIUỘC"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:25",
+      "endTime": "15:10",
+      "area": "Khu vực Lô B khu lưu trú KCN Long Hậu, thuộc ấp Long Đức Đông, xã Cần Giuộc, tỉnh Tây Ninh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-GIU-C-2026-12-30-15-20-16-05",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC CẦN GIUỘC|2026-12-30|15:20|16:05",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC CẦN GIUỘC",
+      "targetUnits": [
+        "ĐIỆN LỰC CẦN GIUỘC"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:20",
+      "endTime": "16:05",
+      "area": "Khu vực Lô A, C, D khu lưu trú KCN Long Hậu, thuộc ấp Long Đức Đông, xã Cần Giuộc, tỉnh Tây Ninh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-GIU-C-2026-12-30-17-00-17-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC CẦN GIUỘC|2026-12-30|17:00|17:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC CẦN GIUỘC",
+      "targetUnits": [
+        "ĐIỆN LỰC CẦN GIUỘC"
+      ],
+      "date": "2026-12-30",
+      "startTime": "17:00",
+      "endTime": "17:30",
+      "area": "Khu vực từ Kênh Nước Mặn đến Trường THPT&THCS Nguyễn Thị Một ( Đường ĐT.826C), đến Ngã 3 đường Nguyễn An Ninh và đường Nguyễn Thị Bảy, thuộc ấp Trung, Bắc, Nam, Tây, Tân Quang 1, 2, Tân Quí, Tân Hòa, Tân Đại, Vĩnh Hòa, Vĩnh Thạnh, xã Tân Tập; ấp 1, 2, 3, Chánh Nhì, xã Phước Vĩnh Tây; ấp 2, 3, Phước Thuận, ấp Lũy, Tân Thanh, Phước Lại, xã Cần Giuộc, tỉnh Tây Ninh.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-GIU-C-2026-12-30-17-40-18-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC CẦN GIUỘC|2026-12-30|17:40|18:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC CẦN GIUỘC",
+      "targetUnits": [
+        "ĐIỆN LỰC CẦN GIUỘC"
+      ],
+      "date": "2026-12-30",
+      "startTime": "17:40",
+      "endTime": "18:00",
+      "area": "Khu vực Ngã Tư Đông Thạnh đến Ngã Tư Chợ Trạm (ĐT.830) đến Cống Ba Mau (TL.19) đến đầu đường Nguyễn Thị Bài (QL50), thuộc ấp Tây, xã Tân Tập; ấp Tây Phú, Phú Thạnh, Chánh Nhì, ấp Long An 1, ấp Long An 2, xã Phước Vĩnh Tây; ấp Thuận Đông, Thuận Nam, xã Mỹ Lộc, tỉnh Tây Ninh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-GIU-C-2026-12-30-18-10-18-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC CẦN GIUỘC|2026-12-30|18:10|18:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC CẦN GIUỘC",
+      "targetUnits": [
+        "ĐIỆN LỰC CẦN GIUỘC"
+      ],
+      "date": "2026-12-30",
+      "startTime": "18:10",
+      "endTime": "18:30",
+      "area": "Khu vực từ KDC Gò Đen đến Khu đô thị Năm Sao ( Đường ĐT.835B), thuộc ấp Phú Thành, Phú Ân, Phước Lý, xã Phước Lý; ấp 3B, xã Mỹ Yên, Tỉnh Tây Ninh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-GIU-C-2026-12-30-18-15-18-45",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC CẦN GIUỘC|2026-12-30|18:15|18:45",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC CẦN GIUỘC",
+      "targetUnits": [
+        "ĐIỆN LỰC CẦN GIUỘC"
+      ],
+      "date": "2026-12-30",
+      "startTime": "18:15",
+      "endTime": "18:45",
+      "area": "Khu vực từ trạm 110kV Cần Giuộc (QL50) đến Vòng Xoay Ngã 5 Mũi Tàu đến Cống Trị Yên, đến Ngã 3 Tám Chẽo, thuộc ấp 2, 4, Hòa Thuận, Trị Yên, Thanh Hà, Long Phú, Kim Định, xã Cần Giuộc, tỉnh Tây Ninh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-B-N-L-C-2026-12-26-07-30-13-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC BẾN LỨC|2026-12-26|07:30|13:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC BẾN LỨC",
+      "targetUnits": [
+        "ĐIỆN LỰC BẾN LỨC"
+      ],
+      "date": "2026-12-26",
+      "startTime": "07:30",
+      "endTime": "13:00",
+      "area": "Khách hàng trong CDC Ấp 4 Lương Bình, cty Huỳnh Phú Thịnh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-B-N-L-C-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC BẾN LỨC|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC BẾN LỨC",
+      "targetUnits": [
+        "ĐIỆN LỰC BẾN LỨC"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Công ty CP ĐTPT Hạ tầng kỹ thuật điện mặt trời Red Sun One xã Bến Lức",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.201Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-TR-2026-12-30-07-30-12-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN TRỤ|2026-12-30|07:30|12:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN TRỤ",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN TRỤ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "12:00",
+      "area": "Ấp Quê Mỹ Thạnh, xã Nhựt Tảo, tỉnh Tây Ninh.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-TR-2026-12-30-13-30-17-00",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN TRỤ|2026-12-30|13:30|17:00",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN TRỤ",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN TRỤ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "17:00",
+      "area": "Ấp Bình Lợi, xã Tân Trụ, tỉnh Tây Ninh.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-30-08-00-08-40",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC ĐỨC HUỆ|2026-12-30|08:00|08:40",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC ĐỨC HUỆ",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HUỆ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "08:40",
+      "area": "khuôn viên xx Thanh Tâm",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-30-08-00-16-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC ĐỨC HUỆ|2026-12-30|08:00|16:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC ĐỨC HUỆ",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HUỆ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:30",
+      "area": "Đường Sơn Lợi từ Gần đình An Ninh đến gần tiệm sửa se Bảo đến vô hẻm đường An Ninh 1, ấp An Sơn, Xã An Ninh, khu vực trạm T17 Sơn Lợi",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-30-09-20-09-50",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC ĐỨC HUỆ|2026-12-30|09:20|09:50",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC ĐỨC HUỆ",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HUỆ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:20",
+      "endTime": "09:50",
+      "area": "Hộ Lê Thanh Duy",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-30-15-10-15-40",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC ĐỨC HUỆ|2026-12-30|15:10|15:40",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC ĐỨC HUỆ",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HUỆ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:10",
+      "endTime": "15:40",
+      "area": "khuôn viên hộ Liễu",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-30-16-10-16-40",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC ĐỨC HUỆ|2026-12-30|16:10|16:40",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC ĐỨC HUỆ",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HUỆ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "16:10",
+      "endTime": "16:40",
+      "area": "khuôn viên hộ Hiền",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-30-08-00-08-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN HƯNG|2026-12-30|08:00|08:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN HƯNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "08:30",
+      "area": "Trạm T1A/1 hàn tiện Phạm Thành Nhân, ấp Vĩnh Thạnh, xã Tân Hưng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-30-09-00-09-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN HƯNG|2026-12-30|09:00|09:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN HƯNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "09:30",
+      "area": "Trạm T109/1 Viễn Thông - VT, ấp Vĩnh Thạnh, xã Tân Hưng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-30-10-00-10-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN HƯNG|2026-12-30|10:00|10:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN HƯNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "area": "Trạm T12/1 HTX Hoàng Phương, ấp Vĩnh Thạnh, xã Tân Hưng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-30-11-00-11-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN HƯNG|2026-12-30|11:00|11:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN HƯNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "area": "Trạm T03/1 Công An Huyện, ấp Rọc Chanh, xã Tân Hưng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-30-13-00-13-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN HƯNG|2026-12-30|13:00|13:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN HƯNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "area": "Trạm T6/1 TB Nguyễn Văn Nhanh, ấp Gò Pháo, xã Hưng Điền",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-30-14-00-14-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN HƯNG|2026-12-30|14:00|14:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN HƯNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:00",
+      "endTime": "14:30",
+      "area": "Trạm T11/1 TB Võ Văn Mực, ấp Gò Pháo, xã Hưng Điền",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-30-15-00-15-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN HƯNG|2026-12-30|15:00|15:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN HƯNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "area": "Trạm T15/1 TB Số 12, ấp Gò Pháo, xã Hưng Điền",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-30-16-00-16-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC TÂN HƯNG|2026-12-30|16:00|16:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC TÂN HƯNG",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "date": "2026-12-30",
+      "startTime": "16:00",
+      "endTime": "16:30",
+      "area": "Trạm TT17/1 TB KT9, ấp Gò Pháo, xã Hưng Điền",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Sa-c-2026-12-30-06-30-17-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Sa Đéc|2026-12-30|06:30|17:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Sa Đéc",
+      "targetUnits": [
+        "Điện lực Sa Đéc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "06:30",
+      "endTime": "17:30",
+      "area": "Một phần Quốc Lộ 80 (phía trái từ trạm Biến Điện đến ngã ba Đường Chùa), phường Sa Đéc.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Sa-c-2026-12-30-07-00-11-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Sa Đéc|2026-12-30|07:00|11:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Sa Đéc",
+      "targetUnits": [
+        "Điện lực Sa Đéc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "11:00",
+      "area": "Khu vực chợ Phú Long, xã Tân Dương.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Sa-c-2026-12-30-07-30-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Sa Đéc|2026-12-30|07:30|11:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Sa Đéc",
+      "targetUnits": [
+        "Điện lực Sa Đéc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "11:30",
+      "area": "Một phần Quốc Lộ 80 (Chi Cục Thuế đến trạm Biến Điện), phường Sa Đéc.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Sa-c-2026-12-30-08-00-12-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Sa Đéc|2026-12-30|08:00|12:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Sa Đéc",
+      "targetUnits": [
+        "Điện lực Sa Đéc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "12:30",
+      "area": "Khu vực rạch Cao Mên dưới, đường Nguyễn Chí Thanh (từ cầu Cao Mên dưới đến cầu Cao Mên trên), khu vực Chùa Linh Nguyên, phường Sa Đéc.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Sa-c-2026-12-30-13-30-15-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Sa Đéc|2026-12-30|13:30|15:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Sa Đéc",
+      "targetUnits": [
+        "Điện lực Sa Đéc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "15:00",
+      "area": "Dowasen – Chi Nhánh Cấp Nước Nam Sông Tiền",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Sa-c-2026-12-30-14-30-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Sa Đéc|2026-12-30|14:30|16:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Sa Đéc",
+      "targetUnits": [
+        "Điện lực Sa Đéc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:30",
+      "endTime": "16:00",
+      "area": "Công ty TNHH Sethia Oils International Việt Nam, Đường nội bộ KCN C, phường Sa Đéc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Sa-c-2026-12-30-15-30-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Sa Đéc|2026-12-30|15:30|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Sa Đéc",
+      "targetUnits": [
+        "Điện lực Sa Đéc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:30",
+      "endTime": "17:00",
+      "area": "Công Ty TNHH Long Việt Bio - Tech, Đường nội bộ KCN C, phường Sa Đéc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Nha-M-n-2026-12-30-07-00-18-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Nha Mân|2026-12-30|07:00|18:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Nha Mân",
+      "targetUnits": [
+        "Điện lực Nha Mân"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "18:00",
+      "area": "Khu vực từ UBND xã Tân Phú cũ đến Kênh Xã Hời thuộc xã Tân Phú Trung.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Nha-M-n-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Nha Mân|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Nha Mân",
+      "targetUnits": [
+        "Điện lực Nha Mân"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Khu vực từ Trường Mẩu Giáo Tân Phú đến Cầu Vĩ phía tiểu Lộ thuộc xã Tân Phú Trung",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Nha-M-n-2026-12-30-13-30-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Nha Mân|2026-12-30|13:30|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Nha Mân",
+      "targetUnits": [
+        "Điện lực Nha Mân"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "17:00",
+      "area": "Khu vực từ Nhà máy Nguyễn Văn Thông đến cuối Ngọn Kênh Chí Công thuộc xã Tân Phú Trung.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Lai-Vung-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Lai Vung|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Lai Vung",
+      "targetUnits": [
+        "Điện lực Lai Vung"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Khách hàng sử dụng điện một phần xã Phong Hòa, tỉnh Đồng Tháp (Từ Chợ Giao Thông đến cầu Ranh 26/3, từ cầu Giao Thông đến cầu Bông Súng Trong)",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Th-ng-Th-i-Ti-n-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Thường Thới Tiền|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Thường Thới Tiền",
+      "targetUnits": [
+        "Điện lực Thường Thới Tiền"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Một phần khu vực gần cầu cái vừng ấp Phú Hòa A xã Long Phú Thuận tỉnh Đồng Tháp",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-T-n-H-ng-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Tân Hồng|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Tân Hồng",
+      "targetUnits": [
+        "Điện lực Tân Hồng"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Mất điện một phần ấp Dinh Bà xã Tân Hộ Cơ (Khu vực từ ngã ba Đồn Biên Phòng CKQT Dinh Bà đến CKQT Dinh Bà)",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Th-p-M-i-2026-12-30-08-00-12-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Tháp Mười|2026-12-30|08:00|12:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Tháp Mười",
+      "targetUnits": [
+        "Điện lực Tháp Mười"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "area": "Một phần khu vực ấp Mỹ An 3 xã Tháp Mười tỉnh Đồng Tháp",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Th-p-M-i-2026-12-30-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Tháp Mười|2026-12-30|08:00|16:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Tháp Mười",
+      "targetUnits": [
+        "Điện lực Tháp Mười"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần khu vực ấp Mỹ An 3 xã Tháp Mười tỉnh Đồng Tháp",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-M-Th-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Mỹ Thọ|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Mỹ Thọ",
+      "targetUnits": [
+        "Điện lực Mỹ Thọ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Toàn bộ TBA 3P-400kVA Mai Thiên Thanh",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-M-Th-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Mỹ Thọ|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Mỹ Thọ",
+      "targetUnits": [
+        "Điện lực Mỹ Thọ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Một phần khu vực ấp Thiện Từ, xã Ba Sao",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-M-Th-2026-12-30-13-30-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Mỹ Thọ|2026-12-30|13:30|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Mỹ Thọ",
+      "targetUnits": [
+        "Điện lực Mỹ Thọ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "17:00",
+      "area": "Toàn bộ TBA 3P-400kVA LS Nguyễn Văn Hiếu",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Thanh-B-nh-2026-12-30-07-30-12-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Thanh Bình|2026-12-30|07:30|12:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Thanh Bình",
+      "targetUnits": [
+        "Điện lực Thanh Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "area": "Một phần ấp Bình Hòa, xã Bình Thành (khu vực Ngọn Cả Chanh)",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Thanh-B-nh-2026-12-30-08-00-13-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Thanh Bình|2026-12-30|08:00|13:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Thanh Bình",
+      "targetUnits": [
+        "Điện lực Thanh Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "13:00",
+      "area": "Một phần ấp 5, xã Thanh Bình (khu vực Kênh Đìa Đục gần trạm bơm Bắc Dầu, xã Tân Mỹ cũ)",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Thanh-B-nh-2026-12-30-12-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Thanh Bình|2026-12-30|12:00|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Thanh Bình",
+      "targetUnits": [
+        "Điện lực Thanh Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "12:00",
+      "endTime": "17:00",
+      "area": "Một phần ấp 2, xã Tân Thạnh (khu vực gần Cầu qua trạm y tế xã Phú Lợi cũ)",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Tam-N-ng-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Tam Nông|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Tam Nông",
+      "targetUnits": [
+        "Điện lực Tam Nông"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Một phần khu vực ấp Phú Long, xã An Hòa và một phần ấp Tân Dinh, xã Phú Thọ. (Khu vực từ trạm xay xát Trần Thế Mạnh đến trạm bơm hợp tác xã Long Phú B).",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-V-nh-B-nh-2026-12-30-08-00-12-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Vĩnh Bình|2026-12-30|08:00|12:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Vĩnh Bình",
+      "targetUnits": [
+        "Điện lực Vĩnh Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "12:30",
+      "area": "(Mất điện khách hàng trạm chuyên dùng)",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-V-nh-B-nh-2026-12-30-09-00-12-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Vĩnh Bình|2026-12-30|09:00|12:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Vĩnh Bình",
+      "targetUnits": [
+        "Điện lực Vĩnh Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "area": "Một phần ấp Phú Quới xã Phú Thành",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-V-nh-B-nh-2026-12-30-12-30-17-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Vĩnh Bình|2026-12-30|12:30|17:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Vĩnh Bình",
+      "targetUnits": [
+        "Điện lực Vĩnh Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "12:30",
+      "endTime": "17:30",
+      "area": "- Một phần ấp Thạnh Trị xã Vĩnh Bình; - Một phần ấp Yên Luông xã Phú Thành",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-V-nh-B-nh-2026-12-30-13-30-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Vĩnh Bình|2026-12-30|13:30|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Vĩnh Bình",
+      "targetUnits": [
+        "Điện lực Vĩnh Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "17:00",
+      "area": "(Mất điện khách hàng trạm chuyên dùng)",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Cai-L-y-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Cai Lậy|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Cai Lậy",
+      "targetUnits": [
+        "Điện lực Cai Lậy"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Một phần khu phố Phú An phường Nhị Quý và một phần ấp Mỹ Hậu xã Long Tiên khu vực Đường kênh ông Mười",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Ch-G-o-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Chợ Gạo|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Chợ Gạo",
+      "targetUnits": [
+        "Điện lực Chợ Gạo"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Một phần ấp Bình Long, xã Lương Hòa Lạc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Ch-G-o-2026-12-30-10-30-15-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Chợ Gạo|2026-12-30|10:30|15:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Chợ Gạo",
+      "targetUnits": [
+        "Điện lực Chợ Gạo"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "area": "Một phần ấp Đăng Phong, xã Lương Hòa Lạc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Ch-u-Th-nh-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Châu Thành|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Châu Thành",
+      "targetUnits": [
+        "Điện lực Châu Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Một phần ấp Mỹ Khương xã Mỹ Tịnh An",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-T-n-Ph-ng-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Tân Phú Đông|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Tân Phú Đông",
+      "targetUnits": [
+        "Điện lực Tân Phú Đông"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Một phần ấp Tân Thành, xã Tân Thới",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-B-nh-Ph-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Bình Phú|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Bình Phú",
+      "targetUnits": [
+        "Điện lực Bình Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Một phần ấp Hội Nghĩa, xã Hiệp Đức",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-B-nh-Ph-2026-12-30-09-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Tháp|Điện lực Bình Phú|2026-12-30|09:00|17:00",
+      "company": "Công ty Điện lực Đồng Tháp",
+      "unit": "Điện lực Bình Phú",
+      "targetUnits": [
+        "Điện lực Bình Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "area": "Một phần ấp Hiệp Phú, xã Hiệp Đức",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-n-Tre-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bến Tre|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bến Tre",
+      "targetUnits": [
+        "Điện lực Bến Tre"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Một phần tổ 17 khu phố Phú Thành phường Phú Khương",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-n-Tre-2026-12-30-07-30-13-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bến Tre|2026-12-30|07:30|13:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bến Tre",
+      "targetUnits": [
+        "Điện lực Bến Tre"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "13:00",
+      "area": "Một phần tổ 5 khu phố Long Hiệp phường An Hội",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-n-Tre-2026-12-30-13-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bến Tre|2026-12-30|13:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bến Tre",
+      "targetUnits": [
+        "Điện lực Bến Tre"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "area": "Một phần tổ 9B khu phố Nhơn Thạnh phường Phú Khương",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ba-Tri-2026-12-30-07-30-16-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Ba Tri|2026-12-30|07:30|16:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Ba Tri",
+      "targetUnits": [
+        "Điện lực Ba Tri"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "16:30",
+      "area": "Ấp Thạnh Hải; Một phần ấp Thạnh Ninh xã Bảo Thạnh.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-26-09-00-12-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Mỏ Cày|2026-12-26|09:00|12:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Mỏ Cày",
+      "targetUnits": [
+        "Điện lực Mỏ Cày"
+      ],
+      "date": "2026-12-26",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "area": "Một phần ấp Hội Yên xã Mỏ Cày",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-30-08-00-13-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Mỏ Cày|2026-12-30|08:00|13:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Mỏ Cày",
+      "targetUnits": [
+        "Điện lực Mỏ Cày"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "13:00",
+      "area": "-Một phần ấp Long Trạch xã Hương Mỹ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Mỏ Cày|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Mỏ Cày",
+      "targetUnits": [
+        "Điện lực Mỏ Cày"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "-Một phần ấp An Khánh 1; một phần ấp An Khánh 2; một phần ấp Tân Phú 1 xã Đồng Khởi",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-30-13-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Mỏ Cày|2026-12-30|13:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Mỏ Cày",
+      "targetUnits": [
+        "Điện lực Mỏ Cày"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "area": "-Một phần ấp Tân Điền; một phần ấp Tân An xã Thành Thới",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-29-08-30-16-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-29|08:30|16:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:30",
+      "endTime": "16:00",
+      "area": "- Khách hàng nuôi tôm công nghiệp Bùi Văn Minh; Công ty TNHH năng lượng mặt trời SAT1, SAT2, SAT3, SAT4, SAT5; Công ty TNHH SV Solar 1, Solar 2, Solar 3 ấp Phước Thạnh xã Thạnh Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "- Tổ 3A, 8A ấp Phước Bình xã Thạnh Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-08-30-09-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|08:30|09:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "09:30",
+      "area": "- Tổ 8, 9 ấp Bình Lộc xã Thạnh Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-08-30-09-20",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|08:30|09:20",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "09:20",
+      "area": "- Khách hàng nuôi tôm công nghiệp Lê Văn Tươi ấp Bình Tây xã Bình Đại",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-09-30-10-20",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|09:30|10:20",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:30",
+      "endTime": "10:20",
+      "area": "- Khách hàng nuôi trồng thủy sản Trần Văn Tùng ấp Rạch Gừa xã Thạnh Trị",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-09-45-10-45",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|09:45|10:45",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:45",
+      "endTime": "10:45",
+      "area": "- Một phần tổ 20, 23 ấp Bình Huề 2 xã Thạnh Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-10-30-11-20",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|10:30|11:20",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:30",
+      "endTime": "11:20",
+      "area": "- Khách hàng nuôi trồng thủy sản Nguyễn Minh Long ấp Rạch Gừa xã Thạnh Trị",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-11-15-12-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|11:15|12:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:15",
+      "endTime": "12:30",
+      "area": "- Khách hàng Ủy ban Mặt Trận Tổ Quốc Việt Nam xã Bình Đại",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-13-00-14-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|13:00|14:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "area": "- Tổ 14, 16 ấp Bình Lộc xã Thạnh Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-13-00-13-50",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|13:00|13:50",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "13:50",
+      "area": "- Khách hàng Cơ sở may mặc Ngọc Nhẫn ấp Rạch Gừa xã Thạnh Trị",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-14-10-15-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|14:10|15:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:10",
+      "endTime": "15:00",
+      "area": "- Khách hàng nuôi tôm công nghiệp Lê Văn Vũ ấp Cả Nhỏ xã Thạnh Trị",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-14-30-15-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|14:30|15:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:30",
+      "endTime": "15:30",
+      "area": "- Một phần tổ 10, 11 ấp Tân Long xã Thạnh Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-15-20-16-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|15:20|16:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:20",
+      "endTime": "16:00",
+      "area": "- Khách hàng nuôi tôm công nghiệp Võ Thành Công 8 ấp Giồng Kiến xã Thạnh Trị",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-16-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|16:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "area": "- Tổ 3 ấp Thừa Trung xã Thới Thuận",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-16-10-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Bình Đại|2026-12-30|16:10|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Bình Đại",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "date": "2026-12-30",
+      "startTime": "16:10",
+      "endTime": "17:00",
+      "area": "- Khách hàng nuôi tôm công nghiệp Võ Thành Công ấp Giồng Kiến xã Thạnh Trị",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Th-nh-Ph-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Thạnh Phú|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Thạnh Phú",
+      "targetUnits": [
+        "Điện lực Thạnh Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Một phần ấp Thạnh Hưng xã Thạnh Hải",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Th-nh-Ph-2026-12-30-08-30-14-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Thạnh Phú|2026-12-30|08:30|14:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Thạnh Phú",
+      "targetUnits": [
+        "Điện lực Thạnh Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "14:00",
+      "area": "Một phần ấp Thạnh Trị Thượng xã Quới Điền",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Th-nh-Ph-2026-12-30-13-00-16-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Thạnh Phú|2026-12-30|13:00|16:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Thạnh Phú",
+      "targetUnits": [
+        "Điện lực Thạnh Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "area": "Một phần ấp Thạnh Trị Thượng xã Quới Điền",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ph-T-c-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Phú Túc|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Phú Túc",
+      "targetUnits": [
+        "Điện lực Phú Túc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "ấp Long Hòa xã Giao Long",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Gi-ng-Tr-m-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Giồng Trôm|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Giồng Trôm",
+      "targetUnits": [
+        "Điện lực Giồng Trôm"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Một phần ấp Long Mỹ xã Phước Long",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ch-L-ch-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Chợ Lách|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Chợ Lách",
+      "targetUnits": [
+        "Điện lực Chợ Lách"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "- Tổ 3, 4 ấp Hòa Ninh xã An Bình tỉnh Vĩnh Long.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ph-c-M-Trung-2026-12-30-07-30-12-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Phước Mỹ Trung|2026-12-30|07:30|12:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Phước Mỹ Trung",
+      "targetUnits": [
+        "Điện lực Phước Mỹ Trung"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "area": "Một phần tổ 7, 8, 9 ấp Hưng Nhơn, xã Hưng Khánh Trung",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ph-c-M-Trung-2026-12-30-08-00-12-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Phước Mỹ Trung|2026-12-30|08:00|12:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Phước Mỹ Trung",
+      "targetUnits": [
+        "Điện lực Phước Mỹ Trung"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "area": "Tổ 4, 5, 6, 7, 8 ấp Thạnh Ngãi, xã Phước Mỹ Trung",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ph-c-M-Trung-2026-12-30-13-30-16-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Phước Mỹ Trung|2026-12-30|13:30|16:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Phước Mỹ Trung",
+      "targetUnits": [
+        "Điện lực Phước Mỹ Trung"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "16:30",
+      "area": "Một phần tổ 4, 5, 6 ấp Hưng Nhơn, xã Hưng Khánh Trung",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-Ch-u-2026-12-30-08-00-11-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Long Châu|2026-12-30|08:00|11:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Long Châu",
+      "targetUnits": [
+        "Điện lực Long Châu"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "area": "-Các hộ sử dụng điện trạm Trần Đại Nghĩa B, thuộc một phần đường Trần Đại Nghĩa, phường Phước Hậu",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-Ch-u-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Long Châu|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Long Châu",
+      "targetUnits": [
+        "Điện lực Long Châu"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Các hộ sử dụng điện trạm Nguyễn Thị Út thuộc một phần đường Trưng Nữ Vương, đường Nguyễn Thị Út, đường Lê Văn Tám, phường Long Châu",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-Ch-u-2026-12-30-11-00-16-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Long Châu|2026-12-30|11:00|16:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Long Châu",
+      "targetUnits": [
+        "Điện lực Long Châu"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "area": "-Các hộ sử dụng điện trạm Tôn Đức Thắng, thuộc một phần đường Tô Đức Thắng, phường Phước Hậu",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-n-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Trà Ôn|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Trà Ôn",
+      "targetUnits": [
+        "Điện lực Trà Ôn"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Khách hàng sử dụng điện trạm Cống Rạch Tra, ấp Tích Phước, xã Trà Ôn.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-n-2026-12-30-11-00-12-55",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Trà Ôn|2026-12-30|11:00|12:55",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Trà Ôn",
+      "targetUnits": [
+        "Điện lực Trà Ôn"
+      ],
+      "date": "2026-12-30",
+      "startTime": "11:00",
+      "endTime": "12:55",
+      "area": "Khách hàng sử dụng điện trạm Ngân Hàng Chính Sách, ấp 2, xã Trà Ôn.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-n-2026-12-30-13-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Trà Ôn|2026-12-30|13:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Trà Ôn",
+      "targetUnits": [
+        "Điện lực Trà Ôn"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "area": "-Khách hàng sử dụng điện trạm Nhà Máy Xay Xát Nguyễn Thị Yên, ấp Tường Trí, xã Trà Côn.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Trung-Th-nh-2026-12-30-08-00-13-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Trung Thành|2026-12-30|08:00|13:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Trung Thành",
+      "targetUnits": [
+        "Điện lực Trung Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "13:00",
+      "area": "Khu vực một phần ấp Phước Lý, toàn ấp Phước Thạnh, xã Quới Thiện",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-H-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Long Hồ|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Long Hồ",
+      "targetUnits": [
+        "Điện lực Long Hồ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Khách hàng sử dụng điện trạm Long Mỹ 2, ấp Long Phước, xã Bình Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-H-2026-12-30-13-00-14-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Long Hồ|2026-12-30|13:00|14:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Long Hồ",
+      "targetUnits": [
+        "Điện lực Long Hồ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "area": "Khách hàng sử dụng điện trạm Long Mỹ 6, ấp Long Hòa, xã Bình Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-H-2026-12-30-15-00-16-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Long Hồ|2026-12-30|15:00|16:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Long Hồ",
+      "targetUnits": [
+        "Điện lực Long Hồ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:00",
+      "endTime": "16:30",
+      "area": "Khách hàng sử dụng điện trạm Long Mỹ 5B, ấp Long Hòa, xã Bình Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-T-n-Qu-i-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Tân Quới|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Tân Quới",
+      "targetUnits": [
+        "Điện lực Tân Quới"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Tổ 04, ấp Tân Yên, xã Tân Lược",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ti-u-C-n-2026-12-30-08-00-09-30",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Tiểu Cần|2026-12-30|08:00|09:30",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Tiểu Cần",
+      "targetUnits": [
+        "Điện lực Tiểu Cần"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "09:30",
+      "area": "-Một phần ấp 5 - xã Tân Hòa",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-C-ng-Long-2026-12-30-14-00-16-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Càng Long|2026-12-30|14:00|16:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Càng Long",
+      "targetUnits": [
+        "Điện lực Càng Long"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "area": "Một phần ấp Rạch Rô xã Nhị Long",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ng-L-c-2026-12-30-08-30-15-00",
+      "dedupeKey": "Công ty Điện lực Vĩnh Long|Điện lực Ngũ Lạc|2026-12-30|08:30|15:00",
+      "company": "Công ty Điện lực Vĩnh Long",
+      "unit": "Điện lực Ngũ Lạc",
+      "targetUnits": [
+        "Điện lực Ngũ Lạc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "15:00",
+      "area": "Một phần ấp Lạc Sơn, Trường Bắn - xã Ngũ Lạc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ninh-Ki-u-2026-12-30-07-30-16-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Ninh Kiều|2026-12-30|07:30|16:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Ninh Kiều",
+      "targetUnits": [
+        "Điện lực Ninh Kiều"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "16:30",
+      "area": "Mất Điện : KDC Lợi Dũ (KDC 3A) - Phường An Bình",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ninh-Ki-u-2026-12-30-07-45-16-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Ninh Kiều|2026-12-30|07:45|16:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Ninh Kiều",
+      "targetUnits": [
+        "Điện lực Ninh Kiều"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:45",
+      "endTime": "16:30",
+      "area": "Mất điện: Hẻm liên tổ 12-20, Nguyễn Văn Cừ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ninh-Ki-u-2026-12-30-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Ninh Kiều|2026-12-30|08:00|16:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Ninh Kiều",
+      "targetUnits": [
+        "Điện lực Ninh Kiều"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần KDC 923 P. An Bình TPCT",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ninh-Ki-u-2026-12-30-08-00-16-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Ninh Kiều|2026-12-30|08:00|16:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Ninh Kiều",
+      "targetUnits": [
+        "Điện lực Ninh Kiều"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:30",
+      "area": "Mất điện: một phần đường Lò Mổ và Hồ Búng Xáng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Th-t-N-t-2026-12-30-07-00-11-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Thốt Nốt|2026-12-30|07:00|11:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Thốt Nốt",
+      "targetUnits": [
+        "Điện lực Thốt Nốt"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "11:00",
+      "area": "Một phần KV Tân Thạnh, phường Thuận Hưng, Tp Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-B-nh-Th-y-2026-12-30-07-30-16-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Bình Thủy|2026-12-30|07:30|16:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Bình Thủy",
+      "targetUnits": [
+        "Điện lực Bình Thủy"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "16:30",
+      "area": "Hẻm 366, Hẻm 370, Hẻm 412 Đường CMT8, P. Bình Thủy - TPCT",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-B-nh-Th-y-2026-12-30-08-00-10-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Bình Thủy|2026-12-30|08:00|10:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Bình Thủy",
+      "targetUnits": [
+        "Điện lực Bình Thủy"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "10:00",
+      "area": "Đường nguyễn Viết Xuân P. Thới An Đông TPCT",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-30-08-00-11-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Vĩnh Thạnh|2026-12-30|08:00|11:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Vĩnh Thạnh",
+      "targetUnits": [
+        "Điện lực Vĩnh Thạnh"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "area": "KV mất điện: khách hàng Cty TNHHMTV CBLT Võ Ngọc Anh, ấp Vĩnh Hưng_xã Vĩnh Trinh_TP Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-30-08-30-09-40",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Vĩnh Thạnh|2026-12-30|08:30|09:40",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Vĩnh Thạnh",
+      "targetUnits": [
+        "Điện lực Vĩnh Thạnh"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "09:40",
+      "area": "KV mất điện: Một phần ấp Vĩnh Phụng_xã Vĩnh Trinh_TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-30-09-50-11-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Vĩnh Thạnh|2026-12-30|09:50|11:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Vĩnh Thạnh",
+      "targetUnits": [
+        "Điện lực Vĩnh Thạnh"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:50",
+      "endTime": "11:00",
+      "area": "KV mất điện: Một phần ấp Vĩnh Phụng_xã Vĩnh Trinh_TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-30-13-00-14-10",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Vĩnh Thạnh|2026-12-30|13:00|14:10",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Vĩnh Thạnh",
+      "targetUnits": [
+        "Điện lực Vĩnh Thạnh"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "14:10",
+      "area": "KV mất điện: Một phần ấp Vĩnh Long_xã Vĩnh Trinh_TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-30-14-20-15-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Vĩnh Thạnh|2026-12-30|14:20|15:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Vĩnh Thạnh",
+      "targetUnits": [
+        "Điện lực Vĩnh Thạnh"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:20",
+      "endTime": "15:30",
+      "area": "KV mất điện: Một phần ấp Vĩnh Long_xã Vĩnh Trinh_TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.202Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-30-08-00-08-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Cờ Đỏ|2026-12-30|08:00|08:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Cờ Đỏ",
+      "targetUnits": [
+        "Điện lực Cờ Đỏ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "08:30",
+      "area": "Xã Cờ Đỏ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-30-09-00-10-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Cờ Đỏ|2026-12-30|09:00|10:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Cờ Đỏ",
+      "targetUnits": [
+        "Điện lực Cờ Đỏ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "area": "Xã Cờ Đỏ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-30-10-30-12-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Cờ Đỏ|2026-12-30|10:30|12:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Cờ Đỏ",
+      "targetUnits": [
+        "Điện lực Cờ Đỏ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "area": "Xã Trung Hưng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-30-13-00-14-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Cờ Đỏ|2026-12-30|13:00|14:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Cờ Đỏ",
+      "targetUnits": [
+        "Điện lực Cờ Đỏ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "area": "Xã Trung Hưng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-30-15-00-16-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Cờ Đỏ|2026-12-30|15:00|16:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Cờ Đỏ",
+      "targetUnits": [
+        "Điện lực Cờ Đỏ"
+      ],
+      "date": "2026-12-30",
+      "startTime": "15:00",
+      "endTime": "16:30",
+      "area": "Xã Trung Hưng",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-30-07-00-10-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Nhu Gia|2026-12-30|07:00|10:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Nhu Gia",
+      "targetUnits": [
+        "Điện lực Nhu Gia"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "10:00",
+      "area": "Một phần ấp Dù Tho – xã Ngọc Tố.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-30-07-00-14-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Nhu Gia|2026-12-30|07:00|14:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Nhu Gia",
+      "targetUnits": [
+        "Điện lực Nhu Gia"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "14:00",
+      "area": "Một phần các ấp: Phú Thuận, Phú Thành – xã Nhu Gia; một phần các ấp: Hòa Khanh, Ấp Ngọn – xã Gia Hòa.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Nhu Gia|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Nhu Gia",
+      "targetUnits": [
+        "Điện lực Nhu Gia"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Một phần ấp Rạch Sên – xã Nhu Gia.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-30-08-00-16-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Nhu Gia|2026-12-30|08:00|16:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Nhu Gia",
+      "targetUnits": [
+        "Điện lực Nhu Gia"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:30",
+      "area": "Một phần ấp Hòa Trực – xã Hòa Tú.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-30-10-30-12-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Nhu Gia|2026-12-30|10:30|12:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Nhu Gia",
+      "targetUnits": [
+        "Điện lực Nhu Gia"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:30",
+      "endTime": "12:30",
+      "area": "Một phần ấp Dù Tho – xã Ngọc Tố.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-30-14-00-16-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Nhu Gia|2026-12-30|14:00|16:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Nhu Gia",
+      "targetUnits": [
+        "Điện lực Nhu Gia"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "area": "Một phần ấp Dù Tho – xã Ngọc Tố.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-M-T-2026-12-30-08-00-09-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Mỹ Tú|2026-12-30|08:00|09:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Mỹ Tú",
+      "targetUnits": [
+        "Điện lực Mỹ Tú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "area": "Một phần ấp Mỹ An – xã Mỹ Hương – TP Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-M-T-2026-12-30-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Mỹ Tú|2026-12-30|08:00|16:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Mỹ Tú",
+      "targetUnits": [
+        "Điện lực Mỹ Tú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Các ấp Phước Thới A, Phước Thới B, Phước Thuận và một phần ấp Phước Trường – xã Mỹ Phước – TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Ch-u-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Vĩnh Châu|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Vĩnh Châu",
+      "targetUnits": [
+        "Điện lực Vĩnh Châu"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Một phần khu vực No Tom, phường Khánh Hòa; một phần ấp Vĩnh Thạnh A, xã Vĩnh Hải, thành phố Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-K-S-ch-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Kế Sách|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Kế Sách",
+      "targetUnits": [
+        "Điện lực Kế Sách"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Một phần ấp An Thạnh, xã Thới An Hội, TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Long-Ph-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Long Phú|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Long Phú",
+      "targetUnits": [
+        "Điện lực Long Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Mất điện một phần ấp Lợi Đức, ấp An Hưng, xã Đại Ngãi, Thành phố Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Long-Ph-2026-12-30-08-00-15-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Long Phú|2026-12-30|08:00|15:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Long Phú",
+      "targetUnits": [
+        "Điện lực Long Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "15:00",
+      "area": "Ấp Ngãi Hòa, xã Đại Ngãi, TP Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Long-Ph-2026-12-30-14-00-16-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Long Phú|2026-12-30|14:00|16:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Long Phú",
+      "targetUnits": [
+        "Điện lực Long Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "area": "Mất điện một phần ấp Trường Thành A, ấp Trường Hưng, xã Trường Khánh, Thành phố Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Thu-n-H-a-2026-12-30-08-00-12-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Thuận Hòa|2026-12-30|08:00|12:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Thuận Hòa",
+      "targetUnits": [
+        "Điện lực Thuận Hòa"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "area": "Cty TNHH Chế Biến Thực Phẩm Thuận Thắng và Cty Cổ phần Simato, ấp Trà Quýt A, xã Phú Tâm, thànhphố Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Tr-n-2026-12-30-08-00-13-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Trần Đề|2026-12-30|08:00|13:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Trần Đề",
+      "targetUnits": [
+        "Điện lực Trần Đề"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "13:00",
+      "area": "Ấp Hội Trung - Xã Lịch Hội Thượng - TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-T-n-H-a-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Tân Hòa|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Tân Hòa",
+      "targetUnits": [
+        "Điện lực Tân Hòa"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Ấp Nhơn Xuân, xã Tân Hòa, TP. Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-T-n-H-a-2026-12-30-08-00-14-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Tân Hòa|2026-12-30|08:00|14:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Tân Hòa",
+      "targetUnits": [
+        "Điện lực Tân Hòa"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "area": "Ấp 4 và ấp Phú Xuân, xã Thạnh Hòa, TP. Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-T-n-H-a-2026-12-30-13-00-16-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Tân Hòa|2026-12-30|13:00|16:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Tân Hòa",
+      "targetUnits": [
+        "Điện lực Tân Hòa"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "16:30",
+      "area": "Ấp Nhơn Hòa, xã Tân Hòa, TP. Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ng-B-y-2026-12-30-17-00-17-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Ngã Bảy|2026-12-30|17:00|17:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Ngã Bảy",
+      "targetUnits": [
+        "Điện lực Ngã Bảy"
+      ],
+      "date": "2026-12-30",
+      "startTime": "17:00",
+      "endTime": "17:30",
+      "area": "Phường Ngã Bảy; Xã Thạnh Hoà, TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ng-B-y-2026-12-30-17-30-18-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Ngã Bảy|2026-12-30|17:30|18:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Ngã Bảy",
+      "targetUnits": [
+        "Điện lực Ngã Bảy"
+      ],
+      "date": "2026-12-30",
+      "startTime": "17:30",
+      "endTime": "18:00",
+      "area": "Xã Tân Phước Hưng, TP Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ch-u-Th-nh-2026-12-30-07-30-11-30",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Châu Thành|2026-12-30|07:30|11:30",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Châu Thành",
+      "targetUnits": [
+        "Điện lực Châu Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "11:30",
+      "area": "ấp Ngã Sáu, xã Châu Thành, TP. Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-Th-y-2026-12-30-08-00-15-00",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Vị Thủy|2026-12-30|08:00|15:00",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Vị Thủy",
+      "targetUnits": [
+        "Điện lực Vị Thủy"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "15:00",
+      "area": "Xã Vĩnh Thuận Đông, TP. Cần Thơ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Long-Xuy-n-2026-12-30-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Long Xuyên|2026-12-30|08:00|16:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Long Xuyên",
+      "targetUnits": [
+        "Điện lực Long Xuyên"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần phường Long Xuyên (khu vực từ cầu Tầm Bót Trong đến đường Triệu Quang Phục) - Tỉnh An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Tho-i-S-n-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Thoại Sơn|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Thoại Sơn",
+      "targetUnits": [
+        "Điện lực Thoại Sơn"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "- Tại trạm Cả Răng -bờ nam kênh MPĐ trụ 478TS/103/60 tuyến 478TS.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-T-n-2026-12-30-08-00-13-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Phú Tân|2026-12-30|08:00|13:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Phú Tân",
+      "targetUnits": [
+        "Điện lực Phú Tân"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "13:00",
+      "area": "Trạm Tổ Đình trụ 474PT/30 tuyến 474PT.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-T-nh-Bi-n-2026-12-26-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Tịnh Biên|2026-12-26|07:30|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Tịnh Biên",
+      "targetUnits": [
+        "Điện lực Tịnh Biên"
+      ],
+      "date": "2026-12-26",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Xã Núi Cấm tỉnh An Giang.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-An-Ph-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực An Phú|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực An Phú",
+      "targetUnits": [
+        "Điện lực An Phú"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Khu vực trạm T2A TT An Phú thuộc xã An Phú - An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-u-Th-nh-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Châu Thành|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Châu Thành",
+      "targetUnits": [
+        "Điện lực Châu Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Ấp Tân Phước, Xã Châu Thành",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-H-Ti-n-2026-12-30-08-00-11-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Hà Tiên|2026-12-30|08:00|11:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Hà Tiên",
+      "targetUnits": [
+        "Điện lực Hà Tiên"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "area": "Khu vực Đông Hồ, Phường Hà Tiên, Tỉnh An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-H-n-t-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Hòn Đất|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Hòn Đất",
+      "targetUnits": [
+        "Điện lực Hòn Đất"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "khu vực lộ đan bờ tây kinh Mỹ Thái gồm tổ 15 ấp Số 8 xã Sơn Kiên.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-Qu-c-2026-12-27-09-00-11-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Phú Quốc|2026-12-27|09:00|11:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Phú Quốc",
+      "targetUnits": [
+        "Điện lực Phú Quốc"
+      ],
+      "date": "2026-12-27",
+      "startTime": "09:00",
+      "endTime": "11:00",
+      "area": "Một Phần Khu Phố An Thới, Hòn Thơm, Đặc Khu Phú Quốc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-Qu-c-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Phú Quốc|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Phú Quốc",
+      "targetUnits": [
+        "Điện lực Phú Quốc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Một phần khu phố Đường Bào Dương Tơ ĐK Phú Quốc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-V-nh-Thu-n-2026-12-30-08-00-11-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Vĩnh Thuận|2026-12-30|08:00|11:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Vĩnh Thuận",
+      "targetUnits": [
+        "Điện lực Vĩnh Thuận"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "area": "Từ 8h00 đến 11h00: Khu vực 5000 Kênh 1 xã Vĩnh Thuận..",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-V-nh-Thu-n-2026-12-30-13-00-16-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Vĩnh Thuận|2026-12-30|13:00|16:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Vĩnh Thuận",
+      "targetUnits": [
+        "Điện lực Vĩnh Thuận"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "area": "Từ 13h00 đến 16h00: Khu vực 2000 Kênh 3 xã Vĩnh Thuận..",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-G-Quao-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Gò Quao|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Gò Quao",
+      "targetUnits": [
+        "Điện lực Gò Quao"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Ấp Hòa Trường xã Định Hòa tỉnh An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-G-Quao-2026-12-30-13-30-15-30",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Gò Quao|2026-12-30|13:30|15:30",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Gò Quao",
+      "targetUnits": [
+        "Điện lực Gò Quao"
+      ],
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "area": "Ấp Tạ Quang Tỷ Xã Vĩnh Hòa Hưng An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-U-Minh-Th-ng-2026-12-28-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực U Minh Thượng|2026-12-28|07:30|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực U Minh Thượng",
+      "targetUnits": [
+        "Điện lực U Minh Thượng"
+      ],
+      "date": "2026-12-28",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Ấp Minh Tiến, xã U Minh Thượng, tỉnh An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-U-Minh-Th-ng-2026-12-29-07-30-13-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực U Minh Thượng|2026-12-29|07:30|13:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực U Minh Thượng",
+      "targetUnits": [
+        "Điện lực U Minh Thượng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "07:30",
+      "endTime": "13:00",
+      "area": "Ấp Vĩnh Trung, xã Vĩnh Hòa, tỉnh An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-U-Minh-Th-ng-2026-12-29-07-30-14-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực U Minh Thượng|2026-12-29|07:30|14:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực U Minh Thượng",
+      "targetUnits": [
+        "Điện lực U Minh Thượng"
+      ],
+      "date": "2026-12-29",
+      "startTime": "07:30",
+      "endTime": "14:00",
+      "area": "Ấp Lê Minh Bằng, xã Vĩnh Hòa, tỉnh An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-T-n-Th-nh-2026-12-30-08-00-12-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Tân Thành|2026-12-30|08:00|12:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Tân Thành",
+      "targetUnits": [
+        "Điện lực Tân Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "area": "Một phần Khu đô thị Tài Lộc phường Lý Văn Lâm tỉnh Cà Mau",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-T-n-Th-nh-2026-12-30-09-00-16-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Tân Thành|2026-12-30|09:00|16:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Tân Thành",
+      "targetUnits": [
+        "Điện lực Tân Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "area": "Một phần Khóm 10 và Khóm 11 Phường Tân Thành Tỉnh Cà Mau",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-T-n-Th-nh-2026-12-30-12-00-16-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Tân Thành|2026-12-30|12:00|16:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Tân Thành",
+      "targetUnits": [
+        "Điện lực Tân Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "12:00",
+      "endTime": "16:00",
+      "area": "Một phần Khu đô thị Tài Lộc phường Lý Văn Lâm tỉnh Cà Mau",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-N-m-C-n-2026-12-30-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Năm Căn|2026-12-30|08:00|16:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Năm Căn",
+      "targetUnits": [
+        "Điện lực Năm Căn"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần ấp Ông Do xã Đất Mới",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-N-m-C-n-2026-12-30-09-00-13-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Năm Căn|2026-12-30|09:00|13:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Năm Căn",
+      "targetUnits": [
+        "Điện lực Năm Căn"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "area": "Một phần ấp Truyền Huấn xã Năm Căn",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-Ng-c-Hi-n-2026-12-30-08-00-14-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Ngọc Hiển|2026-12-30|08:00|14:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Ngọc Hiển",
+      "targetUnits": [
+        "Điện lực Ngọc Hiển"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "area": "Một phần ấp Xưởng Tiện, xã Phan Ngọc Hiển, tỉnh Cà Mau.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-B-c-Li-u-2026-12-30-07-30-10-30",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Bạc Liêu|2026-12-30|07:30|10:30",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Bạc Liêu",
+      "targetUnits": [
+        "Điện lực Bạc Liêu"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "10:30",
+      "area": "Đường Cao Văn Lầu - phường Hiệp Thành",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-B-c-Li-u-2026-12-30-07-30-11-30",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Bạc Liêu|2026-12-30|07:30|11:30",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Bạc Liêu",
+      "targetUnits": [
+        "Điện lực Bạc Liêu"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "11:30",
+      "area": "Khóm Rạch Thăng, Vĩnh An - phường Vĩnh Trạch",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-B-c-Li-u-2026-12-30-12-30-15-30",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Bạc Liêu|2026-12-30|12:30|15:30",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Bạc Liêu",
+      "targetUnits": [
+        "Điện lực Bạc Liêu"
+      ],
+      "date": "2026-12-30",
+      "startTime": "12:30",
+      "endTime": "15:30",
+      "area": "Khóm Công Điền - phường Vĩnh Trạch",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-V-nh-L-i-2026-12-30-07-30-11-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Vĩnh Lợi|2026-12-30|07:30|11:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Vĩnh Lợi",
+      "targetUnits": [
+        "Điện lực Vĩnh Lợi"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "11:00",
+      "area": "Ấp Nhà Dài - xã Vĩnh Lợi",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-V-nh-L-i-2026-12-30-12-00-14-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Vĩnh Lợi|2026-12-30|12:00|14:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Vĩnh Lợi",
+      "targetUnits": [
+        "Điện lực Vĩnh Lợi"
+      ],
+      "date": "2026-12-30",
+      "startTime": "12:00",
+      "endTime": "14:00",
+      "area": "Ấp Bà Chăng - xã Châu Thới",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-ng-D-n-2026-12-30-07-00-16-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Hồng Dân|2026-12-30|07:00|16:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Hồng Dân",
+      "targetUnits": [
+        "Điện lực Hồng Dân"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "16:00",
+      "area": "Ấp Sơn Trắng - xã Vĩnh Lộc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-ng-D-n-2026-12-30-07-30-15-30",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Hồng Dân|2026-12-30|07:30|15:30",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Hồng Dân",
+      "targetUnits": [
+        "Điện lực Hồng Dân"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "15:30",
+      "area": "Ấp Đầu Sấu, Lộc Ninh, Bà Ai, Bình Dân - xã Hồng Dân; Ấp Nhụy Cầm - xã Vĩnh Lộc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-ng-H-i-2026-12-30-06-30-16-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Đông Hải|2026-12-30|06:30|16:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Đông Hải",
+      "targetUnits": [
+        "Điện lực Đông Hải"
+      ],
+      "date": "2026-12-30",
+      "startTime": "06:30",
+      "endTime": "16:00",
+      "area": "Ấp Minh Thìn - xã Định Thành",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-ng-H-i-2026-12-30-07-00-16-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Đông Hải|2026-12-30|07:00|16:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Đông Hải",
+      "targetUnits": [
+        "Điện lực Đông Hải"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "16:00",
+      "area": "Ấp Anh Dũng - xã An Trạch",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-a-B-nh-2026-12-30-07-00-16-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Hòa Bình|2026-12-30|07:00|16:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Hòa Bình",
+      "targetUnits": [
+        "Điện lực Hòa Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "16:00",
+      "area": "Ấp 14 - xã Vĩnh Mỹ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-a-B-nh-2026-12-30-07-30-11-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Hòa Bình|2026-12-30|07:30|11:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Hòa Bình",
+      "targetUnits": [
+        "Điện lực Hòa Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "11:00",
+      "area": "nhánh rẽ trạm Cty Ngọc Châu và Cty Ngọc Châu 1",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-a-B-nh-2026-12-30-10-00-13-00",
+      "dedupeKey": "Công ty Điện lực Cà Mau|Điện lực Hòa Bình|2026-12-30|10:00|13:00",
+      "company": "Công ty Điện lực Cà Mau",
+      "unit": "Điện lực Hòa Bình",
+      "targetUnits": [
+        "Điện lực Hòa Bình"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:00",
+      "endTime": "13:00",
+      "area": "nhánh rẽ trạm Cty Shang Yi-VN 1 và Cty Shang Yi-VN",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-25T21:51:05.203Z"
     }
   ]
 }
