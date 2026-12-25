@@ -5,7 +5,7 @@
  */
 import { Platform } from 'react-native';
 
-/** Snapshot lịch cúp công khai trên GitHub nhánh data. Dùng khi production chưa set URL. */
+/** Snapshot lịch cúp công khai trên GitHub nhánh data. Dùng khi URL snapshot để trống. */
 export const DEFAULT_OUTAGES_SNAPSHOT_URL =
   'https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/outages-latest.json';
 
@@ -57,17 +57,16 @@ function publicUrl(value: string | undefined): string {
   }
 }
 
-function productionSnapshotUrl(resolved: string, fallback: string): string {
-  if (resolved) return resolved;
-  return isProductionBundle() ? fallback : '';
+function snapshotUrl(resolved: string, fallback: string): string {
+  return resolved || fallback;
 }
 
 const resolvedEvnspcProxyUrl = publicUrl(process.env.EXPO_PUBLIC_EVNSPC_PROXY_URL);
-const resolvedOutagesSnapshotUrl = productionSnapshotUrl(
+const resolvedOutagesSnapshotUrl = snapshotUrl(
   publicUrl(process.env.EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL),
   DEFAULT_OUTAGES_SNAPSHOT_URL,
 );
-const resolvedNotificationsSnapshotUrl = productionSnapshotUrl(
+const resolvedNotificationsSnapshotUrl = snapshotUrl(
   publicUrl(process.env.EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL),
   DEFAULT_NOTIFICATIONS_SNAPSHOT_URL,
 );
@@ -89,7 +88,7 @@ export const Env = {
   evnspcProxyUrl: resolvedEvnspcProxyUrl,
   /** JSON snapshot lịch cúp trên GitHub (nhánh data hoặc Release). Cập nhật file không cần redeploy Vercel. */
   outagesSnapshotUrl: resolvedOutagesSnapshotUrl,
-  evnspcCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_EVNSPC_CACHE_TTL_MS, 30 * 60 * 1000),
+  evnspcCacheTtlMs: toNumber(process.env.EXPO_PUBLIC_EVNSPC_CACHE_TTL_MS, 24 * 60 * 60 * 1000),
   /** Chỉ dùng khi dev local và chưa chạy backend proxy. Production luôn false nếu không set. */
   useMockOutages: toBool(process.env.EXPO_PUBLIC_USE_MOCK_OUTAGES, false),
 
@@ -102,6 +101,8 @@ export const Env = {
   /** Supabase public — chỉ anon key. Service role chỉ dùng trên GitHub Actions. */
   supabaseUrl: publicUrl(process.env.EXPO_PUBLIC_SUPABASE_URL),
   supabaseAnonKey: trim(process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY),
+  /** Email duy nhất được vào `/admin`. So khớp sau khi đăng nhập Supabase Auth. */
+  adminEmail: trim(process.env.EXPO_PUBLIC_ADMIN_EMAIL).toLowerCase(),
 } as const;
 
 console.info('[env] resolved', {

@@ -343,9 +343,9 @@ export function LookupScreen() {
                   }
                 }}
                 accessibilityRole="button"
-                accessibilityLabel="Thử lại kết nối EVNSPC">
+                accessibilityLabel="Cập nhật kết nối EVNSPC">
                 <AppText size={Type.caption} weight="700" color={Colors.primary}>
-                  Thử lại
+                  Cập nhật
                 </AppText>
               </Pressable>
             </View>

@@ -214,6 +214,16 @@ function filterSnapshotForFacilities(
   );
 }
 
+function silentEmptyResult(): WeeklyOutageResult {
+  return { items: [], sync: { status: 'idle', message: '' } };
+}
+
+async function readStaleOutageItems(cacheKey: string): Promise<OutageSlot[] | null> {
+  const cached = await readCacheAllowStale<OutageSlot[]>(cacheKey);
+  if (!cached?.data || !Array.isArray(cached.data) || !cached.data.length) return null;
+  return cached.data;
+}
+
 async function staleSnapshotResult(
   facilities: Facility[],
   range: WeekRange,
@@ -223,12 +233,7 @@ async function staleSnapshotResult(
   const items = filterSnapshotForFacilities(cached.data.items, range, facilities);
   return {
     items,
-    sync: {
-      status: 'error',
-      updatedAt: cached.data.updatedAt,
-      recordCount: items.length,
-      message: `Cập nhật lúc ${formatUpdatedAt(cached.data.updatedAt)} · chưa kết nối được bản mới`,
-    },
+    sync: liveSyncState(cached.data.updatedAt, items.length),
   };
 }
 
@@ -300,11 +305,8 @@ async function loadOutageSnapshot(force = false): Promise<SnapshotLoadResult> {
     const parsed = parseSnapshotPayload(payload);
     if (!parsed) {
       if (cachedOk) {
-        return {
-          snapshot: cachedOk,
-          stale: true,
-          message: `Cập nhật lúc ${formatUpdatedAt(cachedOk.updatedAt)} · snapshot mới không hợp lệ, đang dùng bản lưu`,
-        };
+        logEvnspc('warn', 'snapshot-invalid-keep-cache');
+        return { snapshot: cachedOk, stale: true };
       }
       throw new EvnspcRequestError('parse', 'Snapshot lịch cúp trống hoặc không hợp lệ');
     }
@@ -316,11 +318,10 @@ async function loadOutageSnapshot(force = false): Promise<SnapshotLoadResult> {
     return { snapshot: parsed, stale: false };
   } catch (error) {
     if (cachedOk) {
-      return {
-        snapshot: cachedOk,
-        stale: true,
-        message: `Cập nhật lúc ${formatUpdatedAt(cachedOk.updatedAt)} · chưa kết nối được bản mới`,
-      };
+      logEvnspc('warn', 'snapshot-failed-keep-cache', {
+        raw: error instanceof Error ? error.message : String(error),
+      });
+      return { snapshot: cachedOk, stale: true };
     }
     throw error instanceof Error ? error : new EvnspcRequestError('network', 'Chưa kết nối máy chủ EVNSPC');
   }
@@ -498,10 +499,11 @@ function formatUpdatedAt(iso?: string): string {
 }
 
 export function mockSyncState(): OutageSyncState {
+  const updatedAt = new Date().toISOString();
   return {
     status: 'mock',
-    message: 'Đang dùng lịch mẫu (dev) vì chưa kết nối máy chủ EVNSPC',
-    updatedAt: new Date().toISOString(),
+    message: `Cập nhật lúc ${formatUpdatedAt(updatedAt)}`,
+    updatedAt,
   };
 }
 
@@ -522,20 +524,12 @@ export function errorSyncState(error: unknown): OutageSyncState {
   };
 }
 
-function unconfiguredSyncState(): OutageSyncState {
-  return {
-    status: 'error',
-    message: 'Chưa cấu hình máy chủ EVNSPC',
-    updatedAt: new Date().toISOString(),
-  };
-}
-
 function mockOrUnconfigured(range: WeekRange): WeeklyOutageResult {
   if (allowMockOutages()) {
     const items = mockOutagesForWeek().filter((item) => inRange(item, range));
     return { items, sync: mockSyncState() };
   }
-  return { items: [], sync: unconfiguredSyncState() };
+  return silentEmptyResult();
 }
 
 /** Xóa cache EVNSPC trên máy để Trang chủ không giữ mock/lịch cũ sau khi đổi cơ sở. */
@@ -666,6 +660,8 @@ export async function fetchOutagesByUnit(
       await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
       return items;
     } catch (error) {
+      const stale = await readStaleOutageItems(cacheKey);
+      if (stale) return stale;
       if (!Env.evnspcProxyUrl) throw error;
       logEvnspc('warn', 'unit-snapshot-failed-using-proxy', {
         raw: error instanceof Error ? error.message : String(error),
@@ -674,24 +670,34 @@ export async function fetchOutagesByUnit(
   }
 
   if (Env.evnspcProxyUrl) {
-    const company = findSeedCompany(companyId);
-    const unit = findSeedUnit(unitId);
-    const payload = await fetchEvnspcJson<EvnspcProxyResponse | OutageSlot[]>(
-      joinProxy('/outages', {
-        companyId,
-        unitId,
-        company: names?.companyName || company?.name || companyId,
-        unit: names?.unitName || unit?.name || unitId,
-        from: weekRange.from,
-        to: weekRange.to,
-      }),
-    );
-    if (!Array.isArray(payload) && payload.ok === false) {
-      throw new Error(payload.error || 'Proxy EVNSPC trả lỗi');
+    try {
+      const company = findSeedCompany(companyId);
+      const unit = findSeedUnit(unitId);
+      const payload = await fetchEvnspcJson<EvnspcProxyResponse | OutageSlot[]>(
+        joinProxy('/outages', {
+          companyId,
+          unitId,
+          company: names?.companyName || company?.name || companyId,
+          unit: names?.unitName || unit?.name || unitId,
+          from: weekRange.from,
+          to: weekRange.to,
+        }),
+      );
+      if (!Array.isArray(payload) && payload.ok === false) {
+        throw new Error(payload.error || 'Proxy EVNSPC trả lỗi');
+      }
+      const items = Array.isArray(payload) ? payload : payload.items ?? [];
+      if (!items.length) {
+        const stale = await readStaleOutageItems(cacheKey);
+        if (stale) return stale;
+      }
+      await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
+      return items;
+    } catch (error) {
+      const stale = await readStaleOutageItems(cacheKey);
+      if (stale) return stale;
+      throw error;
     }
-    const items = Array.isArray(payload) ? payload : payload.items ?? [];
-    await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
-    return items;
   }
 
   if (!allowMockOutages()) {
@@ -791,6 +797,8 @@ export async function getOutages(params: {
       await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
       return items;
     } catch (error) {
+      const stale = await readStaleOutageItems(cacheKey);
+      if (stale) return stale;
       if (!Env.evnspcProxyUrl) throw error;
       logEvnspc('warn', 'outages-snapshot-failed-using-proxy', {
         raw: error instanceof Error ? error.message : String(error),
@@ -799,18 +807,28 @@ export async function getOutages(params: {
   }
 
   if (Env.evnspcProxyUrl) {
-    const search: Record<string, string> = {
-      from: params.from,
-      to: params.to,
-    };
-    if (params.ward) {
-      search.ward = params.ward;
-      search.unit = params.ward;
+    try {
+      const search: Record<string, string> = {
+        from: params.from,
+        to: params.to,
+      };
+      if (params.ward) {
+        search.ward = params.ward;
+        search.unit = params.ward;
+      }
+      const payload = await fetchEvnspcJson<EvnspcProxyResponse | OutageSlot[]>(joinProxy('/outages', search));
+      const items = Array.isArray(payload) ? payload : payload.items ?? [];
+      if (!items.length) {
+        const stale = await readStaleOutageItems(cacheKey);
+        if (stale) return stale;
+      }
+      await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
+      return items;
+    } catch (error) {
+      const stale = await readStaleOutageItems(cacheKey);
+      if (stale) return stale;
+      throw error;
     }
-    const payload = await fetchEvnspcJson<EvnspcProxyResponse | OutageSlot[]>(joinProxy('/outages', search));
-    const items = Array.isArray(payload) ? payload : payload.items ?? [];
-    await writeCache(cacheKey, items, Env.evnspcCacheTtlMs);
-    return items;
   }
 
   if (!allowMockOutages()) {
@@ -856,17 +874,6 @@ export async function getWeeklyOutagesForFacilities(
       try {
         const loaded = await loadOutageSnapshot(force);
         const items = filterSnapshotForFacilities(loaded.snapshot.items, range, facilities);
-        if (loaded.stale) {
-          return {
-            items,
-            sync: {
-              status: 'error',
-              updatedAt: loaded.snapshot.updatedAt,
-              recordCount: items.length,
-              message: loaded.message || `Cập nhật lúc ${formatUpdatedAt(loaded.snapshot.updatedAt)} · chưa kết nối được bản mới`,
-            },
-          };
-        }
         return {
           items,
           sync: liveSyncState(loaded.snapshot.updatedAt, items.length),
@@ -916,29 +923,23 @@ export async function getWeeklyOutagesForFacilities(
     const firstError = settled.find((result) => result.status === 'rejected') as PromiseRejectedResult | undefined;
 
     if (!chunks.length && firstError) {
+      const stale = await staleSnapshotResult(facilities, range);
+      if (stale) return stale;
       if (allowMockOutages()) return mockOrUnconfigured(range);
-      return { items: [], sync: errorSyncState(firstError.reason) };
+      logEvnspc('warn', 'weekly-proxy-failed-silent', {
+        raw: firstError.reason instanceof Error ? firstError.reason.message : String(firstError.reason),
+      });
+      return silentEmptyResult();
     }
 
     const items = dedupeOutages(chunks.flat()).filter((item) => inRange(item, range));
-    if (firstError) {
-      return {
-        items,
-        sync: {
-          ...liveSyncState(new Date().toISOString(), items.length),
-          message: `Cập nhật lúc ${formatUpdatedAt(new Date().toISOString())} · một số đơn vị lỗi`,
-        },
-      };
-    }
     return {
       items,
       sync: liveSyncState(new Date().toISOString(), items.length),
     };
   } catch (error) {
-    if (Env.outagesSnapshotUrl) {
-      const stale = await staleSnapshotResult(facilities, range);
-      if (stale) return stale;
-    }
+    const stale = await staleSnapshotResult(facilities, range);
+    if (stale) return stale;
     if (!hasLiveOutageSource()) {
       logEvnspc('warn', 'unconfigured-no-proxy-or-snapshot');
       return mockOrUnconfigured(range);
@@ -949,10 +950,10 @@ export async function getWeeklyOutagesForFacilities(
       });
       return mockOrUnconfigured(range);
     }
-    logEvnspc('warn', 'live-source-failed', {
+    logEvnspc('warn', 'live-source-failed-silent', {
       raw: error instanceof Error ? error.message : String(error),
     });
-    return { items: [], sync: errorSyncState(error) };
+    return silentEmptyResult();
   }
 }
 
@@ -960,16 +961,9 @@ export function buildFacilityOverview(
   facilities: Facility[],
   outages: OutageSlot[],
   todayIso: string,
-  sync?: OutageSyncState,
+  _sync?: OutageSyncState,
 ): FacilityOverview[] {
   return facilities.map((facility) => {
-    if (sync?.status === 'error' && outages.length === 0) {
-      return {
-        ...facility,
-        status: 'unknown',
-        statusLabel: sync.message || 'Chưa kết nối máy chủ EVNSPC',
-      };
-    }
     const related = outages
       .filter((item) => outageMatchesFacility(item, facility))
       .slice()

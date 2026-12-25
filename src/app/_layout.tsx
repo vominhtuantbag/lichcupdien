@@ -1,4 +1,4 @@
-import { Stack, router } from 'expo-router';
+import { Stack, router, usePathname } from 'expo-router';
 import * as Notifications from 'expo-notifications';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -11,6 +11,7 @@ import { ManualLocationPicker } from '@/components/ManualLocationPicker';
 import { Colors } from '@/config/theme';
 import { useBootstrap } from '@/hooks/useBootstrap';
 import { notificationDeepLink } from '@/services/notificationService';
+import { useAppStore } from '@/store/appStore';
 
 SplashScreen.preventAutoHideAsync();
 
@@ -31,11 +32,16 @@ function useNotificationObserver() {
       redirect(last.notification);
     }
 
+    const received = Notifications.addNotificationReceivedListener(() => {
+      void useAppStore.getState().noteIncomingPush();
+    });
+
     const subscription = Notifications.addNotificationResponseReceivedListener((response) => {
       redirect(response.notification);
     });
 
     return () => {
+      received.remove();
       subscription.remove();
     };
   }, []);
@@ -44,6 +50,8 @@ function useNotificationObserver() {
 export default function RootLayout() {
   useBootstrap();
   useNotificationObserver();
+  const pathname = usePathname();
+  const isAdminRoute = pathname === '/admin' || pathname.startsWith('/admin-notifications');
 
   useEffect(() => {
     void SplashScreen.hideAsync();
@@ -61,9 +69,14 @@ export default function RootLayout() {
         <Stack.Screen name="calendar" />
         <Stack.Screen name="banner/[id]" />
         <Stack.Screen name="admin-notifications" />
+        <Stack.Screen name="admin" />
       </Stack>
-      <LocationPermissionModal />
-      <ManualLocationPicker />
+      {isAdminRoute ? null : (
+        <>
+          <LocationPermissionModal />
+          <ManualLocationPicker />
+        </>
+      )}
     </GestureHandlerRootView>
   );
 }

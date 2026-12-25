@@ -1,11 +1,18 @@
 -- Chạy trên Supabase SQL Editor.
--- App dùng anon key để đọc/ghi read_ids theo device_id (UUID lưu trên thiết bị).
+-- App dùng anon key để đọc/ghi read_ids và mốc badge theo device_id.
 
 create table if not exists public.device_states (
   device_id text primary key,
   read_ids jsonb not null default '[]'::jsonb,
-  updated_at timestamptz not null default now()
+  updated_at timestamptz not null default now(),
+  app_installed_at timestamptz,
+  badge_cleared_at timestamptz,
+  last_seen_at timestamptz
 );
+
+alter table public.device_states add column if not exists app_installed_at timestamptz;
+alter table public.device_states add column if not exists badge_cleared_at timestamptz;
+alter table public.device_states add column if not exists last_seen_at timestamptz;
 
 alter table public.device_states enable row level security;
 

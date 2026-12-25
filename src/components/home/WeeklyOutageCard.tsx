@@ -25,12 +25,10 @@ export function WeeklyOutageCard() {
   const refreshOutages = useAppStore((s) => s.refreshOutages);
   const outages = useDayOutages();
   const selectedFacility = useSelectedFacility();
-  const syncColor =
-    outageSync.status === 'error'
-      ? Colors.danger
-      : outageSync.status === 'mock'
-        ? Colors.accent
-        : Colors.textSecondary;
+  const syncLabel = outageSync.message.startsWith('Cập nhật lúc ')
+    ? outageSync.message.split(' · ')[0]
+    : '';
+  const hasSyncedData = Boolean(syncLabel || weekOutages.length);
 
   const outageDays = new Set(
     weekOutages
@@ -44,20 +42,23 @@ export function WeeklyOutageCard() {
         Lịch cúp chi tiết trong tuần
       </AppText>
       <View style={styles.syncRow}>
-        <AppText size={Type.micro} color={syncColor} style={styles.sync}>
-          {outageSync.message}
-        </AppText>
-        {outageSync.status === 'error' || outageSync.status === 'mock' ? (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="Thử lại đồng bộ EVNSPC"
-            onPress={() => void refreshOutages(true)}
-            style={styles.retryBtn}>
-            <AppText size={Type.micro} weight="700" color={Colors.primary}>
-              Thử lại
-            </AppText>
-          </Pressable>
-        ) : null}
+        {syncLabel ? (
+          <AppText size={Type.micro} color={Colors.textSecondary} style={styles.sync}>
+            {syncLabel}
+          </AppText>
+        ) : (
+          <View style={styles.sync} />
+        )}
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Cập nhật lịch EVNSPC"
+          disabled={outageSync.status === 'syncing'}
+          onPress={() => void refreshOutages(true)}
+          style={styles.retryBtn}>
+          <AppText size={Type.micro} weight="700" color={Colors.primary}>
+            Cập nhật
+          </AppText>
+        </Pressable>
       </View>
 
       <View style={styles.segment}>
@@ -117,28 +118,7 @@ export function WeeklyOutageCard() {
         entering={reduceMotion ? undefined : FadeIn.duration(180)}
         exiting={reduceMotion ? undefined : FadeOut.duration(120)}
         style={styles.body}>
-        {outageSync.status === 'error' && outages.length === 0 ? (
-          <View style={styles.empty}>
-            <View style={[styles.emptyIcon, styles.emptyIconError]}>
-              <Ionicons name="alert-circle" size={22} color={Colors.danger} />
-            </View>
-            <AppText size={Type.body} weight="700">
-              Không lấy được lịch EVNSPC
-            </AppText>
-            <AppText size={Type.caption} color={Colors.textSecondary} style={styles.emptyCopy}>
-              {outageSync.message}
-            </AppText>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="Thử lại đồng bộ EVNSPC"
-              onPress={() => void refreshOutages(true)}
-              style={styles.retryBtn}>
-              <AppText size={Type.caption} weight="700" color={Colors.primary}>
-                Thử lại
-              </AppText>
-            </Pressable>
-          </View>
-        ) : outages.length === 0 ? (
+        {!hasSyncedData && outages.length === 0 ? null : outages.length === 0 ? (
           <View style={styles.empty}>
             <View style={styles.emptyIcon}>
               <Ionicons name="checkmark-circle" size={22} color={Colors.success} />
@@ -155,7 +135,9 @@ export function WeeklyOutageCard() {
         ) : (
           outages.map((item) => {
             const phase = getOutagePhase(item);
-            const alert = phase !== 'done';
+            const upcoming = phase === 'upcoming';
+            const ongoing = phase === 'ongoing';
+            const phaseColor = upcoming ? '#B45309' : ongoing ? Colors.danger : Colors.textSecondary;
             return (
               <View key={item.id} style={styles.timeline}>
                 <View style={styles.timeCol}>
@@ -169,14 +151,15 @@ export function WeeklyOutageCard() {
                 </View>
                 <View style={styles.slotCard}>
                   <View style={styles.slotHead}>
-                    <AppText size={Type.body} weight="700" style={styles.slotArea} numberOfLines={2}>
+                    <AppText size={Type.body} weight="700" style={styles.slotArea}>
                       {item.area}
                     </AppText>
-                    <View style={[styles.phasePill, alert ? styles.phaseAlert : styles.phaseDone]}>
-                      <AppText
-                        size={Type.micro}
-                        weight="700"
-                        color={alert ? Colors.danger : Colors.textSecondary}>
+                    <View
+                      style={[
+                        styles.phasePill,
+                        upcoming ? styles.phaseUpcoming : ongoing ? styles.phaseAlert : styles.phaseDone,
+                      ]}>
+                      <AppText size={Type.micro} weight="700" color={phaseColor}>
                         {outagePhaseLabel(phase)}
                       </AppText>
                     </View>
@@ -329,11 +312,18 @@ const styles = StyleSheet.create({
   },
   slotArea: {
     flex: 1,
+    flexShrink: 1,
   },
   phasePill: {
     borderRadius: Radius.pill,
     paddingHorizontal: 8,
     paddingVertical: 3,
+    borderWidth: 1,
+    borderColor: 'transparent',
+  },
+  phaseUpcoming: {
+    backgroundColor: '#FEF3C7',
+    borderColor: '#FCD34D',
   },
   phaseAlert: {
     backgroundColor: Colors.dangerSoft,

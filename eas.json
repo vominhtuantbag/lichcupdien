@@ -19,7 +19,8 @@
         "EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL": "https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/outages-latest.json",
         "EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL": "https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/notifications-latest.json",
         "EXPO_PUBLIC_USE_MOCK_OUTAGES": "false",
-        "EXPO_PUBLIC_EAS_PROJECT_ID": "a38b6963-d9c7-46c8-a882-7de7b1e32c0b"
+        "EXPO_PUBLIC_EAS_PROJECT_ID": "a38b6963-d9c7-46c8-a882-7de7b1e32c0b",
+        "EXPO_PUBLIC_EVNSPC_CACHE_TTL_MS": "86400000"
       }
     },
     "production": {
@@ -29,7 +30,8 @@
         "EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL": "https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/outages-latest.json",
         "EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL": "https://raw.githubusercontent.com/vominhtuantbag/lichcupdien/data/notifications-latest.json",
         "EXPO_PUBLIC_USE_MOCK_OUTAGES": "false",
-        "EXPO_PUBLIC_EAS_PROJECT_ID": "a38b6963-d9c7-46c8-a882-7de7b1e32c0b"
+        "EXPO_PUBLIC_EAS_PROJECT_ID": "a38b6963-d9c7-46c8-a882-7de7b1e32c0b",
+        "EXPO_PUBLIC_EVNSPC_CACHE_TTL_MS": "86400000"
       }
     }
   },

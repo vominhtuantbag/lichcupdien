@@ -13,7 +13,15 @@ import { Platform } from 'react-native';
 import { Env } from '@/config/env';
 import { visibleFavoriteLocations } from '@/config/favorites';
 import { fetchJson, readCacheAllowStale, writeCache } from '@/services/cache';
-import { markReadIds, syncReadIdsFromDeviceState } from '@/services/deviceStateService';
+import {
+  clearNotificationBadge,
+  isWebBadgeDisabled,
+  loadBadgeState,
+  markLastNotificationSync,
+  markReadIds,
+  setPushBadgePending,
+  syncReadIdsFromDeviceState,
+} from '@/services/deviceStateService';
 import { StorageKeys, storageGetJson, storageSetJson } from '@/services/storage';
 import type { AppNotification, Facility } from '@/types';
 import type {
@@ -201,13 +209,7 @@ async function presentIncoming(items: AppNotification[]): Promise<void> {
 
   for (const item of fresh) {
     if (Platform.OS === 'web') {
-      try {
-        if (typeof window !== 'undefined' && 'Notification' in window && window.Notification.permission === 'granted') {
-          new window.Notification(item.title, { body: item.body });
-        }
-      } catch {
-        // Web chỉ cần hiện trong danh sách chuông
-      }
+      // Web chỉ xem lịch sử trong chuông, không đẩy Notification trình duyệt.
       continue;
     }
 
@@ -242,6 +244,13 @@ function filterSnapshotItems(
   return dedupeById(mapped);
 }
 
+async function applyBadge(items: AppNotification[], readIds: string[]): Promise<number> {
+  const count = await computeBadgeCount(items, readIds);
+  await syncNativeBadge(count);
+  await markLastNotificationSync();
+  return count;
+}
+
 export async function loadNotificationHistory(
   facilities: Facility[] = [],
   force = false,
@@ -254,7 +263,7 @@ export async function loadNotificationHistory(
     const items = snapshot ? filterSnapshotItems(snapshot, facilities, plan, readIds) : [];
     await presentIncoming(items);
     await saveNotificationHistory(items);
-    await syncNativeBadge(unreadCount(items, [...readIds]));
+    await applyBadge(items, [...readIds]);
     return items;
   }
 
@@ -271,7 +280,7 @@ export async function loadNotificationHistory(
           items.map((item) => ({ ...item, read: readIds.has(item.id) })),
         );
         await storageSetJson(StorageKeys.notifications, merged);
-        await syncNativeBadge(unreadCount(merged, [...readIds]));
+        await applyBadge(merged, [...readIds]);
         return merged;
       }
     } catch {
@@ -282,11 +291,11 @@ export async function loadNotificationHistory(
   if (!local.length) {
     const seeded = SEED_NOTIFICATIONS.map((item) => ({ ...item, read: readIds.has(item.id) }));
     await storageSetJson(StorageKeys.notifications, seeded);
-    await syncNativeBadge(unreadCount(seeded, [...readIds]));
+    await applyBadge(seeded, [...readIds]);
     return seeded;
   }
   const restored = local.map((item) => ({ ...item, read: readIds.has(item.id) }));
-  await syncNativeBadge(unreadCount(restored, [...readIds]));
+  await applyBadge(restored, [...readIds]);
   return restored;
 }
 
@@ -302,17 +311,35 @@ export async function markNotificationsReadByIds(
   const next = items.map((item) => (idSet.has(item.id) ? { ...item, read: true } : item));
   const readIds = await markReadIds(ids);
   await saveNotificationHistory(next);
-  await syncNativeBadge(unreadCount(next, readIds));
+  const remaining = await computeBadgeCount(next, readIds);
+  if (remaining === 0) {
+    await clearNotificationBadge(readIds);
+  }
+  await syncNativeBadge(remaining);
   return { items: next, readIds };
 }
 
 export async function markAllNotificationsRead(
   items: AppNotification[],
 ): Promise<{ items: AppNotification[]; readIds: string[] }> {
-  return markNotificationsReadByIds(
-    items,
-    items.map((item) => item.id),
-  );
+  const next = items.map((item) => ({ ...item, read: true }));
+  const readIds = await clearNotificationBadge([
+    ...(await syncReadIdsFromDeviceState()),
+    ...items.map((item) => item.id),
+  ]);
+  await saveNotificationHistory(next);
+  await syncNativeBadge(0);
+  return { items: next, readIds };
+}
+
+export async function notePushReceived(): Promise<number> {
+  if (isWebBadgeDisabled()) return 0;
+  await setPushBadgePending(true);
+  const local = (await storageGetJson<AppNotification[]>(StorageKeys.notifications)) ?? [];
+  const readIds = await syncReadIdsFromDeviceState();
+  const count = Math.max(1, await computeBadgeCount(local, readIds));
+  await syncNativeBadge(count);
+  return count;
 }
 
 export async function registerForPushNotifications(): Promise<string | null> {
@@ -374,6 +401,26 @@ export async function registerForPushNotifications(): Promise<string | null> {
 export function unreadCount(items: AppNotification[], readIds: string[] = []): number {
   const read = new Set(readIds);
   return items.filter((item) => !read.has(item.id)).length;
+}
+
+/** Badge chuông: Web luôn 0. Mobile bỏ qua tin trước `app_installed_at` / `badge_cleared_at`. */
+export async function computeBadgeCount(items: AppNotification[], readIds: string[] = []): Promise<number> {
+  if (isWebBadgeDisabled()) return 0;
+  const state = await loadBadgeState();
+  const read = new Set(readIds);
+  const installedAt = Date.parse(state.appInstalledAt);
+  const clearedAt = state.badgeClearedAt ? Date.parse(state.badgeClearedAt) : 0;
+  const eligible = items.filter((item) => {
+    if (read.has(item.id)) return false;
+    const createdAt = Date.parse(item.createdAt);
+    if (!Number.isFinite(createdAt)) return false;
+    if (Number.isFinite(installedAt) && createdAt < installedAt) return false;
+    if (clearedAt && createdAt <= clearedAt) return false;
+    return true;
+  });
+
+  if (state.pushPending) return Math.max(eligible.length, 1);
+  return eligible.length;
 }
 
 export function notificationDeepLink(data: unknown): string | null {

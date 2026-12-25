@@ -3,6 +3,7 @@ import { useRef } from 'react';
 import { Pressable, ScrollView, StyleSheet, Switch, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { AccountCard } from '@/components/profile/AccountCard';
 import { AppText } from '@/components/ui/AppText';
 import { Colors, Layout, Radius, Spacing } from '@/config/theme';
 import { Env } from '@/config/env';
@@ -11,6 +12,7 @@ import {
   NOTIFICATION_CHANNEL_LABELS,
   type NotificationChannel,
 } from '@/config/notificationSettings';
+import { useAuthSession } from '@/hooks/useAuthSession';
 import { useTabBarInset } from '@/hooks/useTabBarInset';
 import { StorageKeys, storageSetJson } from '@/services/storage';
 import { useAppStore } from '@/store/appStore';
@@ -23,6 +25,7 @@ export function ProfileScreen() {
   const updateNotificationSettings = useAppStore((s) => s.updateNotificationSettings);
   const setLocationPickerVisible = useAppStore((s) => s.setLocationPickerVisible);
   const tabInset = useTabBarInset();
+  const { session, setSession } = useAuthSession();
 
   const defaultFacility = facilities.find((item) => item.isDefault);
   const hotDraft = useRef(String(notificationSettings.hotThresholdC));
@@ -47,6 +50,8 @@ export function ProfileScreen() {
         <AppText size={20} weight="800" color={Colors.primary}>
           Cá nhân
         </AppText>
+
+        <AccountCard session={session} onSessionChange={setSession} />
 
         <View style={styles.card}>
           <AppText size={12} color={Colors.textSecondary}>

@@ -27,7 +27,17 @@ function normalizeBanner(raw: Partial<BannerItem>, index: number): BannerItem | 
     accent: raw.accent,
     link: raw.link,
     linkType,
+    enabled: raw.enabled !== false,
+    order: typeof raw.order === 'number' ? raw.order : index,
   };
+}
+
+function sortBanners(items: BannerItem[]): BannerItem[] {
+  return [...items].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+}
+
+function visibleBanners(items: BannerItem[]): BannerItem[] {
+  return sortBanners(items).filter((item) => item.enabled !== false);
 }
 
 function ensureFive(items: BannerItem[]): BannerItem[] {
@@ -42,7 +52,7 @@ function ensureFive(items: BannerItem[]): BannerItem[] {
 
 export async function getBanners(): Promise<BannerItem[]> {
   const cached = await readCache<BannerItem[]>(CACHE_KEY);
-  if (cached?.length) return ensureFive(cached);
+  if (cached?.length) return visibleBanners(ensureFive(cached));
 
   if (Env.bannerJsonUrl) {
     try {
@@ -52,9 +62,9 @@ export async function getBanners(): Promise<BannerItem[]> {
         .map((item, index) => normalizeBanner(item, index))
         .filter((item): item is BannerItem => item !== null);
       if (normalized.length) {
-        const five = ensureFive(normalized);
+        const five = ensureFive(sortBanners(normalized));
         await writeCache(CACHE_KEY, five, Env.bannerCacheTtlMs);
-        return five;
+        return visibleBanners(five);
       }
     } catch {
       // Remote lỗi → fallback local

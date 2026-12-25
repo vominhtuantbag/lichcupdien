@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useEffect } from 'react';
-import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/AppText';
@@ -19,8 +19,18 @@ export function NotificationsScreen() {
   const unread = notifications.filter((item) => !readIds.includes(item.id)).length;
 
   useEffect(() => {
-    void refreshNotifications(true);
-  }, [refreshNotifications]);
+    let cancelled = false;
+    void (async () => {
+      await refreshNotifications(true);
+      if (cancelled) return;
+      if (Platform.OS !== 'web') {
+        await markNotificationsRead();
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [markNotificationsRead, refreshNotifications]);
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>

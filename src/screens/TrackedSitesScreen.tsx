@@ -405,9 +405,9 @@ function AddSiteSheet({
                     setCatalogNonce((value) => value + 1);
                   }}
                   accessibilityRole="button"
-                  accessibilityLabel="Thử lại kết nối EVNSPC">
+                  accessibilityLabel="Cập nhật kết nối EVNSPC">
                   <AppText size={12} weight="700" color={Colors.primary}>
-                    Thử lại
+                    Cập nhật
                   </AppText>
                 </Pressable>
               </View>

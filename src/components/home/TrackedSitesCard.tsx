@@ -22,16 +22,6 @@ export function TrackedSitesCard() {
   const facilities = useFacilityOverviews();
   const selectedFacilityId = useAppStore((s) => s.selectedFacilityId);
   const setSelectedFacilityId = useAppStore((s) => s.setSelectedFacilityId);
-  const outageSync = useAppStore((s) => s.outageSync);
-  const refreshOutages = useAppStore((s) => s.refreshOutages);
-  const syncing = outageSync.status === 'syncing';
-  const syncColor =
-    outageSync.status === 'error'
-      ? Colors.danger
-      : outageSync.status === 'mock'
-        ? Colors.accent
-        : Colors.textSecondary;
-  const showRetry = outageSync.status === 'error' || outageSync.status === 'mock';
 
   return (
     <BentoCard style={styles.card}>
@@ -58,37 +48,12 @@ export function TrackedSitesCard() {
           </AppText>
         </Pressable>
       </View>
-      <View style={styles.syncRow}>
-        <AppText size={Type.micro} color={syncColor} style={styles.sync}>
-          {outageSync.message}
-        </AppText>
-        {showRetry ? (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="Thử lại đồng bộ EVNSPC"
-            disabled={syncing}
-            onPress={() => void refreshOutages(true)}
-            style={styles.retryBtn}>
-            <AppText size={Type.micro} weight="700" color={Colors.primary}>
-              {syncing ? 'Đang thử...' : 'Thử lại'}
-            </AppText>
-          </Pressable>
-        ) : null}
-      </View>
-
       <View style={styles.list}>
         {facilities.map((item) => {
           const active = item.id === selectedFacilityId;
           const outage = item.status === 'outage';
           const upcoming = item.status === 'upcoming';
-          const unknown = item.status === 'unknown';
-          const statusColor = outage
-            ? Colors.danger
-            : upcoming
-              ? Colors.upcoming
-              : unknown
-                ? Colors.accent
-                : Colors.success;
+          const statusColor = outage ? Colors.danger : upcoming ? Colors.upcoming : Colors.success;
           return (
             <Pressable
               key={item.id}
@@ -100,7 +65,6 @@ export function TrackedSitesCard() {
                   styles.iconWrap,
                   outage && styles.iconWrapOutage,
                   upcoming && styles.iconWrapUpcoming,
-                  unknown && styles.iconWrapUnknown,
                 ]}>
                 <Ionicons name={ICONS[item.icon]} size={18} color={statusColor} />
               </View>
@@ -111,13 +75,7 @@ export function TrackedSitesCard() {
                 <View
                   style={[
                     styles.statusPill,
-                    outage
-                      ? styles.statusOutage
-                      : upcoming
-                        ? styles.statusUpcoming
-                        : unknown
-                          ? styles.statusUnknown
-                          : styles.statusOk,
+                    outage ? styles.statusOutage : upcoming ? styles.statusUpcoming : styles.statusOk,
                   ]}>
                   <AppText size={Type.micro} weight="700" color={statusColor} numberOfLines={1}>
                     {item.statusLabel}
@@ -153,22 +111,6 @@ const styles = StyleSheet.create({
     borderRadius: Radius.pill,
     paddingHorizontal: 8,
     paddingVertical: 3,
-  },
-  syncRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    gap: Spacing.sm,
-    marginBottom: Spacing.sm,
-  },
-  sync: {
-    flex: 1,
-  },
-  retryBtn: {
-    backgroundColor: Colors.primarySoft,
-    borderRadius: Radius.pill,
-    paddingHorizontal: 10,
-    paddingVertical: 5,
   },
   list: {
     gap: 8,

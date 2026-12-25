@@ -98,6 +98,10 @@ export interface BannerItem {
   /** Link nội bộ (bắt đầu bằng /) hoặc URL ngoài (http/https). */
   link: string;
   linkType: 'internal' | 'external';
+  /** `false` thì ẩn trên Trang chủ. Mặc định bật. */
+  enabled?: boolean;
+  /** Thứ tự hiển thị, số nhỏ hơn đứng trước. */
+  order?: number;
 }
 
 export interface LunarDate {

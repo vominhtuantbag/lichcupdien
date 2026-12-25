@@ -30,13 +30,14 @@ import {
   saveNotificationSettings,
 } from '@/services/notificationPrefs';
 import { getOrCreateDeviceId } from '@/services/deviceId';
-import { loadLocalReadIds } from '@/services/deviceStateService';
+import { ensureAppInstalledAt, loadLocalReadIds } from '@/services/deviceStateService';
 import {
+  computeBadgeCount,
   loadNotificationHistory,
   markAllNotificationsRead,
   markNotificationsReadByIds,
+  notePushReceived,
   registerForPushNotifications,
-  unreadCount,
 } from '@/services/notificationService';
 import { setupNotificationChannels, syncPushTokenToSupabase } from '@/services/pushRegistration';
 import { StorageKeys, storageGetJson, storageSetJson } from '@/services/storage';
@@ -76,6 +77,7 @@ interface AppState {
   outageSync: OutageSyncState;
   notifications: AppNotification[];
   readIds: string[];
+  badgeCount: number;
   notificationSettings: NotificationSettings;
   pushToken: string | null;
   bootstrap: () => Promise<void>;
@@ -89,6 +91,7 @@ interface AppState {
   markNotificationsRead: () => Promise<void>;
   markNotificationRead: (id: string) => Promise<void>;
   refreshNotifications: (force?: boolean) => Promise<void>;
+  noteIncomingPush: () => Promise<void>;
   updateNotificationSettings: (settings: NotificationSettings) => Promise<void>;
   refreshOutages: (force?: boolean) => Promise<void>;
   refreshLocationAndWeather: () => Promise<void>;
@@ -125,15 +128,17 @@ export const useAppStore = create<AppState>((set, get) => ({
   selectedFacilityId: defaultFacilityId(DEFAULT_FACILITIES),
   selectedDayIso: toIsoDate(new Date()),
   weekOutages: [],
-  outageSync: { status: 'idle', message: 'Đang đồng bộ từ EVNSPC' },
+  outageSync: { status: 'idle', message: '' },
   notifications: [],
   readIds: [],
+  badgeCount: 0,
   notificationSettings: DEFAULT_NOTIFICATION_SETTINGS,
   pushToken: null,
 
   bootstrap: async () => {
     set({ loading: true });
     await getOrCreateDeviceId();
+    await ensureAppInstalledAt();
     const storedFacilities = await storageGetJson<Facility[]>(StorageKeys.facilities);
     const storedLocation = await storageGetJson<UserLocation>(StorageKeys.location);
     const storedAutoScroll = await storageGetJson<boolean>(StorageKeys.bannerAutoScroll);
@@ -200,6 +205,7 @@ export const useAppStore = create<AppState>((set, get) => ({
         ? get().notifications
         : filterNotificationsBySettings(notifications, notificationSettings),
       readIds: get().readIds.length ? get().readIds : await loadLocalReadIds(),
+      badgeCount: get().badgeCount,
       hydrated: true,
       loading: false,
       locationLoading: false,
@@ -270,21 +276,31 @@ export const useAppStore = create<AppState>((set, get) => ({
 
   markNotificationsRead: async () => {
     const next = await markAllNotificationsRead(get().notifications);
-    set({ notifications: next.items, readIds: next.readIds });
+    set({ notifications: next.items, readIds: next.readIds, badgeCount: 0 });
   },
 
   markNotificationRead: async (id) => {
     const next = await markNotificationsReadByIds(get().notifications, [id]);
-    set({ notifications: next.items, readIds: next.readIds });
+    const badgeCount = await computeBadgeCount(next.items, next.readIds);
+    set({ notifications: next.items, readIds: next.readIds, badgeCount });
   },
 
   refreshNotifications: async (force = false) => {
     const notifications = await loadNotificationHistory(get().facilities, force);
     const readIds = await loadLocalReadIds();
+    const visible = filterNotificationsBySettings(notifications, get().notificationSettings);
+    const badgeCount = await computeBadgeCount(visible, readIds);
     set({
-      notifications: filterNotificationsBySettings(notifications, get().notificationSettings),
+      notifications: visible,
       readIds,
+      badgeCount,
     });
+  },
+
+  noteIncomingPush: async () => {
+    const badgeCount = await notePushReceived();
+    set({ badgeCount });
+    await get().refreshNotifications(true);
   },
 
   updateNotificationSettings: async (settings) => {
@@ -295,7 +311,9 @@ export const useAppStore = create<AppState>((set, get) => ({
   },
 
   refreshOutages: async (force = false) => {
-    set({ outageSync: { status: 'syncing', message: 'Đang đồng bộ từ EVNSPC' } });
+    const previousItems = get().weekOutages;
+    const previousSync = get().outageSync;
+    set({ outageSync: { ...previousSync, status: 'syncing' } });
     const week = getCurrentWeekDays();
     const result = await getWeeklyOutagesForFacilities(get().facilities, new Date(), force);
     const filtered = result.items.filter((item) => {
@@ -303,6 +321,15 @@ export const useAppStore = create<AppState>((set, get) => ({
       const end = item.endDate ?? item.date;
       return start <= week[6].isoDate && end >= week[0].isoDate;
     });
+    if (!filtered.length && previousItems.length && !result.sync.updatedAt) {
+      set({
+        weekOutages: previousItems,
+        outageSync: previousSync.updatedAt
+          ? { ...previousSync, status: 'live' }
+          : { status: 'idle', message: '' },
+      });
+      return;
+    }
     set({ weekOutages: filtered, outageSync: result.sync });
   },
 
@@ -334,7 +361,7 @@ export const useAppStore = create<AppState>((set, get) => ({
 }));
 
 export function useUnreadCount(): number {
-  return useAppStore((state) => unreadCount(state.notifications, state.readIds));
+  return useAppStore((state) => state.badgeCount);
 }
 
 export function useFacilityOverviews(): FacilityOverview[] {

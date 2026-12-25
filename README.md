@@ -88,6 +88,7 @@ Xem đầy đủ trong [`.env.example`](./.env.example).
 | `EXPO_PUBLIC_EAS_PROJECT_ID` | EAS project id |
 | `EXPO_PUBLIC_SUPABASE_URL` | URL project Supabase để app đăng ký Expo Push Token và đồng bộ `device_states` |
 | `EXPO_PUBLIC_SUPABASE_ANON_KEY` | Anon key công khai. Không đưa service role lên Vercel. |
+| `EXPO_PUBLIC_ADMIN_EMAIL` | Email duy nhất được vào `/admin`. Khớp sau khi đăng nhập Supabase Auth. |
 
 ### Chỉ đặt trên máy chạy proxy (không đưa lên Vercel client)
 
@@ -125,6 +126,8 @@ Repo đã có [`vercel.json`](./vercel.json):
 - Output: `dist`
 - SPA rewrite về `/`
 
+Trang `/admin` dùng cùng bản web. Trên Vercel cần thêm `EXPO_PUBLIC_SUPABASE_URL`, `EXPO_PUBLIC_SUPABASE_ANON_KEY` và `EXPO_PUBLIC_ADMIN_EMAIL`. Không đặt `SUPABASE_SERVICE_ROLE_KEY` hay GitHub PAT trên Vercel client.
+
 Các proxy EVNSPC / ngày lễ **không chạy chung** trên Vercel static client. Deploy chúng ra host HTTPS riêng (Render, Railway, Fly.io, VPS), rồi dán URL vào biến Vercel ở trên. Thời tiết gọi thẳng Open-Meteo, không cần proxy.
 
 Local:
@@ -158,7 +161,7 @@ Khi URL trống hoặc lỗi mạng, app dùng `src/config/defaultBanners.ts` v�
 - **Lịch vạn niên:** âm lịch, Can Chi, giờ hoàng đạo tính offline. Không scrape 24h.
 - **Ngày lễ:** proxy Google Calendar, hoặc API key nếu có; thiếu key/proxy thì dùng danh sách offline.
 - **EVNSPC:** ưu tiên snapshot `EXPO_PUBLIC_OUTAGES_SNAPSHOT_URL` (GitHub nhánh `data` / Release), lọc `company` + `unit` trên client. Không có snapshot thì dùng proxy. App không gọi `cskh.evnspc.vn` từ trình duyệt để lấy lịch cúp. Workflow `.github/workflows/sync-outages.yml` cập nhật `outages-latest.json` lúc 00:00 giờ Việt Nam.
-- **Thông báo Admin:** tạo hàng đợi bằng [`admin/notifications-scheduler.html`](./admin/notifications-scheduler.html) (hoặc `/admin-notifications`, chỉ nội bộ), upload `notifications-queue.json` lên nhánh `data`. Workflow `.github/workflows/dispatch-notifications.yml` chạy mỗi 30 phút, xuất `notifications-latest.json` và đánh dấu `sent`. App đọc `EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL`, lọc theo Địa điểm yêu thích, hiện trong chuông Trang chủ. Mỗi thiết bị có `device_id` UUID (localStorage trên Web, AsyncStorage trên mobile); `read_ids` đồng bộ với bảng Supabase `device_states` (`device_id`, `read_ids`, `updated_at`, xem [`supabase/device_states.sql`](./supabase/device_states.sql)). Mất mạng thì dùng `read_ids` cục bộ. Chấm đỏ trên chuông chỉ đếm `id` chưa nằm trong `read_ids`.
+- **Tài khoản & Quản trị:** Cá nhân cho đăng ký / đăng nhập Supabase Auth Email + Password. [`/admin`](./src/app/admin.tsx) (cũng chạy tại `cupdien.vercel.app/admin`) chỉ mở khi `user.email === EXPO_PUBLIC_ADMIN_EMAIL`. Tài khoản thường vào thẳng `/admin` sẽ thấy thông báo không có quyền và nút quay về Trang chủ. Mục **Quản trị** trên Cá nhân chỉ hiện với đúng email admin. Năm menu: Tổng quan, Lịch cúp điện, Thông báo & Lịch gửi, Banner, Người dùng & Gói VIP. Client chỉ dùng anon key; không nhúng `SUPABASE_SERVICE_ROLE_KEY` hay GitHub PAT. Hàng đợi thông báo vẫn có thể tạo bằng [`admin/notifications-scheduler.html`](./admin/notifications-scheduler.html) (hoặc `/admin-notifications`), upload `notifications-queue.json` lên nhánh `data`. Workflow `.github/workflows/dispatch-notifications.yml` chạy mỗi 30 phút, xuất `notifications-latest.json` và đánh dấu `sent`. App đọc `EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL`, lọc theo Địa điểm yêu thích, hiện trong chuông Trang chủ. Mỗi thiết bị có `device_id` UUID (localStorage trên Web, AsyncStorage trên mobile); `read_ids`, `app_installed_at`, `badge_cleared_at`, `last_seen_at` đồng bộ với bảng Supabase `device_states` (xem [`supabase/device_states.sql`](./supabase/device_states.sql)). Mobile lưu `app_installed_at` lần đầu mở app, bỏ qua badge tin cũ trước mốc đó, bật chấm đỏ khi nhận push hoặc có tin mới sau lần đồng bộ trước. Mở chuông hoặc đọc hết sẽ xóa badge. Web giữ lịch sử trong chuông để xem nhanh và không bật chấm đỏ dồn ứ. Mất mạng thì dùng trạng thái cục bộ.
 - **Cảnh báo tự động:** `sync-outages.yml` lúc 00:00 VN so sánh lịch cúp theo `company` + `unit`, ghi `outage-alerts-queue.json`. `dispatch-scheduled.yml` lúc 06:00 VN gom cảnh báo cúp trong ngày, lúc 19:00 VN kiểm tra dự báo ngày mai (`>= 36°C` / `<= 20°C`), hợp nhất vào `notifications-latest.json` và giữ tin thủ công `sent`/`sentAt`. Push chỉ gửi khi có secrets Supabase + `EXPO_ACCESS_TOKEN`. Người dùng bật/tắt 4 kênh `outage` / `weather` / `tips` / `promo` và đổi ngưỡng nhiệt độ trong Cá nhân → Cài đặt thông báo.
 
 Khi mất mạng, app hiện cache gần nhất hoặc thông báo trạng thái, không dùng số liệu giả (trừ khi `EXPO_PUBLIC_USE_MOCK_OUTAGES=true` lúc dev).
@@ -183,7 +186,7 @@ Endpoint:
 - `GET {EXPO_PUBLIC_EVNSPC_PROXY_URL}/outages?companyId=&unitId=&company=&unit=&from=&to=`
 - `GET {EXPO_PUBLIC_EVNSPC_PROXY_URL}/customer?code=` (tuỳ chọn; mã khách hàng thường cần xác thực chính chủ)
 
-Khi proxy thiếu hoặc lỗi, UI báo trạng thái kết nối và có nút **Thử lại**. Map `company` / `unit` được giữ khi thêm cơ sở; đổi cơ sở mặc định sẽ ghi lại AsyncStorage và làm mới lịch tuần.
+Khi snapshot hoặc proxy lỗi, Trang chủ giữ cache cũ và chỉ hiện `Cập nhật lúc HH:mm DD/MM` nếu đã từng có dữ liệu. Nút **Cập nhật** ép tải lại `outages-latest.json`. Map `company` / `unit` được giữ khi thêm cơ sở; đổi cơ sở mặc định sẽ ghi lại AsyncStorage và làm mới lịch tuần.
 
 ## Kiểm tra chất lượng
 
