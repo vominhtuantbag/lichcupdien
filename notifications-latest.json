@@ -1,9 +1,1465 @@
 {
   "ok": true,
   "source": "github-snapshot",
-  "updatedAt": "2026-12-25T09:54:40+07:00",
-  "count": 2,
+  "updatedAt": "2026-12-26T01:21:19+07:00",
+  "count": 93,
   "items": [
+    {
+      "id": "auto-outage-dien-luc-dong-xoai-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Đồng Xoài",
+      "body": "Điện lực Đồng Xoài có lịch ngừng cung cấp điện: 07:30 - 11:30, 13:00 - 16:30.",
+      "targetUnits": [
+        "Điện lực Đồng Xoài"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-phuoc-long-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Phước Long",
+      "body": "Điện lực Phước Long có lịch ngừng cung cấp điện: 07:00 - 08:10, 08:20 - 09:30, 09:50 - 10:30, 10:50 - 12:10, 13:00 - 14:10, 14:10 - 15:20.",
+      "targetUnits": [
+        "Điện lực Phước Long"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-binh-long-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Bình Long",
+      "body": "Điện lực Bình Long có lịch ngừng cung cấp điện: 06:00 - 06:30, 06:00 - 18:00, 17:30 - 18:00.",
+      "targetUnits": [
+        "Điện lực Bình Long"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-hon-quan-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Hớn Quản",
+      "body": "Điện lực Hớn Quản có lịch ngừng cung cấp điện: 06:00 - 06:30, 17:30 - 18:00.",
+      "targetUnits": [
+        "Điện lực Hớn Quản"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tran-bien-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Trấn Biên",
+      "body": "Điện lực Trấn Biên có lịch ngừng cung cấp điện: 17:30 - 18:00.",
+      "targetUnits": [
+        "Điện lực Trấn Biên"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-long-khanh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Long Khánh",
+      "body": "Điện lực Long Khánh có lịch ngừng cung cấp điện: 07:00 - 17:00, 07:00 - 07:15, 07:00 - 16:45, 16:30 - 16:45.",
+      "targetUnits": [
+        "Điện lực Long Khánh"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-xuan-loc-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Xuân Lộc",
+      "body": "Điện lực Xuân Lộc có lịch ngừng cung cấp điện: 07:30 - 11:30, 08:30 - 11:30, 11:30 - 13:30, 14:30 - 16:30.",
+      "targetUnits": [
+        "Điện lực Xuân Lộc"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-dinh-quan-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Định Quán",
+      "body": "Điện lực Định Quán có lịch ngừng cung cấp điện: 08:00 - 13:30.",
+      "targetUnits": [
+        "Điện lực Định Quán"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-nhon-trach-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Nhơn Trạch",
+      "body": "Điện lực Nhơn Trạch có lịch ngừng cung cấp điện: 08:00 - 15:30, 08:00 - 11:30, 13:00 - 16:30.",
+      "targetUnits": [
+        "Điện lực Nhơn Trạch"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-cam-my-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Cẩm Mỹ",
+      "body": "Điện lực Cẩm Mỹ có lịch ngừng cung cấp điện: 07:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Cẩm Mỹ"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-trang-bom-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Trảng Bom",
+      "body": "Điện lực Trảng Bom có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Trảng Bom"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-long-binh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Long Bình",
+      "body": "Điện lực Long Bình có lịch ngừng cung cấp điện: 14:30 - 16:30.",
+      "targetUnits": [
+        "Điện lực Long Bình"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tuy-phong-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Tuy Phong",
+      "body": "Điện lực Tuy Phong có lịch ngừng cung cấp điện: 07:30 - 14:00.",
+      "targetUnits": [
+        "Điện lực Tuy Phong"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-ham-tan-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Hàm Tân",
+      "body": "Điện lực Hàm Tân có lịch ngừng cung cấp điện: 08:00 - 11:00.",
+      "targetUnits": [
+        "Điện lực Hàm Tân"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-la-gi-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực La Gi",
+      "body": "Điện lực La Gi có lịch ngừng cung cấp điện: 08:30 - 11:30.",
+      "targetUnits": [
+        "Điện lực La Gi"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-bac-binh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Bắc Bình",
+      "body": "Điện lực Bắc Bình có lịch ngừng cung cấp điện: 07:30 - 11:30.",
+      "targetUnits": [
+        "Điện lực Bắc Bình"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-don-duong-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Đơn Dương",
+      "body": "Điện lực Đơn Dương có lịch ngừng cung cấp điện: 08:30 - 17:00, 14:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Đơn Dương"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-di-linh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Di Linh",
+      "body": "Điện lực Di Linh có lịch ngừng cung cấp điện: 07:30 - 16:00.",
+      "targetUnits": [
+        "Điện lực Di Linh"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-dak-r-lap-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Đắk R'Lấp",
+      "body": "Điện lực Đắk R'Lấp có lịch ngừng cung cấp điện: 08:00 - 23:59.",
+      "targetUnits": [
+        "Điện lực Đắk R'Lấp"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-dak-mil-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Đắk Mil",
+      "body": "Điện lực Đắk Mil có lịch ngừng cung cấp điện: 08:00 - 15:00.",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-krong-no-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Krông Nô",
+      "body": "Điện lực Krông Nô có lịch ngừng cung cấp điện: 07:30 - 17:00, 07:30 - 09:00, 13:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Krông Nô"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-gia-nghia-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Gia Nghĩa",
+      "body": "Điện lực Gia Nghĩa có lịch ngừng cung cấp điện: 07:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực Gia Nghĩa"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tan-ninh-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC TÂN NINH",
+      "body": "ĐIỆN LỰC TÂN NINH có lịch ngừng cung cấp điện: 08:00 - 11:30.",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN NINH"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tan-chau-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC TÂN CHÂU",
+      "body": "ĐIỆN LỰC TÂN CHÂU có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN CHÂU"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-thai-binh-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC THÁI BÌNH",
+      "body": "ĐIỆN LỰC THÁI BÌNH có lịch ngừng cung cấp điện: 08:00 - 17:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC THÁI BÌNH"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-duong-minh-chau-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC DƯƠNG MINH CHÂU",
+      "body": "ĐIỆN LỰC DƯƠNG MINH CHÂU có lịch ngừng cung cấp điện: 08:00 - 17:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC DƯƠNG MINH CHÂU"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-ben-cau-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC BẾN CẦU",
+      "body": "ĐIỆN LỰC BẾN CẦU có lịch ngừng cung cấp điện: 08:00 - 11:30, 13:30 - 17:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC BẾN CẦU"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tan-an-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC TÂN AN",
+      "body": "ĐIỆN LỰC TÂN AN có lịch ngừng cung cấp điện: 08:00 - 11:30, 08:00 - 17:00, 13:30 - 17:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN AN"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-thu-thua-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC THỦ THỪA",
+      "body": "ĐIỆN LỰC THỦ THỪA có lịch ngừng cung cấp điện: 07:30 - 11:30, 14:00 - 16:30.",
+      "targetUnits": [
+        "ĐIỆN LỰC THỦ THỪA"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-duc-hoa-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC ĐỨC HÒA",
+      "body": "ĐIỆN LỰC ĐỨC HÒA có lịch ngừng cung cấp điện: 07:00 - 17:00, 08:00 - 17:00, 08:00 - 12:00, 08:15 - 09:00, 09:15 - 10:00, 10:15 - 11:00, 11:15 - 12:00, 13:00 - 17:00, 13:15 - 14:00, 14:15 - 15:00, 15:15 - 16:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HÒA"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-can-giuoc-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC CẦN GIUỘC",
+      "body": "ĐIỆN LỰC CẦN GIUỘC có lịch ngừng cung cấp điện: 07:30 - 16:30, 08:00 - 16:30, 10:40 - 11:30, 13:30 - 16:30, 16:15 - 17:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC CẦN GIUỘC"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-kien-tuong-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC KIẾN TƯỜNG",
+      "body": "ĐIỆN LỰC KIẾN TƯỜNG có lịch ngừng cung cấp điện: 07:30 - 16:30.",
+      "targetUnits": [
+        "ĐIỆN LỰC KIẾN TƯỜNG"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-can-duoc-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC CẦN ĐƯỚC",
+      "body": "ĐIỆN LỰC CẦN ĐƯỚC có lịch ngừng cung cấp điện: 08:00 - 17:00, 08:00 - 12:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC CẦN ĐƯỚC"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tan-thanh-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC TÂN THẠNH",
+      "body": "ĐIỆN LỰC TÂN THẠNH có lịch ngừng cung cấp điện: 07:00 - 12:00, 13:00 - 16:30.",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN THẠNH"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-duc-hue-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC ĐỨC HUỆ",
+      "body": "ĐIỆN LỰC ĐỨC HUỆ có lịch ngừng cung cấp điện: 08:00 - 11:30, 13:30 - 16:30.",
+      "targetUnits": [
+        "ĐIỆN LỰC ĐỨC HUỆ"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-vinh-hung-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC VĨNH HƯNG",
+      "body": "ĐIỆN LỰC VĨNH HƯNG có lịch ngừng cung cấp điện: 08:00 - 11:30.",
+      "targetUnits": [
+        "ĐIỆN LỰC VĨNH HƯNG"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tan-hung-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC TÂN HƯNG",
+      "body": "ĐIỆN LỰC TÂN HƯNG có lịch ngừng cung cấp điện: 07:30 - 16:30, 07:30 - 11:30.",
+      "targetUnits": [
+        "ĐIỆN LỰC TÂN HƯNG"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tam-vu-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC TẦM VU",
+      "body": "ĐIỆN LỰC TẦM VU có lịch ngừng cung cấp điện: 07:30 - 08:00, 07:30 - 18:00, 17:00 - 18:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC TẦM VU"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-cao-lanh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Cao Lãnh",
+      "body": "Điện lực Cao Lãnh có lịch ngừng cung cấp điện: 07:30 - 11:30, 13:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực Cao Lãnh"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-my-tho-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Mỹ Thọ",
+      "body": "Điện lực Mỹ Thọ có lịch ngừng cung cấp điện: 08:00 - 17:00, 08:00 - 11:30, 13:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực Mỹ Thọ"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-hong-ngu-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Hồng Ngự",
+      "body": "Điện lực Hồng Ngự có lịch ngừng cung cấp điện: 08:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Hồng Ngự"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-vinh-binh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Vĩnh Bình",
+      "body": "Điện lực Vĩnh Bình có lịch ngừng cung cấp điện: 08:00 - 16:00, 08:00 - 12:00, 13:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Vĩnh Bình"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-cho-gao-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Chợ Gạo",
+      "body": "Điện lực Chợ Gạo có lịch ngừng cung cấp điện: 07:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Chợ Gạo"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-chau-thanh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Châu Thành",
+      "body": "Điện lực Châu Thành có lịch ngừng cung cấp điện: 07:30 - 17:00, 08:00 - 09:00, 09:30 - 11:00, 11:30 - 12:30, 13:30 - 14:30, 15:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Châu Thành"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-binh-phu-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Bình Phú",
+      "body": "Điện lực Bình Phú có lịch ngừng cung cấp điện: 07:30 - 17:00, 08:00 - 17:00, 10:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Bình Phú"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-ben-tre-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Bến Tre",
+      "body": "Điện lực Bến Tre có lịch ngừng cung cấp điện: 07:00 - 13:00, 07:30 - 17:00, 13:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Bến Tre"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-ba-tri-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Ba Tri",
+      "body": "Điện lực Ba Tri có lịch ngừng cung cấp điện: 07:00 - 17:00, 07:30 - 11:30, 08:00 - 09:30, 09:30 - 11:00, 13:00 - 16:30, 13:00 - 14:30, 14:30 - 16:00.",
+      "targetUnits": [
+        "Điện lực Ba Tri"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-mo-cay-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Mỏ Cày",
+      "body": "Điện lực Mỏ Cày có lịch ngừng cung cấp điện: 07:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực Mỏ Cày"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-binh-dai-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Bình Đại",
+      "body": "Điện lực Bình Đại có lịch ngừng cung cấp điện: 08:00 - 17:00, 08:00 - 11:00.",
+      "targetUnits": [
+        "Điện lực Bình Đại"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-thanh-phu-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Thạnh Phú",
+      "body": "Điện lực Thạnh Phú có lịch ngừng cung cấp điện: 06:30 - 18:00, 06:30 - 07:00, 17:30 - 18:00.",
+      "targetUnits": [
+        "Điện lực Thạnh Phú"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-phu-tuc-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Phú Túc",
+      "body": "Điện lực Phú Túc có lịch ngừng cung cấp điện: 07:30 - 17:00, 08:00 - 11:00.",
+      "targetUnits": [
+        "Điện lực Phú Túc"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-giong-trom-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Giồng Trôm",
+      "body": "Điện lực Giồng Trôm có lịch ngừng cung cấp điện: 08:00 - 09:00, 08:00 - 14:00, 09:30 - 11:00, 10:00 - 11:00, 13:00 - 14:00, 14:30 - 15:30, 16:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Giồng Trôm"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-cho-lach-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Chợ Lách",
+      "body": "Điện lực Chợ Lách có lịch ngừng cung cấp điện: 08:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Chợ Lách"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-phuoc-my-trung-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Phước Mỹ Trung",
+      "body": "Điện lực Phước Mỹ Trung có lịch ngừng cung cấp điện: 07:30 - 16:30.",
+      "targetUnits": [
+        "Điện lực Phước Mỹ Trung"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tra-on-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Trà Ôn",
+      "body": "Điện lực Trà Ôn có lịch ngừng cung cấp điện: 07:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Trà Ôn"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-cai-von-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Cái Vồn",
+      "body": "Điện lực Cái Vồn có lịch ngừng cung cấp điện: 07:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Cái Vồn"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-trung-thanh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Trung Thành",
+      "body": "Điện lực Trung Thành có lịch ngừng cung cấp điện: 06:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực Trung Thành"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-ninh-kieu-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Ninh Kiều",
+      "body": "Điện lực Ninh Kiều có lịch ngừng cung cấp điện: 07:30 - 16:30, 08:00 - 16:00, 08:00 - 16:30, 08:15 - 16:30.",
+      "targetUnits": [
+        "Điện lực Ninh Kiều"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-cai-rang-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Cái Răng",
+      "body": "Điện lực Cái Răng có lịch ngừng cung cấp điện: 07:30 - 14:00.",
+      "targetUnits": [
+        "Điện lực Cái Răng"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-thot-not-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Thốt Nốt",
+      "body": "Điện lực Thốt Nốt có lịch ngừng cung cấp điện: 08:00 - 14:00.",
+      "targetUnits": [
+        "Điện lực Thốt Nốt"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-binh-thuy-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Bình Thủy",
+      "body": "Điện lực Bình Thủy có lịch ngừng cung cấp điện: 08:00 - 13:00.",
+      "targetUnits": [
+        "Điện lực Bình Thủy"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-phong-dien-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Phong Điền",
+      "body": "Điện lực Phong Điền có lịch ngừng cung cấp điện: 07:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực Phong Điền"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-thoi-lai-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Thới Lai",
+      "body": "Điện lực Thới Lai có lịch ngừng cung cấp điện: 07:30 - 11:00, 08:00 - 15:00, 08:30 - 14:00.",
+      "targetUnits": [
+        "Điện lực Thới Lai"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-nhu-gia-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Nhu Gia",
+      "body": "Điện lực Nhu Gia có lịch ngừng cung cấp điện: 07:00 - 17:00, 07:30 - 10:30, 11:00 - 13:30, 14:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực Nhu Gia"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-phu-loc-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Phú Lộc",
+      "body": "Điện lực Phú Lộc có lịch ngừng cung cấp điện: 07:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Phú Lộc"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-ke-sach-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Kế Sách",
+      "body": "Điện lực Kế Sách có lịch ngừng cung cấp điện: 08:00 - 15:00.",
+      "targetUnits": [
+        "Điện lực Kế Sách"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-thuan-hoa-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Thuận Hòa",
+      "body": "Điện lực Thuận Hòa có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Thuận Hòa"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tran-de-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Trần Đề",
+      "body": "Điện lực Trần Đề có lịch ngừng cung cấp điện: 13:00 - 17:30.",
+      "targetUnits": [
+        "Điện lực Trần Đề"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tan-hoa-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Tân Hòa",
+      "body": "Điện lực Tân Hòa có lịch ngừng cung cấp điện: 07:30 - 14:00.",
+      "targetUnits": [
+        "Điện lực Tân Hòa"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-vi-thuy-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Vị Thủy",
+      "body": "Điện lực Vị Thủy có lịch ngừng cung cấp điện: 08:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Vị Thủy"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-chau-doc-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Châu Đốc",
+      "body": "Điện lực Châu Đốc có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Châu Đốc"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-thoai-son-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Thoại Sơn",
+      "body": "Điện lực Thoại Sơn có lịch ngừng cung cấp điện: 07:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Thoại Sơn"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-chau-phu-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Châu Phú",
+      "body": "Điện lực Châu Phú có lịch ngừng cung cấp điện: 08:00 - 17:00.",
+      "targetUnits": [
+        "Điện lực Châu Phú"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tinh-bien-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Tịnh Biên",
+      "body": "Điện lực Tịnh Biên có lịch ngừng cung cấp điện: 07:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực Tịnh Biên"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-rach-gia-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Rạch Giá",
+      "body": "Điện lực Rạch Giá có lịch ngừng cung cấp điện: 07:00 - 16:00, 07:00 - 18:00.",
+      "targetUnits": [
+        "Điện lực Rạch Giá"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-phu-quoc-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Phú Quốc",
+      "body": "Điện lực Phú Quốc có lịch ngừng cung cấp điện: 06:30 - 18:30, 07:30 - 17:30, 08:00 - 11:00.",
+      "targetUnits": [
+        "Điện lực Phú Quốc"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-an-bien-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực An Biên",
+      "body": "Điện lực An Biên có lịch ngừng cung cấp điện: 07:30 - 17:00.",
+      "targetUnits": [
+        "Điện lực An Biên"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-vinh-thuan-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Vĩnh Thuận",
+      "body": "Điện lực Vĩnh Thuận có lịch ngừng cung cấp điện: 08:30 - 10:30, 10:30 - 13:00.",
+      "targetUnits": [
+        "Điện lực Vĩnh Thuận"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-go-quao-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Gò Quao",
+      "body": "Điện lực Gò Quao có lịch ngừng cung cấp điện: 08:00 - 13:00, 08:00 - 17:00, 08:30 - 09:30, 09:30 - 11:00, 11:00 - 13:00, 11:00 - 11:30, 13:00 - 13:30, 13:00 - 14:00, 14:00 - 15:00.",
+      "targetUnits": [
+        "Điện lực Gò Quao"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-cai-nuoc-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Cái Nước",
+      "body": "Điện lực Cái Nước có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Cái Nước"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-nam-can-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Năm Căn",
+      "body": "Điện lực Năm Căn có lịch ngừng cung cấp điện: 08:00 - 16:00, 09:00 - 11:00, 11:00 - 13:00.",
+      "targetUnits": [
+        "Điện lực Năm Căn"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-tran-van-thoi-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Trần Văn Thời",
+      "body": "Điện lực Trần Văn Thời có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Trần Văn Thời"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-u-minh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực U Minh",
+      "body": "Điện lực U Minh có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực U Minh"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-dam-doi-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Đầm Dơi",
+      "body": "Điện lực Đầm Dơi có lịch ngừng cung cấp điện: 08:00 - 16:00, 08:30 - 15:00, 08:30 - 14:00, 08:30 - 16:00, 08:30 - 15:30.",
+      "targetUnits": [
+        "Điện lực Đầm Dơi"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-thoi-binh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Thới Bình",
+      "body": "Điện lực Thới Bình có lịch ngừng cung cấp điện: 07:30 - 16:00.",
+      "targetUnits": [
+        "Điện lực Thới Bình"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-bac-lieu-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Bạc Liêu",
+      "body": "Điện lực Bạc Liêu có lịch ngừng cung cấp điện: 07:30 - 10:00.",
+      "targetUnits": [
+        "Điện lực Bạc Liêu"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-gia-rai-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Giá Rai",
+      "body": "Điện lực Giá Rai có lịch ngừng cung cấp điện: 07:00 - 16:00, 07:30 - 09:30, 07:30 - 08:30, 08:00 - 15:00, 09:30 - 11:00, 10:30 - 12:30, 12:30 - 15:00.",
+      "targetUnits": [
+        "Điện lực Giá Rai"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-vinh-loi-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Vĩnh Lợi",
+      "body": "Điện lực Vĩnh Lợi có lịch ngừng cung cấp điện: 07:00 - 14:30, 07:30 - 15:00, 07:45 - 15:00, 13:00 - 14:00, 14:15 - 15:15, 15:35 - 16:35.",
+      "targetUnits": [
+        "Điện lực Vĩnh Lợi"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-hong-dan-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Hồng Dân",
+      "body": "Điện lực Hồng Dân có lịch ngừng cung cấp điện: 06:30 - 14:00, 07:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Hồng Dân"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-dong-hai-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Đông Hải",
+      "body": "Điện lực Đông Hải có lịch ngừng cung cấp điện: 06:30 - 14:30, 06:30 - 16:00, 08:00 - 15:00.",
+      "targetUnits": [
+        "Điện lực Đông Hải"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "auto-outage-dien-luc-hoa-binh-2026-12-26",
+      "title": "Hôm nay cúp điện · Điện lực Hòa Bình",
+      "body": "Điện lực Hòa Bình có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Hòa Bình"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T01:21:19+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T01:21:19+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
     {
       "id": "auto-outage-dien-luc-long-thanh-2026-12-25",
       "title": "Hôm nay cúp điện · Điện lực Long Thành",
