@@ -174,7 +174,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
   },
   menuItemActive: {
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
   },
   content: { flex: 1 },
   contentInner: {

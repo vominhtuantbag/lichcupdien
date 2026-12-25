@@ -20,18 +20,31 @@ const TABS: {
   { name: 'profile', label: 'Cá nhân', icon: 'person-outline', iconActive: 'person' },
 ];
 
+const WEB_BAR_STYLE =
+  Platform.OS === 'web'
+    ? ({
+        backgroundColor: 'rgba(255, 255, 255, 0.92)',
+        backdropFilter: 'blur(18px) saturate(160%)',
+        WebkitBackdropFilter: 'blur(18px) saturate(160%)',
+      } as const)
+    : null;
+
 function CustomTabBar({ state, navigateToTab }: BottomTabBarProps) {
   const insets = useSafeAreaInsets();
+  const isWeb = Platform.OS === 'web';
 
   return (
     <View pointerEvents="box-none" style={[styles.dock, { paddingBottom: Math.max(insets.bottom, Spacing.sm) }]}>
-      <View style={styles.barShell}>
-        <BlurView
-          intensity={Platform.OS === 'android' ? 24 : 48}
-          tint="light"
-          style={StyleSheet.absoluteFill}
-        />
-        <View style={styles.barTint} />
+      <View style={[styles.barShell, WEB_BAR_STYLE]}>
+        {isWeb ? null : (
+          <BlurView
+            intensity={Platform.OS === 'android' ? 90 : 80}
+            tint="light"
+            blurMethod={Platform.OS === 'android' ? 'dimezisBlurView' : undefined}
+            style={StyleSheet.absoluteFill}
+          />
+        )}
+        <View style={[styles.barTint, isWeb ? styles.barTintWeb : styles.barTintNative]} />
         <View style={styles.bar}>
           {TABS.map((meta) => {
             const index = state.routes.findIndex((route) => route.name === meta.name);
@@ -102,13 +115,19 @@ const styles = StyleSheet.create({
     height: Layout.tabBarHeight,
     borderRadius: Radius.xl,
     overflow: 'hidden',
-    borderWidth: 1,
-    borderColor: Colors.border,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: 'rgba(15, 23, 42, 0.08)',
+    backgroundColor: Platform.OS === 'android' ? '#FFFFFF' : 'transparent',
     ...Shadow.floating,
   },
   barTint: {
     ...StyleSheet.absoluteFill,
-    backgroundColor: 'rgba(255,255,255,0.72)',
+  },
+  barTintWeb: {
+    backgroundColor: '#FFFFFF',
+  },
+  barTintNative: {
+    backgroundColor: 'rgba(255, 255, 255, 0.94)',
   },
   bar: {
     flex: 1,

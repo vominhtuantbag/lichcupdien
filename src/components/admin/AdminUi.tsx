@@ -111,7 +111,7 @@ const styles = StyleSheet.create({
     gap: Spacing.md,
   },
   btn: {
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
     borderRadius: Radius.sm,
     paddingVertical: 10,
     paddingHorizontal: 14,
@@ -151,7 +151,7 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
   },
   chipActive: {
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
   },
   alert: {
     borderRadius: Radius.sm,

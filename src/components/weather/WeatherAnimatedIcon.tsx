@@ -60,7 +60,7 @@ export function WeatherAnimatedIcon({
   weatherCode,
   isDay,
   size = 26,
-  color = '#0F4C81',
+  color = '#31b4ac',
 }: WeatherAnimatedIconProps) {
   const reduceMotion = useReducedMotion();
   const pulse = useSharedValue(1);

@@ -180,7 +180,7 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.surfaceMuted,
   },
   btn: {
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
     borderRadius: Radius.sm,
     paddingVertical: 10,
     alignItems: 'center',

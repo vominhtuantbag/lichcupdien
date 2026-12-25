@@ -577,7 +577,7 @@ const styles = StyleSheet.create({
   cardMeta: { flex: 1, minWidth: 0, gap: 2 },
   addBtn: {
     marginTop: 8,
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
     borderRadius: Radius.md,
     alignItems: 'center',
     justifyContent: 'center',
@@ -656,7 +656,7 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     borderRadius: Radius.pill,
   },
-  tabActive: { backgroundColor: Colors.primary },
+  tabActive: { backgroundColor: Colors.primaryDark },
   sheetBody: { padding: Spacing.lg, gap: 8, paddingBottom: 28 },
   select: {
     borderWidth: 1,
@@ -696,7 +696,7 @@ const styles = StyleSheet.create({
   },
   submit: {
     marginTop: 8,
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
     borderRadius: Radius.md,
     alignItems: 'center',
     paddingVertical: 12,

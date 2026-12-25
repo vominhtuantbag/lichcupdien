@@ -56,7 +56,7 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   btn: {
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
     borderRadius: Radius.md,
     paddingVertical: 12,
     paddingHorizontal: 16,

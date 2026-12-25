@@ -108,7 +108,7 @@ function normalizeAdminBanner(raw: Partial<BannerItem>, index: number): BannerIt
     title: raw.title || '',
     subtitle: raw.subtitle || '',
     imageUrl: raw.imageUrl || '',
-    accent: raw.accent || '#0F4C81',
+    accent: raw.accent || '#31b4ac',
     link,
     linkType: raw.linkType ?? (link.startsWith('http') ? 'external' : 'internal'),
     enabled: raw.enabled !== false,

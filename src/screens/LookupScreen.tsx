@@ -422,7 +422,7 @@ const styles = StyleSheet.create({
     borderRadius: Radius.pill,
   },
   segmentBtnActive: {
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
   },
   content: {
     gap: Spacing.md,
@@ -461,7 +461,7 @@ const styles = StyleSheet.create({
   },
   primaryBtn: {
     marginTop: Spacing.sm,
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
     borderRadius: Radius.pill,
     alignItems: 'center',
     paddingVertical: 12,

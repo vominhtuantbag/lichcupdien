@@ -34,7 +34,7 @@ export function weatherIonicon(
 export function WeatherGlyph({
   icon,
   size = 22,
-  color = '#0F4C81',
+  color = '#31b4ac',
   weatherCode,
   isDay = true,
 }: WeatherGlyphProps) {

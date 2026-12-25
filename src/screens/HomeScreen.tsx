@@ -14,8 +14,6 @@ import { Colors, Layout } from '@/config/theme';
 import { useTabBarInset } from '@/hooks/useTabBarInset';
 import { useAppStore } from '@/store/appStore';
 
-/** Xanh dương dải status bar giống ảnh demo. */
-const STATUS_BAR_BLUE = '#1A73E8';
 /** Web thường không có safe-area top — giữ một dải mỏng sát mép trên. */
 const WEB_STATUS_BAR_HEIGHT = 44;
 
@@ -38,7 +36,7 @@ export function HomeScreen() {
 
   return (
     <View style={styles.safe}>
-      <StatusBar style="light" />
+      <StatusBar style="dark" />
       <View style={[styles.statusBarFill, { height: statusBarHeight }]} />
       <View style={styles.phone}>
         {showSkeleton ? (
@@ -68,7 +66,7 @@ const styles = StyleSheet.create({
   },
   statusBarFill: {
     width: '100%',
-    backgroundColor: STATUS_BAR_BLUE,
+    backgroundColor: Colors.primary,
   },
   phone: {
     flex: 1,

@@ -1,8 +1,9 @@
 /** Design tokens 2027 — Soft Bento UI + Crisp Editorial Hierarchy. */
 export const Colors = {
-  primary: '#0F4C81',
-  primaryDark: '#0B3A63',
-  primarySoft: '#E8F1F8',
+  primary: '#31b4ac',
+  /** Nền nút/badge chữ trắng — đậm hơn `#31b4ac` để đủ tương phản. */
+  primaryDark: '#1C7F7A',
+  primarySoft: '#E6F7F6',
   accent: '#C9973B',
   accentSoft: '#F8F1DE',
   danger: '#D9483B',

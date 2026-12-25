@@ -378,7 +378,7 @@ const styles = StyleSheet.create({
     paddingVertical: 4,
     gap: 1,
   },
-  daySelected: { backgroundColor: Colors.primary },
+  daySelected: { backgroundColor: Colors.primaryDark },
   dayToday: { backgroundColor: Colors.primarySoft },
   holidayDot: {
     width: 5,

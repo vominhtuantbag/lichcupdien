@@ -241,7 +241,7 @@ const styles = StyleSheet.create({
   },
   retry: {
     alignSelf: 'flex-start',
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
     borderRadius: Radius.pill,
     paddingHorizontal: 14,
     paddingVertical: 8,

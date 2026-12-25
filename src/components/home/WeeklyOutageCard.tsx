@@ -204,7 +204,7 @@ const styles = StyleSheet.create({
     minWidth: 0,
   },
   segmentItemActive: {
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
   },
   days: {
     flexDirection: 'row',
@@ -227,7 +227,7 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.primarySoft,
   },
   daySelected: {
-    backgroundColor: Colors.primary,
+    backgroundColor: Colors.primaryDark,
   },
   outageDot: {
     width: 5,
