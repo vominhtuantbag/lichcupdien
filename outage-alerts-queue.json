@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:21:15+07:00",
+  "updatedAt": "2026-12-26T20:39:19.234Z",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -10436,6 +10436,38 @@
       "changeType": "new",
       "status": "queued",
       "createdAt": "2026-12-26T15:21:41.273Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-o-L-c-2026-12-31-08-30-14-00",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Bảo Lộc|2026-12-31|08:30|14:00",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Bảo Lộc",
+      "targetUnits": [
+        "Điện lực Bảo Lộc"
+      ],
+      "date": "2026-12-31",
+      "startTime": "08:30",
+      "endTime": "14:00",
+      "area": "- Mã trạm - tên trạm: 030200454 - 477/487/25 LỘC NAM - Mã trạm - tên trạm: 030200402 - 477/488/1 LỘC NAM - Mã trạm - tên trạm: 030280806 - 477/511/11 Lộc Nam",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-26T20:39:19.233Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-KI-N-T-NG-2026-12-31-07-30-16-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC KIẾN TƯỜNG|2026-12-31|07:30|16:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC KIẾN TƯỜNG",
+      "targetUnits": [
+        "ĐIỆN LỰC KIẾN TƯỜNG"
+      ],
+      "date": "2026-12-31",
+      "startTime": "07:30",
+      "endTime": "16:30",
+      "area": "Đường Lê Lợi, Khu Phố 5, Phường Kiến Tường, tỉnh Tây Ninh.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-26T20:39:19.233Z"
     }
   ]
 }
