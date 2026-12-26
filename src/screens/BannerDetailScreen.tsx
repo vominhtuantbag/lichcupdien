@@ -1,5 +1,6 @@
-import { router, useLocalSearchParams } from 'expo-router';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { BackButton } from '@/components/ui/BackButton';
+import { useLocalSearchParams } from 'expo-router';
+import { StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/ui/AppText';
@@ -15,11 +16,7 @@ export function BannerDetailScreen() {
   return (
     <SafeAreaView style={styles.safe}>
       <View style={styles.phone}>
-        <Pressable onPress={() => router.back()}>
-          <AppText color={Colors.primary} weight="600">
-            ← Quay lại
-          </AppText>
-        </Pressable>
+        <BackButton label="Quay lại" icon="arrow-back" size={16} />
         <AppText size={20} weight="800" color={Colors.primary}>
           {banner?.title ?? 'Banner'}
         </AppText>

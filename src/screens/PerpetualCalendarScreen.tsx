@@ -1,9 +1,9 @@
 import { Ionicons } from '@expo/vector-icons';
-import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { BackButton } from '@/components/ui/BackButton';
 import { AppText } from '@/components/ui/AppText';
 import { Colors, Layout, Radius, Spacing, Type } from '@/config/theme';
 import { useTabBarInset } from '@/hooks/useTabBarInset';
@@ -64,14 +64,13 @@ export function PerpetualCalendarScreen({ asTab = false }: { asTab?: boolean }) 
           {asTab ? (
             <View style={styles.iconBtn} />
           ) : (
-            <Pressable
-              onPress={() => router.back()}
-              accessibilityRole="button"
-              accessibilityLabel="Quay lại"
+            <BackButton
+              label="Quay lại"
+              icon="chevron-back"
+              size={22}
               hitSlop={8}
-              style={styles.iconBtn}>
-              <Ionicons name="chevron-back" size={22} color={Colors.primary} />
-            </Pressable>
+              style={styles.iconBtn}
+            />
           )}
           <AppText size={20} weight="800" color={Colors.primary} style={styles.headerTitle}>
             Lịch Vạn Niên

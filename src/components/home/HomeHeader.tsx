@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui/AppText';
 import { Skeleton } from '@/components/ui/Skeleton';
@@ -68,7 +68,7 @@ export function HomeHeader() {
         accessibilityRole="button"
         accessibilityLabel="Thông báo">
         <Ionicons name="notifications-outline" size={20} color={Colors.primary} />
-        {unread > 0 ? (
+        {Platform.OS !== 'web' && unread > 0 ? (
           <View style={styles.badge}>
             <AppText size={10} color={Colors.white} weight="700" tabular>
               {unread > 9 ? '9+' : String(unread)}

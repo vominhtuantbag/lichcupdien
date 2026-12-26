@@ -1,5 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
-import { router, usePathname } from 'expo-router';
+import { usePathname } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import {
   ActivityIndicator,
@@ -16,6 +16,7 @@ import { EvnspcPortalModal } from '@/components/EvnspcPortalModal';
 import { EvnspcHotlineCard } from '@/components/lookup/EvnspcHotlineCard';
 import { LookupPickerModal } from '@/components/lookup/LookupPickerModal';
 import { LookupResultCard } from '@/components/lookup/LookupResultCard';
+import { BackButton } from '@/components/ui/BackButton';
 import { AppText } from '@/components/ui/AppText';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { Env } from '@/config/env';
@@ -179,15 +180,7 @@ export function LookupScreen() {
     <SafeAreaView style={styles.safe} edges={['top']}>
       <View style={styles.phone}>
         <View style={styles.titleRow}>
-          {stacked ? (
-            <Pressable
-              onPress={() => router.back()}
-              accessibilityRole="button"
-              accessibilityLabel="Quay lại"
-              hitSlop={8}>
-              <Ionicons name="chevron-back" size={22} color={Colors.primary} />
-            </Pressable>
-          ) : null}
+          {stacked ? <BackButton label="Quay lại" icon="chevron-back" size={22} /> : null}
           <AppText size={20} weight="800" color={Colors.primary}>
             Tra cứu lịch cúp
           </AppText>

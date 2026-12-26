@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { BackButton } from '@/components/ui/BackButton';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -18,6 +18,7 @@ import {
   signOutUser,
   type UserSession,
 } from '@/services/authService';
+import { router } from 'expo-router';
 
 const MENUS = [
   { id: 'overview', label: 'Tổng quan' },
@@ -28,6 +29,10 @@ const MENUS = [
 ] as const;
 
 type MenuId = (typeof MENUS)[number]['id'];
+
+function AdminBackButton() {
+  return <BackButton label="Cá nhân" icon="arrow-back" size={18} showLabel />;
+}
 
 export function AdminScreen() {
   const { width } = useWindowDimensions();
@@ -80,6 +85,7 @@ export function AdminScreen() {
     return (
       <SafeAreaView style={styles.safe}>
         <View style={styles.denied}>
+          <AdminBackButton />
           <AppText size={22} weight="800" color={Colors.primary}>
             Không có quyền truy cập
           </AppText>
@@ -96,6 +102,7 @@ export function AdminScreen() {
   if (!allowed) {
     return (
       <SafeAreaView style={styles.safe}>
+        <AdminBackButton />
         <AdminLoginForm onSignedIn={setSession} onSignedOut={() => setSession(null)} />
       </SafeAreaView>
     );
@@ -105,6 +112,7 @@ export function AdminScreen() {
     <SafeAreaView style={styles.safe}>
       <View style={[styles.shell, desktop && styles.shellDesktop]}>
         <View style={[styles.nav, desktop ? styles.navDesktop : styles.navMobile]}>
+          <AdminBackButton />
           <AppText size={18} weight="800" color={Colors.primary}>
             Admin
           </AppText>
@@ -119,8 +127,7 @@ export function AdminScreen() {
                   key={item.id}
                   onPress={() => setMenu(item.id)}
                   accessibilityRole="button"
-                  style={[styles.menuItem, active && styles.menuItemActive]}
-                >
+                  style={[styles.menuItem, active && styles.menuItemActive]}>
                   <AppText size={13} weight="700" color={active ? Colors.white : Colors.primary}>
                     {item.label}
                   </AppText>

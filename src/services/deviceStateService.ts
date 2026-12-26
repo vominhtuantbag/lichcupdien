@@ -10,6 +10,10 @@ export interface DeviceBadgeState {
   lastSeenAt: string | null;
   lastSyncAt: string | null;
   pushPending: boolean;
+  /** Id đã thấy ở các lần đồng bộ trước. Lần đầu chỉ ghi nhận, không bật badge. */
+  syncedIds: string[];
+  /** Id mới sau lần đồng bộ trước, đủ điều kiện hiện chấm đỏ. */
+  unseenIds: string[];
 }
 
 interface DeviceStateRow {
@@ -44,10 +48,20 @@ function laterIso(a?: string | null, b?: string | null): string | null {
   return Date.parse(a) >= Date.parse(b) ? a : b;
 }
 
-function earlierIso(a?: string | null, b?: string | null): string | null {
-  if (!a) return b ?? null;
-  if (!b) return a;
-  return Date.parse(a) <= Date.parse(b) ? a : b;
+function asIdList(value: unknown): string[] {
+  return Array.isArray(value) ? uniqueIds(value.map((item) => String(item))) : [];
+}
+
+let badgeQueue: Promise<void> = Promise.resolve();
+
+/** Tuần tự hóa ghi mốc badge để listener push và lần đồng bộ không ghi đè nhau. */
+export function enqueueBadgeTask<T>(task: () => Promise<T>): Promise<T> {
+  const run = badgeQueue.then(task, task);
+  badgeQueue = run.then(
+    () => undefined,
+    () => undefined,
+  );
+  return run;
 }
 
 export async function loadLocalReadIds(): Promise<string[]> {
@@ -62,29 +76,41 @@ export async function saveLocalReadIds(ids: string[]): Promise<string[]> {
 }
 
 async function loadLocalBadgeState(): Promise<DeviceBadgeState> {
-  const [appInstalledAt, badgeClearedAt, lastSeenAt, lastSyncAt, pushPending] = await Promise.all([
-    storageGet(StorageKeys.appInstalledAt),
-    storageGet(StorageKeys.badgeClearedAt),
-    storageGet(StorageKeys.lastSeenAt),
-    storageGet(StorageKeys.lastNotificationSyncAt),
-    storageGetJson<boolean>(StorageKeys.pushBadgePending),
-  ]);
+  const [appInstalledAt, badgeClearedAt, lastSeenAt, lastSyncAt, pushPending, syncedIds, unseenIds] =
+    await Promise.all([
+      storageGet(StorageKeys.appInstalledAt),
+      storageGet(StorageKeys.badgeClearedAt),
+      storageGet(StorageKeys.lastSeenAt),
+      storageGet(StorageKeys.lastNotificationSyncAt),
+      storageGetJson<boolean>(StorageKeys.pushBadgePending),
+      storageGetJson<string[]>(StorageKeys.notificationSyncedIds),
+      storageGetJson<string[]>(StorageKeys.notificationUnseenIds),
+    ]);
   return {
     appInstalledAt: appInstalledAt || '',
     badgeClearedAt: badgeClearedAt || null,
     lastSeenAt: lastSeenAt || null,
     lastSyncAt: lastSyncAt || null,
     pushPending: pushPending === true,
+    syncedIds: asIdList(syncedIds),
+    unseenIds: asIdList(unseenIds),
   };
 }
 
 async function saveLocalBadgeState(state: DeviceBadgeState): Promise<DeviceBadgeState> {
-  await storageSet(StorageKeys.appInstalledAt, state.appInstalledAt);
-  if (state.badgeClearedAt) await storageSet(StorageKeys.badgeClearedAt, state.badgeClearedAt);
-  if (state.lastSeenAt) await storageSet(StorageKeys.lastSeenAt, state.lastSeenAt);
-  if (state.lastSyncAt) await storageSet(StorageKeys.lastNotificationSyncAt, state.lastSyncAt);
-  await storageSetJson(StorageKeys.pushBadgePending, state.pushPending);
-  return state;
+  const next: DeviceBadgeState = {
+    ...state,
+    syncedIds: uniqueIds(state.syncedIds),
+    unseenIds: uniqueIds(state.unseenIds),
+  };
+  await storageSet(StorageKeys.appInstalledAt, next.appInstalledAt);
+  if (next.badgeClearedAt) await storageSet(StorageKeys.badgeClearedAt, next.badgeClearedAt);
+  if (next.lastSeenAt) await storageSet(StorageKeys.lastSeenAt, next.lastSeenAt);
+  if (next.lastSyncAt) await storageSet(StorageKeys.lastNotificationSyncAt, next.lastSyncAt);
+  await storageSetJson(StorageKeys.pushBadgePending, next.pushPending);
+  await storageSetJson(StorageKeys.notificationSyncedIds, next.syncedIds);
+  await storageSetJson(StorageKeys.notificationUnseenIds, next.unseenIds);
+  return next;
 }
 
 function supabaseHeaders(): Record<string, string> {
@@ -166,14 +192,18 @@ export async function loadBadgeState(): Promise<DeviceBadgeState> {
   return ensureAppInstalledAt();
 }
 
-export async function setPushBadgePending(pending: boolean): Promise<void> {
-  const current = await ensureAppInstalledAt();
-  await saveLocalBadgeState({ ...current, pushPending: pending });
+export async function mutateBadgeState(
+  updater: (state: DeviceBadgeState) => DeviceBadgeState | Promise<DeviceBadgeState>,
+): Promise<DeviceBadgeState> {
+  return enqueueBadgeTask(async () => {
+    const current = await ensureAppInstalledAt();
+    const next = await updater(current);
+    return saveLocalBadgeState(next);
+  });
 }
 
-export async function markLastNotificationSync(at = new Date().toISOString()): Promise<void> {
-  const current = await ensureAppInstalledAt();
-  await saveLocalBadgeState({ ...current, lastSyncAt: at });
+export async function setPushBadgePending(pending: boolean): Promise<void> {
+  await mutateBadgeState((current) => ({ ...current, pushPending: pending }));
 }
 
 /**
@@ -183,7 +213,6 @@ export async function markLastNotificationSync(at = new Date().toISOString()): P
  */
 export async function syncReadIdsFromDeviceState(): Promise<string[]> {
   const localIds = await loadLocalReadIds();
-  const localBadge = await ensureAppInstalledAt();
   try {
     const deviceId = await getOrCreateDeviceId();
     const remote = await fetchRemoteDeviceState(deviceId);
@@ -193,20 +222,28 @@ export async function syncReadIdsFromDeviceState(): Promise<string[]> {
     const mergedIds = uniqueIds([...localIds, ...remoteIds]);
     await saveLocalReadIds(mergedIds);
 
-    const mergedBadge: DeviceBadgeState = {
-      appInstalledAt: earlierIso(localBadge.appInstalledAt, remote.app_installed_at) || localBadge.appInstalledAt,
-      badgeClearedAt: laterIso(localBadge.badgeClearedAt, remote.badge_cleared_at),
-      lastSeenAt: laterIso(localBadge.lastSeenAt, remote.last_seen_at),
-      lastSyncAt: localBadge.lastSyncAt,
-      pushPending: localBadge.pushPending,
-    };
-    await saveLocalBadgeState(mergedBadge);
+    const mergedBadge = await mutateBadgeState((latest) => {
+      const badgeClearedAt = laterIso(latest.badgeClearedAt, remote.badge_cleared_at);
+      const remoteClearedLater =
+        !!remote.badge_cleared_at &&
+        badgeClearedAt === remote.badge_cleared_at &&
+        remote.badge_cleared_at !== latest.badgeClearedAt;
+      return {
+        ...latest,
+        appInstalledAt: latest.appInstalledAt || remote.app_installed_at || latest.appInstalledAt,
+        badgeClearedAt,
+        lastSeenAt: laterIso(latest.lastSeenAt, remote.last_seen_at),
+        unseenIds: remoteClearedLater ? [] : latest.unseenIds,
+        pushPending: remoteClearedLater ? false : latest.pushPending,
+      };
+    });
 
     const shouldUpsert =
       mergedIds.length !== remoteIds.length ||
       mergedIds.some((id) => !remoteIds.includes(id)) ||
       mergedBadge.appInstalledAt !== remote.app_installed_at ||
-      mergedBadge.badgeClearedAt !== (remote.badge_cleared_at ?? null);
+      mergedBadge.badgeClearedAt !== (remote.badge_cleared_at ?? null) ||
+      mergedBadge.lastSeenAt !== (remote.last_seen_at ?? null);
     if (shouldUpsert) {
       try {
         await upsertDeviceState({
@@ -234,21 +271,24 @@ export async function markReadIds(ids: string[]): Promise<string[]> {
   return next;
 }
 
-/** Mở chuông / đọc hết: xóa badge, ghi `badge_cleared_at` + `last_seen_at`. */
+/** Mở chuông / đọc hết: xóa badge, ghi `read_ids` + `badge_cleared_at` + `last_seen_at`. */
 export async function clearNotificationBadge(readIds: string[]): Promise<string[]> {
   const now = new Date().toISOString();
-  const current = await ensureAppInstalledAt();
-  const nextIds = await saveLocalReadIds(readIds);
-  await saveLocalBadgeState({
-    ...current,
-    badgeClearedAt: now,
-    lastSeenAt: now,
-    pushPending: false,
+  let nextIds: string[] = [];
+  const saved = await mutateBadgeState(async (current) => {
+    nextIds = await saveLocalReadIds(readIds);
+    return {
+      ...current,
+      badgeClearedAt: now,
+      lastSeenAt: now,
+      pushPending: false,
+      unseenIds: [],
+    };
   });
   try {
     await upsertDeviceState({
       read_ids: nextIds,
-      app_installed_at: current.appInstalledAt,
+      app_installed_at: saved.appInstalledAt,
       badge_cleared_at: now,
       last_seen_at: now,
     });

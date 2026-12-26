@@ -1,5 +1,4 @@
 import { Ionicons } from '@expo/vector-icons';
-import { router } from 'expo-router';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Pressable,
@@ -10,6 +9,7 @@ import {
 } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { BackButton } from '@/components/ui/BackButton';
 import { DailyForecastRow } from '@/components/weather/DailyForecastRow';
 import { HourlyForecastStrip } from '@/components/weather/HourlyForecastStrip';
 import { InlineAdCard } from '@/components/weather/InlineAdCard';
@@ -108,13 +108,13 @@ export function WeatherDetailScreen({ asTab = false }: { asTab?: boolean }) {
           {asTab ? (
             <View style={styles.iconBtn} />
           ) : (
-            <Pressable
+            <BackButton
+              label="Quay lại Trang chủ"
+              icon="chevron-back"
+              size={22}
               style={styles.iconBtn}
-              onPress={() => router.back()}
-              accessibilityRole="button"
-              accessibilityLabel="Quay lại Trang chủ">
-              <Ionicons name="chevron-back" size={22} color={Colors.primary} />
-            </Pressable>
+              accessibilityLabel="Quay lại Trang chủ"
+            />
           )}
           <AppText size={Type.title} weight="800" numberOfLines={1} style={styles.ward}>
             {location.displayName}

@@ -32,6 +32,7 @@ import {
 import { getOrCreateDeviceId } from '@/services/deviceId';
 import { ensureAppInstalledAt, loadLocalReadIds } from '@/services/deviceStateService';
 import {
+  commitNotificationBadge,
   computeBadgeCount,
   loadNotificationHistory,
   markAllNotificationsRead,
@@ -289,7 +290,7 @@ export const useAppStore = create<AppState>((set, get) => ({
     const notifications = await loadNotificationHistory(get().facilities, force);
     const readIds = await loadLocalReadIds();
     const visible = filterNotificationsBySettings(notifications, get().notificationSettings);
-    const badgeCount = await computeBadgeCount(visible, readIds);
+    const badgeCount = await commitNotificationBadge(notifications, visible, readIds);
     set({
       notifications: visible,
       readIds,

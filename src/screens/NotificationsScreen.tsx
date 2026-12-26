@@ -1,9 +1,9 @@
-import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
 import { useEffect } from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { BackButton } from '@/components/ui/BackButton';
 import { AppText } from '@/components/ui/AppText';
 import { Colors, Layout, Radius, Spacing } from '@/config/theme';
 import { useTabBarInset } from '@/hooks/useTabBarInset';
@@ -36,13 +36,7 @@ export function NotificationsScreen() {
     <SafeAreaView style={styles.safe} edges={['top']}>
       <View style={styles.phone}>
         <View style={styles.header}>
-          <Pressable
-            onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
-            hitSlop={8}
-            accessibilityRole="button"
-            accessibilityLabel="Quay lại">
-            <Ionicons name="chevron-back" size={24} color={Colors.primary} />
-          </Pressable>
+          <BackButton label="Quay lại" icon="chevron-back" size={22} hitSlop={8} />
           <AppText size={20} weight="800" color={Colors.primary} style={styles.title}>
             Thông báo
           </AppText>

@@ -20,12 +20,18 @@ const TABS: {
   { name: 'profile', label: 'Cá nhân', icon: 'person-outline', iconActive: 'person' },
 ];
 
+const FROSTED_GLASS_TINT = 'rgba(255, 255, 255, 0.65)';
+const FROSTED_BLUR = 'blur(20px) saturate(165%)';
+
 const WEB_BAR_STYLE =
   Platform.OS === 'web'
     ? ({
-        backgroundColor: 'rgba(255, 255, 255, 0.92)',
-        backdropFilter: 'blur(18px) saturate(160%)',
-        WebkitBackdropFilter: 'blur(18px) saturate(160%)',
+        backgroundColor: FROSTED_GLASS_TINT,
+        backdropFilter: FROSTED_BLUR,
+        WebkitBackdropFilter: FROSTED_BLUR,
+        borderTopWidth: 1,
+        borderTopColor: 'rgba(15, 23, 42, 0.08)',
+        ...Shadow.floating,
       } as const)
     : null;
 
@@ -33,18 +39,21 @@ function CustomTabBar({ state, navigateToTab }: BottomTabBarProps) {
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === 'web';
 
+  // Không lọc theo usePathname(): navigator (tabs) chỉ mount trên 5 màn gốc,
+  // còn màn phụ nằm ở Stack root nên tự động không render tab bar này.
   return (
     <View pointerEvents="box-none" style={[styles.dock, { paddingBottom: Math.max(insets.bottom, Spacing.sm) }]}>
       <View style={[styles.barShell, WEB_BAR_STYLE]}>
         {isWeb ? null : (
           <BlurView
-            intensity={Platform.OS === 'android' ? 90 : 80}
+            intensity={Platform.OS === 'android' ? 80 : 75}
             tint="light"
-            blurMethod={Platform.OS === 'android' ? 'dimezisBlurView' : undefined}
+            blurMethod={Platform.OS === 'android' ? 'dimezisBlurViewSdk31Plus' : undefined}
             style={StyleSheet.absoluteFill}
           />
         )}
-        <View style={[styles.barTint, isWeb ? styles.barTintWeb : styles.barTintNative]} />
+        {/* Một lớp phủ kính duy nhất, luôn nằm trên BlurView để không che mất hiệu ứng. */}
+        <View pointerEvents="none" style={[styles.barTint, isWeb ? styles.barTintWeb : styles.barTintNative]} />
         <View style={styles.bar}>
           {TABS.map((meta) => {
             const index = state.routes.findIndex((route) => route.name === meta.name);
@@ -106,6 +115,8 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     bottom: 0,
+    zIndex: 10,
+    elevation: 10,
     paddingHorizontal: Layout.screenPadding,
     alignItems: 'center',
   },
@@ -117,17 +128,17 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     borderWidth: StyleSheet.hairlineWidth,
     borderColor: 'rgba(15, 23, 42, 0.08)',
-    backgroundColor: Platform.OS === 'android' ? '#FFFFFF' : 'transparent',
+    backgroundColor: 'transparent',
     ...Shadow.floating,
   },
   barTint: {
     ...StyleSheet.absoluteFill,
   },
   barTintWeb: {
-    backgroundColor: '#FFFFFF',
+    backgroundColor: 'transparent',
   },
   barTintNative: {
-    backgroundColor: 'rgba(255, 255, 255, 0.94)',
+    backgroundColor: FROSTED_GLASS_TINT,
   },
   bar: {
     flex: 1,

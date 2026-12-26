@@ -1,7 +1,8 @@
 /**
  * Thông báo đẩy + lịch sử cục bộ.
- * - Native: expo-notifications (xin quyền, nhận push, badge, local khi có mục mới)
- * - Web: hiện trong danh sách chuông; Notification API nếu trình duyệt hỗ trợ
+ * - Mobile: badge chỉ khi nhận push thật, hoặc có mục mới sau lần đồng bộ trước
+ *   (bỏ qua tin cũ hơn `app_installed_at` và tin đã có ở lần đồng bộ đầu).
+ * - Web: giữ lịch sử trong chuông để xem nhanh, không bật chấm đỏ dồn từ tin đã gửi.
  * Ưu tiên snapshot GitHub `EXPO_PUBLIC_NOTIFICATIONS_SNAPSHOT_URL`, cache theo `updatedAt`.
  * Lọc `targetUnits` theo Địa điểm yêu thích và `audience` theo gói (mặc định free).
  */
@@ -17,8 +18,8 @@ import {
   clearNotificationBadge,
   isWebBadgeDisabled,
   loadBadgeState,
-  markLastNotificationSync,
   markReadIds,
+  mutateBadgeState,
   setPushBadgePending,
   syncReadIdsFromDeviceState,
 } from '@/services/deviceStateService';
@@ -61,14 +62,6 @@ if (Platform.OS !== 'web') {
       shouldShowList: true,
     }),
   });
-}
-
-function uniqueIds(ids: string[]): string[] {
-  return [...new Set(ids.filter(Boolean))];
-}
-
-async function saveIdList(key: string, ids: string[]): Promise<void> {
-  await storageSetJson(key, uniqueIds(ids));
 }
 
 export async function loadUserPlan(): Promise<UserPlan> {
@@ -193,41 +186,6 @@ async function syncNativeBadge(count: number): Promise<void> {
   }
 }
 
-async function presentIncoming(items: AppNotification[]): Promise<void> {
-  const presented = await storageGetJson<string[]>(StorageKeys.notificationPresentedIds);
-  const currentIds = items.map((item) => item.id);
-
-  if (!Array.isArray(presented)) {
-    await saveIdList(StorageKeys.notificationPresentedIds, currentIds);
-    return;
-  }
-
-  const known = new Set(presented);
-  const fresh = items.filter((item) => !item.read && !known.has(item.id));
-  await saveIdList(StorageKeys.notificationPresentedIds, [...presented, ...currentIds]);
-  if (!fresh.length) return;
-
-  for (const item of fresh) {
-    if (Platform.OS === 'web') {
-      // Web chỉ xem lịch sử trong chuông, không đẩy Notification trình duyệt.
-      continue;
-    }
-
-    try {
-      await Notifications.scheduleNotificationAsync({
-        content: {
-          title: item.title,
-          body: item.body,
-          data: { url: item.deepLink || '/notifications' },
-        },
-        trigger: null,
-      });
-    } catch {
-      // quyền hoặc nền tảng không hỗ trợ local notification
-    }
-  }
-}
-
 function filterSnapshotItems(
   snapshot: NotificationSnapshotFile,
   facilities: Facility[],
@@ -244,10 +202,60 @@ function filterSnapshotItems(
   return dedupeById(mapped);
 }
 
-async function applyBadge(items: AppNotification[], readIds: string[]): Promise<number> {
-  const count = await computeBadgeCount(items, readIds);
+/**
+ * Ghi nhận snapshot hiện tại.
+ * Lần đầu (chưa có id đã đồng bộ): chỉ lưu mốc, không bật badge cho tin đã gửi từ trước.
+ * Các lần sau: id mới, sau `app_installed_at` và sau lúc xóa badge, mới vào unseen.
+ */
+async function absorbNotificationSync(
+  allItems: AppNotification[],
+  readIds: string[],
+  visibleIds: Set<string>,
+): Promise<void> {
+  const read = new Set(readIds);
+  await mutateBadgeState((state) => {
+    const installedAt = Date.parse(state.appInstalledAt);
+    const clearedAt = Math.max(
+      state.badgeClearedAt ? Date.parse(state.badgeClearedAt) : 0,
+      state.lastSeenAt ? Date.parse(state.lastSeenAt) : 0,
+    );
+    const synced = new Set(state.syncedIds);
+    const baseline = synced.size === 0;
+    const unseen = new Set(state.unseenIds.filter((id) => !read.has(id)));
+
+    for (const item of allItems) {
+      const createdAt = Date.parse(item.createdAt);
+      const beforeInstall =
+        Number.isFinite(installedAt) && Number.isFinite(createdAt) && createdAt < installedAt;
+      const alreadyCleared = clearedAt > 0 && Number.isFinite(createdAt) && createdAt <= clearedAt;
+      const isNew = !synced.has(item.id);
+      synced.add(item.id);
+      if (!Number.isFinite(createdAt) || read.has(item.id) || beforeInstall || alreadyCleared) {
+        unseen.delete(item.id);
+        continue;
+      }
+      if (!baseline && isNew && visibleIds.has(item.id)) unseen.add(item.id);
+    }
+
+    return {
+      ...state,
+      syncedIds: [...synced],
+      unseenIds: [...unseen],
+      lastSyncAt: new Date().toISOString(),
+    };
+  });
+}
+
+/** Mobile: cập nhật unseen + badge hệ thống. Web: không chấm đỏ. */
+export async function commitNotificationBadge(
+  allItems: AppNotification[],
+  visibleItems: AppNotification[],
+  readIds: string[],
+): Promise<number> {
+  if (isWebBadgeDisabled()) return 0;
+  await absorbNotificationSync(allItems, readIds, new Set(visibleItems.map((item) => item.id)));
+  const count = await computeBadgeCount(visibleItems, readIds);
   await syncNativeBadge(count);
-  await markLastNotificationSync();
   return count;
 }
 
@@ -261,9 +269,7 @@ export async function loadNotificationHistory(
   if (Env.notificationsSnapshotUrl) {
     const snapshot = await loadNotificationSnapshot(force);
     const items = snapshot ? filterSnapshotItems(snapshot, facilities, plan, readIds) : [];
-    await presentIncoming(items);
     await saveNotificationHistory(items);
-    await applyBadge(items, [...readIds]);
     return items;
   }
 
@@ -280,7 +286,6 @@ export async function loadNotificationHistory(
           items.map((item) => ({ ...item, read: readIds.has(item.id) })),
         );
         await storageSetJson(StorageKeys.notifications, merged);
-        await applyBadge(merged, [...readIds]);
         return merged;
       }
     } catch {
@@ -291,11 +296,9 @@ export async function loadNotificationHistory(
   if (!local.length) {
     const seeded = SEED_NOTIFICATIONS.map((item) => ({ ...item, read: readIds.has(item.id) }));
     await storageSetJson(StorageKeys.notifications, seeded);
-    await applyBadge(seeded, [...readIds]);
     return seeded;
   }
   const restored = local.map((item) => ({ ...item, read: readIds.has(item.id) }));
-  await applyBadge(restored, [...readIds]);
   return restored;
 }
 
@@ -344,13 +347,7 @@ export async function notePushReceived(): Promise<number> {
 
 export async function registerForPushNotifications(): Promise<string | null> {
   try {
-    if (Platform.OS === 'web') {
-      if (typeof window !== 'undefined' && 'Notification' in window) {
-        const permission = await window.Notification.requestPermission();
-        return permission === 'granted' ? 'web-notification' : null;
-      }
-      return null;
-    }
+    if (Platform.OS === 'web') return null;
 
     if (!Device.isDevice && Platform.OS !== 'android') {
       // Simulator iOS thường không nhận push thật
@@ -403,24 +400,33 @@ export function unreadCount(items: AppNotification[], readIds: string[] = []): n
   return items.filter((item) => !read.has(item.id)).length;
 }
 
-/** Badge chuông: Web luôn 0. Mobile bỏ qua tin trước `app_installed_at` / `badge_cleared_at`. */
+/**
+ * Badge chuông.
+ * Web luôn 0. Mobile = số unseen còn lại, hoặc ít nhất 1 nếu listener push vừa nhận.
+ * Unseen chỉ gồm tin mới sau lần đồng bộ trước và không cũ hơn `app_installed_at`.
+ */
 export async function computeBadgeCount(items: AppNotification[], readIds: string[] = []): Promise<number> {
   if (isWebBadgeDisabled()) return 0;
   const state = await loadBadgeState();
   const read = new Set(readIds);
   const installedAt = Date.parse(state.appInstalledAt);
-  const clearedAt = state.badgeClearedAt ? Date.parse(state.badgeClearedAt) : 0;
-  const eligible = items.filter((item) => {
-    if (read.has(item.id)) return false;
+  const clearedAt = Math.max(
+    state.badgeClearedAt ? Date.parse(state.badgeClearedAt) : 0,
+    state.lastSeenAt ? Date.parse(state.lastSeenAt) : 0,
+  );
+  const byId = new Map(items.map((item) => [item.id, item]));
+  const unseen = state.unseenIds.filter((id) => {
+    if (read.has(id)) return false;
+    const item = byId.get(id);
+    if (!item) return false;
     const createdAt = Date.parse(item.createdAt);
     if (!Number.isFinite(createdAt)) return false;
     if (Number.isFinite(installedAt) && createdAt < installedAt) return false;
     if (clearedAt && createdAt <= clearedAt) return false;
     return true;
   });
-
-  if (state.pushPending) return Math.max(eligible.length, 1);
-  return eligible.length;
+  if (state.pushPending) return Math.max(unseen.length, 1);
+  return unseen.length;
 }
 
 export function notificationDeepLink(data: unknown): string | null {

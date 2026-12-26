@@ -1,5 +1,4 @@
 import { Ionicons } from '@expo/vector-icons';
-import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import {
   ActivityIndicator,
@@ -14,6 +13,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { EvnspcPortalModal } from '@/components/EvnspcPortalModal';
+import { BackButton } from '@/components/ui/BackButton';
 import { AppText } from '@/components/ui/AppText';
 import {
   FREE_FAVORITE_LIMIT_MESSAGE,
@@ -89,9 +89,7 @@ export function TrackedSitesScreen() {
     <SafeAreaView style={styles.safe} edges={['top']}>
       <View style={styles.phone}>
         <View style={styles.header}>
-          <Pressable onPress={() => router.back()} hitSlop={8} accessibilityRole="button" accessibilityLabel="Quay lại">
-            <Ionicons name="chevron-back" size={24} color={Colors.primary} />
-          </Pressable>
+          <BackButton label="Quay lại" icon="chevron-back" size={24} />
           <AppText size={18} weight="800" color={Colors.primary}>
             Địa điểm yêu thích
           </AppText>

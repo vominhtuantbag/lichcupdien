@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { BackButton } from '@/components/ui/BackButton';
 import { Linking, Platform, Pressable, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -20,11 +20,7 @@ export function AdminNotificationsScreen() {
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
       <View style={styles.phone}>
-        <Pressable onPress={() => router.back()} hitSlop={8} accessibilityRole="button" accessibilityLabel="Quay lại">
-          <AppText color={Colors.primary} weight="700">
-            Quay lại
-          </AppText>
-        </Pressable>
+        <BackButton label="Quay lại" icon="arrow-back" size={16} hitSlop={8} />
         <AppText size={20} weight="800" color={Colors.primary}>
           Admin · Lên lịch thông báo
         </AppText>
@@ -53,13 +49,12 @@ const styles = StyleSheet.create({
     maxWidth: Layout.maxContentWidth,
     alignSelf: 'center',
     padding: Spacing.lg,
-    gap: 12,
+    gap: Spacing.md,
   },
   btn: {
     backgroundColor: Colors.primaryDark,
     borderRadius: Radius.md,
-    paddingVertical: 12,
-    paddingHorizontal: 16,
+    padding: Spacing.md,
     alignItems: 'center',
   },
 });
