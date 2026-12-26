@@ -1,5 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
-import { BlurView } from 'expo-blur';
+import { BlurView, BlurTargetView } from 'expo-blur';
+import { useRef, type ComponentRef } from 'react';
 import { Tabs, type BottomTabBarProps } from 'expo-router/js-tabs';
 import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -22,6 +23,7 @@ const TABS: {
 
 const FROSTED_GLASS_TINT = 'rgba(255, 255, 255, 0.65)';
 const FROSTED_BLUR = 'blur(20px) saturate(165%)';
+const FROSTED_BORDER = 'rgba(15, 23, 42, 0.08)';
 
 const WEB_BAR_STYLE =
   Platform.OS === 'web'
@@ -30,7 +32,7 @@ const WEB_BAR_STYLE =
         backdropFilter: FROSTED_BLUR,
         WebkitBackdropFilter: FROSTED_BLUR,
         borderTopWidth: 1,
-        borderTopColor: 'rgba(15, 23, 42, 0.08)',
+        borderTopColor: FROSTED_BORDER,
         ...Shadow.floating,
       } as const)
     : null;
@@ -38,22 +40,30 @@ const WEB_BAR_STYLE =
 function CustomTabBar({ state, navigateToTab }: BottomTabBarProps) {
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === 'web';
+  const isAndroid = Platform.OS === 'android';
+  const blurTargetRef = useRef<ComponentRef<typeof View> | null>(null);
 
   // Không lọc theo usePathname(): navigator (tabs) chỉ mount trên 5 màn gốc,
   // còn màn phụ nằm ở Stack root nên tự động không render tab bar này.
   return (
     <View pointerEvents="box-none" style={[styles.dock, { paddingBottom: Math.max(insets.bottom, Spacing.sm) }]}>
+      <BlurTargetView
+        ref={blurTargetRef}
+        pointerEvents="none"
+        style={[styles.blurTarget, { paddingBottom: Math.max(insets.bottom, Spacing.sm) }]}
+      />
       <View style={[styles.barShell, WEB_BAR_STYLE]}>
         {isWeb ? null : (
           <BlurView
-            intensity={Platform.OS === 'android' ? 80 : 75}
-            tint="light"
-            blurMethod={Platform.OS === 'android' ? 'dimezisBlurViewSdk31Plus' : undefined}
+            blurTarget={isAndroid ? blurTargetRef : undefined}
+            intensity={isAndroid ? 80 : 75}
+            blurMethod={isAndroid ? 'dimezisBlurViewSdk31Plus' : undefined}
             style={StyleSheet.absoluteFill}
           />
         )}
-        {/* Một lớp phủ kính duy nhất, luôn nằm trên BlurView để không che mất hiệu ứng. */}
+        {/* Lớp phủ kính 65% duy nhất, nằm trên BlurView; không dùng tint riêng của expo-blur. */}
         <View pointerEvents="none" style={[styles.barTint, isWeb ? styles.barTintWeb : styles.barTintNative]} />
+        <View style={[styles.barTopBorder, isWeb && styles.barTopBorderWeb]} />
         <View style={styles.bar}>
           {TABS.map((meta) => {
             const index = state.routes.findIndex((route) => route.name === meta.name);
@@ -120,6 +130,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.screenPadding,
     alignItems: 'center',
   },
+  blurTarget: {
+    ...StyleSheet.absoluteFill,
+  },
   barShell: {
     width: '100%',
     maxWidth: Layout.maxContentWidth,
@@ -127,7 +140,7 @@ const styles = StyleSheet.create({
     borderRadius: Radius.xl,
     overflow: 'hidden',
     borderWidth: StyleSheet.hairlineWidth,
-    borderColor: 'rgba(15, 23, 42, 0.08)',
+    borderColor: FROSTED_BORDER,
     backgroundColor: 'transparent',
     ...Shadow.floating,
   },
@@ -139,6 +152,17 @@ const styles = StyleSheet.create({
   },
   barTintNative: {
     backgroundColor: FROSTED_GLASS_TINT,
+  },
+  barTopBorder: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    height: StyleSheet.hairlineWidth,
+    backgroundColor: FROSTED_BORDER,
+  },
+  barTopBorderWeb: {
+    display: 'none',
   },
   bar: {
     flex: 1,
