@@ -1,9 +1,25 @@
 {
   "ok": true,
   "source": "github-snapshot",
-  "updatedAt": "2026-12-26T01:21:19+07:00",
-  "count": 93,
+  "updatedAt": "2026-12-26T09:47:35+07:00",
+  "count": 94,
   "items": [
+    {
+      "id": "auto-outage-dien-luc-ben-luc-2026-12-26",
+      "title": "Hôm nay cúp điện · ĐIỆN LỰC BẾN LỨC",
+      "body": "ĐIỆN LỰC BẾN LỨC có lịch ngừng cung cấp điện: 07:30 - 13:00.",
+      "targetUnits": [
+        "ĐIỆN LỰC BẾN LỨC"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-26T09:47:35+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-26T09:47:35+07:00",
+      "channel": "outage",
+      "date": "2026-12-26"
+    },
     {
       "id": "auto-outage-dien-luc-dong-xoai-2026-12-26",
       "title": "Hôm nay cúp điện · Điện lực Đồng Xoài",

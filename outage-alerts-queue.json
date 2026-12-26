@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:51:05.203Z",
+  "updatedAt": "2026-12-26T09:47:35+07:00",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -5406,8 +5406,9 @@
       "endTime": "17:00",
       "area": "Mất điện một phần phường Long Khánh, một phần phường Xuân Lập, thành phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Kh-nh-2026-12-29-07-30-11-30",
@@ -5630,8 +5631,9 @@
       "endTime": "13:00",
       "area": "Một phần Khu phố Long Tân, phường Nhơn Trạch",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-26-08-00-14-00",
@@ -5646,8 +5648,9 @@
       "endTime": "14:00",
       "area": "Một phần Khu phố Long Tân, phường Nhơn Trạch",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-26-08-00-14-30",
@@ -5662,8 +5665,9 @@
       "endTime": "14:30",
       "area": "Một phần Khu phố Long Tân, phường Nhơn Trạch",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-26-09-00-15-00",
@@ -5678,8 +5682,9 @@
       "endTime": "15:00",
       "area": "Một phần ấp Phú Hữu, xã Đại Phước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-27-08-00-14-00",
@@ -5726,8 +5731,9 @@
       "endTime": "16:00",
       "area": "Một phần ấp Bùi Chu thuộc xã Bình Minh, TP. Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-28-07-00-17-00",
@@ -6238,8 +6244,9 @@
       "endTime": "17:00",
       "area": "Ấp Mới 2, xã Mỹ Hạnh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-H-A-2026-12-30-08-00-12-00",
@@ -6382,8 +6389,9 @@
       "endTime": "13:00",
       "area": "Khách hàng trong CDC Ấp 4 Lương Bình, cty Huỳnh Phú Thịnh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-B-N-L-C-2026-12-30-08-00-11-30",
@@ -7246,8 +7254,9 @@
       "endTime": "12:00",
       "area": "Một phần ấp Hội Yên xã Mỏ Cày",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.202Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.202Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-30-08-00-13-00",
@@ -8590,8 +8599,9 @@
       "endTime": "17:00",
       "area": "Xã Núi Cấm tỉnh An Giang.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.203Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.203Z",
+      "sentAt": "2026-12-26T09:47:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-An-Ph-2026-12-30-08-00-17-00",
