@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:48:03+07:00",
+  "updatedAt": "2026-12-27T21:16:01.537Z",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -10477,6 +10477,118 @@
       "changeType": "new",
       "status": "queued",
       "createdAt": "2026-12-26T20:39:19.233Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Kh-nh-2026-12-30-07-00-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Khánh|2026-12-30|07:00|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Khánh",
+      "targetUnits": [
+        "Điện lực Long Khánh"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:00",
+      "endTime": "17:00",
+      "area": "Mất điện một phần phường Bảo Vinh, thành phố Đồng Nai.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-27T21:16:01.536Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Kh-nh-2027-01-01-07-00-13-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Khánh|2027-01-01|07:00|13:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Khánh",
+      "targetUnits": [
+        "Điện lực Long Khánh"
+      ],
+      "date": "2027-01-01",
+      "startTime": "07:00",
+      "endTime": "13:00",
+      "area": "- Mất điện khách hàng Công Ty TNHH Ever Young",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-27T21:16:01.537Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-ng-Bom-2026-12-28-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trảng Bom|2026-12-28|08:00|16:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trảng Bom",
+      "targetUnits": [
+        "Điện lực Trảng Bom"
+      ],
+      "date": "2026-12-28",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần các ấp Cây Gáo, ấp Tân Lập, ấp Thanh Bình, ấp Bàu Hàm, ấp Sông Thao thuộc xã Bàu Hàm, TP. Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-27T21:16:01.537Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-ng-Bom-2026-12-28-08-00-08-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trảng Bom|2026-12-28|08:00|08:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trảng Bom",
+      "targetUnits": [
+        "Điện lực Trảng Bom"
+      ],
+      "date": "2026-12-28",
+      "startTime": "08:00",
+      "endTime": "08:30",
+      "area": "Một phần các ấp Tây Hoà Hoà, ấp Trung Hoà thuộc xã Hưng Thịnh, TP. Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-27T21:16:01.537Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-ng-Bom-2026-12-28-15-30-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trảng Bom|2026-12-28|15:30|16:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trảng Bom",
+      "targetUnits": [
+        "Điện lực Trảng Bom"
+      ],
+      "date": "2026-12-28",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "area": "Một phần các ấp Tây Hoà Hoà, ấp Trung Hoà thuộc xã Hưng Thịnh, TP. Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-27T21:16:01.537Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-B-N-L-C-2026-12-30-18-10-18-30",
+      "dedupeKey": "Công ty Điện lực Tây Ninh|ĐIỆN LỰC BẾN LỨC|2026-12-30|18:10|18:30",
+      "company": "Công ty Điện lực Tây Ninh",
+      "unit": "ĐIỆN LỰC BẾN LỨC",
+      "targetUnits": [
+        "ĐIỆN LỰC BẾN LỨC"
+      ],
+      "date": "2026-12-30",
+      "startTime": "18:10",
+      "endTime": "18:30",
+      "area": "Một phần Ấp 3A, 3B, 4 Phước Lợi xã Mỹ Yên và một phần ấp 9 xã Rạch Kiến",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-27T21:16:01.537Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-28-03-53-07-50",
+      "dedupeKey": "Công ty Điện lực TP Cần Thơ|Điện lực Nhu Gia|2026-12-28|03:53|07:50",
+      "company": "Công ty Điện lực TP Cần Thơ",
+      "unit": "Điện lực Nhu Gia",
+      "targetUnits": [
+        "Điện lực Nhu Gia"
+      ],
+      "date": "2026-12-28",
+      "startTime": "03:53",
+      "endTime": "07:50",
+      "area": "Khu vực Châu Thành, phường Mỹ Xuyên, thành phố Cần Thơ.",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-27T21:16:01.537Z"
     }
   ]
 }
