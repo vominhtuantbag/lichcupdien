@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:18:17+07:00",
+  "updatedAt": "2026-12-28T00:48:03+07:00",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -510,8 +510,9 @@
       "endTime": "07:30",
       "area": "Một phần ấp Phước Thọ, xã Phước An, TP Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-28-08-00-14-30",
@@ -526,8 +527,9 @@
       "endTime": "14:30",
       "area": "Một phần Khu phố Phú Hội - phường Nhơn Trạch, TP Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-28-08-00-11-30",
@@ -542,8 +544,9 @@
       "endTime": "11:30",
       "area": "Một phần Khu phố Phú Hội - phường Nhơn Trạch, TP Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-C-m-M-2026-12-29-07-00-17-00",
@@ -3567,8 +3570,9 @@
       "endTime": "11:00",
       "area": "Một phần phường Long Xuyên (khu vực từ đèn Bốn Ngọn đến trường Nguyễn Trãi) - Tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Long-Xuy-n-2026-12-28-13-00-17-00",
@@ -3583,8 +3587,9 @@
       "endTime": "17:00",
       "area": "Một phần phường Long Xuyên (một phần khu vực Kênh Đào) - Tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Long-Xuy-n-2026-12-29-08-00-13-00",
@@ -5754,8 +5759,9 @@
       "endTime": "17:00",
       "area": "Một phần khu vực phường Long Bình, Long Hưng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-29-07-00-17-00",
@@ -8783,8 +8789,9 @@
       "endTime": "17:00",
       "area": "Ấp Minh Tiến, xã U Minh Thượng, tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.203Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.203Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-U-Minh-Th-ng-2026-12-29-07-30-13-00",
@@ -9136,8 +9143,9 @@
       "endTime": "14:00",
       "area": "Một phần Khu phố Phú Thạnh, Phường Nhơn Trạch",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-28-09-00-15-00",
@@ -9152,8 +9160,9 @@
       "endTime": "15:00",
       "area": "Một phần ấp Bà Trường, xã Phước An",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-28T00:48:03+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-29-08-00-14-00",
