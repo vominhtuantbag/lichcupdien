@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:42:00+07:00",
+  "updatedAt": "2026-12-29T04:59:24+07:00",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -14,8 +14,9 @@
       "endTime": "08:10",
       "area": "Một phần KP Tân Đồng phường Bình Phước tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.585Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.585Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-08-15-08-55",
@@ -30,8 +31,9 @@
       "endTime": "08:55",
       "area": "Một phần KP Tân Đồng phường Bình Phước tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.585Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.585Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-09-00-09-40",
@@ -46,8 +48,9 @@
       "endTime": "09:40",
       "area": "Một phần KP Tân Đồng phường Bình Phước tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.585Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.585Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-10-00-10-50",
@@ -62,8 +65,9 @@
       "endTime": "10:50",
       "area": "Một phần KP Tân Đồng phường Bình Phước tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.585Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.585Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-10-55-11-35",
@@ -78,8 +82,9 @@
       "endTime": "11:35",
       "area": "Một phần KP Tân Thiện phường Bình Phước tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-13-15-14-00",
@@ -94,8 +99,9 @@
       "endTime": "14:00",
       "area": "Một phần KP Tân Thiện phường Bình Phước tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-14-20-15-00",
@@ -110,8 +116,9 @@
       "endTime": "15:00",
       "area": "Một phần KP 2 phường Đồng Xoài tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-15-05-15-45",
@@ -126,8 +133,9 @@
       "endTime": "15:45",
       "area": "Một phần KP tân Phú 2, Tân Phú 3 phường Bình Phước tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-16-00-16-40",
@@ -142,8 +150,9 @@
       "endTime": "16:40",
       "area": "Một phần Kp Tiến Hưng 3 phường BÌnh Phước tp Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-00-08-50",
@@ -158,8 +167,9 @@
       "endTime": "08:50",
       "area": "Một khách hàng Phạm Văn Chiến, xã Phước Sơn, thành phố Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-09-00-09-50",
@@ -174,8 +184,9 @@
       "endTime": "09:50",
       "area": "Một phần xã Phước Sơn, thành phố Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-00-10-50",
@@ -190,8 +201,9 @@
       "endTime": "10:50",
       "area": "Một phần xã Phước Sơn, thành phố Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-11-00-11-40",
@@ -206,8 +218,9 @@
       "endTime": "11:40",
       "area": "Một phần xã Phước Sơn, thành phố Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-13-10-13-50",
@@ -222,8 +235,9 @@
       "endTime": "13:50",
       "area": "Một phần xã Phước Sơn, thành phố Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-15-00-16-30",
@@ -238,8 +252,9 @@
       "endTime": "16:30",
       "area": "Một phần xã Phước Sơn, thành phố Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-n-Bi-n-2026-12-29-08-00-13-00",
@@ -254,8 +269,9 @@
       "endTime": "13:00",
       "area": "một phần P.Tam Hiệp, TP.Đồng Nai – Khu vực P.Tân Mai trước đây",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-n-Bi-n-2026-12-29-08-00-08-30",
@@ -270,8 +286,9 @@
       "endTime": "08:30",
       "area": "Một phần P.Tân Triều – TP.Đồng Nai – Khu vực P.Tân Phong trước đây) - Di dời trụ điện trung thế theo đề nghị của khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-n-Bi-n-2026-12-29-08-00-15-00",
@@ -286,8 +303,9 @@
       "endTime": "15:00",
       "area": "Mất điện một phần P.Tân Triều – TP.Đồng Nai – Khu vực P.Tân Phong",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-D-u-Gi-y-2026-12-29-07-00-17-30",
@@ -302,8 +320,9 @@
       "endTime": "17:30",
       "area": "Một phần Ấp Đức Long, Bạch Lâm xã Thống Nhất; một phần các Ấp Võ Dõng, Đông Kim, Quang Trung, Gia yên thuộc Xã Gia kiệm - thành phố Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-An-2026-12-29-06-30-16-30",
@@ -318,8 +337,9 @@
       "endTime": "16:30",
       "area": "Một phần khu phố Mã Đà, phường Trị An, TP Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-An-2026-12-29-08-00-16-00",
@@ -334,8 +354,9 @@
       "endTime": "16:00",
       "area": "Một phần khu phố Bình Long, phường Tân Triều, TP Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-An-2026-12-29-13-00-16-30",
@@ -350,8 +371,9 @@
       "endTime": "16:30",
       "area": "Một phần khu phố Vĩnh An 2, phường Trị An, TP Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-29-08-45-10-45",
@@ -366,8 +388,9 @@
       "endTime": "10:45",
       "area": "Một phần ấp Xuân Tiến-xã Xuân Phú",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-29-13-00-14-00",
@@ -382,8 +405,9 @@
       "endTime": "14:00",
       "area": "Một phần ấp Trung Hưng - phường Xuân Lộc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-29-14-45-15-45",
@@ -398,8 +422,9 @@
       "endTime": "15:45",
       "area": "Một phần khu phố Thọ Lộc- phường Xuân Lộc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-29-07-00-16-30",
@@ -414,8 +439,9 @@
       "endTime": "16:30",
       "area": "Một phần Ấp Tam Bung, cây xăng, thống nhất - xã Thống Nhất - TP. Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-29-08-00-15-15",
@@ -430,8 +456,9 @@
       "endTime": "15:15",
       "area": "Một phần ấp Phú Vinh - xã Phú Vinh (tương ứng với một phần ấp 1 cũ). Khu vực trên hiện đang nhận điện từ Trạm biến áp Phú Tân 24.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-29-10-00-12-00",
@@ -446,8 +473,9 @@
       "endTime": "12:00",
       "area": "Một phần Ấp Gia Canh - Xã Định Quán. Các khu vực trên hiện đang nhận điện từ trạm biến áp Gia Canh 3.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-29-10-15-13-45",
@@ -462,8 +490,9 @@
       "endTime": "13:45",
       "area": "Một phần ấp Suối Nho - xã Xuân Bắc (tương ứng với một phần ấp 5 cũ).",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-nh-Qu-n-2026-12-29-13-15-15-30",
@@ -478,8 +507,9 @@
       "endTime": "15:30",
       "area": "Một phần Khu phố 4 - Phường Tân Phú (tương ứng với Khu phố Thọ Lâm 2 cũ). Các khu vực trên hiện đang nhận điện từ trạm biến áp Phú Thanh 6A.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-29-07-00-17-00",
@@ -494,8 +524,9 @@
       "endTime": "17:00",
       "area": "Thành phố Đồng Nai: Một phần khu phố Long An - phường Long Thành; một phần ấp Đất Mới Bà Ký - xã Long Phước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-28-07-00-07-30",
@@ -561,8 +592,9 @@
       "endTime": "17:00",
       "area": "Ấp Nam Hà, Xã Xuân Định, Thành phố Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Tuy-Phong-2026-12-29-06-30-07-00",
@@ -577,8 +609,9 @@
       "endTime": "07:00",
       "area": "Một phần Thôn Vĩnh Tân, xã Vĩnh Hảo",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Tuy-Phong-2026-12-29-07-00-16-00",
@@ -593,8 +626,9 @@
       "endTime": "16:00",
       "area": "Thôn Vĩnh Sơn, Vĩnh Hải, Vĩnh Tân, xã Vĩnh Hảo",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Tuy-Phong-2026-12-29-08-00-12-00",
@@ -609,8 +643,9 @@
       "endTime": "12:00",
       "area": "Khu vực Hiệp Đức, xã Phan Rí Cửa",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Tuy-Phong-2026-12-29-17-00-17-30",
@@ -625,8 +660,9 @@
       "endTime": "17:30",
       "area": "Một phần Thôn Vĩnh Tân, xã Vĩnh Hảo",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-H-m-T-n-2026-12-29-07-00-17-00",
@@ -641,8 +677,9 @@
       "endTime": "17:00",
       "area": "Xã Hàm Tân",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-La-Gi-2026-12-29-08-00-11-30",
@@ -657,8 +694,9 @@
       "endTime": "11:30",
       "area": "Khu vực cầu Tân Lý - Phường La Gi - Tỉnh Lâm Đồng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-La-Gi-2026-12-29-14-30-17-00",
@@ -673,8 +711,9 @@
       "endTime": "17:00",
       "area": "Một phần đường Cách Mạng Tháng Tám - Phường La Gi - Tỉnh Lâm Đồng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-c-B-nh-2026-12-29-08-00-08-40",
@@ -689,8 +728,9 @@
       "endTime": "08:40",
       "area": "Mất điện khách hàng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-c-B-nh-2026-12-29-08-40-09-10",
@@ -705,8 +745,9 @@
       "endTime": "09:10",
       "area": "Mất điện khách hàng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-c-B-nh-2026-12-29-09-10-09-50",
@@ -721,8 +762,9 @@
       "endTime": "09:50",
       "area": "Mất điện khách hàng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-c-B-nh-2026-12-29-10-00-10-30",
@@ -737,8 +779,9 @@
       "endTime": "10:30",
       "area": "Mất điện khách hàng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-c-B-nh-2026-12-29-10-30-11-00",
@@ -753,8 +796,9 @@
       "endTime": "11:00",
       "area": "Mất điện khách hàng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-c-B-nh-2026-12-29-10-30-11-30",
@@ -769,8 +813,9 @@
       "endTime": "11:30",
       "area": "Mất điện khách hàng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-c-B-nh-2026-12-29-11-00-11-30",
@@ -785,8 +830,9 @@
       "endTime": "11:30",
       "area": "Mất điện khách hàng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-n-D-ng-2026-12-29-08-00-11-30",
@@ -801,8 +847,9 @@
       "endTime": "11:30",
       "area": "Một phần các thôn Lạc Lâm",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-n-D-ng-2026-12-29-08-00-16-00",
@@ -817,8 +864,9 @@
       "endTime": "16:00",
       "area": "Một phần các thôn Suối Thông C, Lạc Nghiệp thuộc xã Đơn Dương.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-n-D-ng-2026-12-29-08-00-16-30",
@@ -833,8 +881,9 @@
       "endTime": "16:30",
       "area": "Một phần thôn Nghĩa Hiệp 1 thuộc xã Ka Đô.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-C-t-Ti-n-2026-12-29-08-00-11-00",
@@ -849,8 +898,9 @@
       "endTime": "11:00",
       "area": "Toàn bộ thôn Phi Sar, Phi Nao xã Cát Tiên 3",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-o-L-m-2026-12-29-05-00-16-00",
@@ -865,8 +915,9 @@
       "endTime": "16:00",
       "area": "Mỏ tuyển Công ty TNHH Nhôm Lâm Đồng, Công ty CP Itasco",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-o-L-m-2026-12-29-08-30-16-00",
@@ -881,8 +932,9 @@
       "endTime": "16:00",
       "area": "Các thôn: Thôn 3 lộc An, thôn 9 Lộc Đức, xã Bảo Lâm 2",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-R-L-p-2026-12-29-08-00-16-00",
@@ -897,8 +949,9 @@
       "endTime": "16:00",
       "area": "Một phần xã Kiến Đức Tỉnh Lâm Đồng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-C-J-t-2026-12-29-08-00-16-00",
@@ -913,8 +966,9 @@
       "endTime": "16:00",
       "area": "Một phần Thôn 5, xã Đăk Wil, tỉnh Lâm Đồng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-C-J-t-2026-12-29-11-00-15-00",
@@ -929,8 +983,9 @@
       "endTime": "15:00",
       "area": "Công ty TNHH chăn nuôi Khôi Dương",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2026-12-29-08-00-11-30",
@@ -945,8 +1000,9 @@
       "endTime": "11:30",
       "area": "Thôn Đắk Tâm, xã Thuận An, tỉnh Lâm Đồng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Kr-ng-N-2026-12-29-08-00-16-00",
@@ -961,8 +1017,9 @@
       "endTime": "16:00",
       "area": "Xã Quảng Phú: Thôn Đức Xuyên (một phần)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Song-2026-12-29-07-30-15-30",
@@ -977,8 +1034,9 @@
       "endTime": "15:30",
       "area": "Khách hàng Đinh Văn Cư tại Thôn 11, Xã Đức An, Tỉnh Lâm Đồng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Tuy-c-2026-12-29-08-00-16-00",
@@ -993,8 +1051,9 @@
       "endTime": "16:00",
       "area": "thuế tỉnh Lâm Đồng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-NINH-2026-12-29-08-00-17-00",
@@ -1009,8 +1068,9 @@
       "endTime": "17:00",
       "area": "Khu phố 5 phường Tân Ninh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-G-D-U-2026-12-29-07-30-17-00",
@@ -1025,8 +1085,9 @@
       "endTime": "17:00",
       "area": "Hà Văn Thông Lê Thế Toàn Nguyễn Thị Kim Thảo Trường Tiểu học Bến Đình Khu phố Phước Đức B phường Gia Lộc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.586Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.586Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-TR-NG-B-NG-2026-12-29-07-30-16-30",
@@ -1041,8 +1102,9 @@
       "endTime": "16:30",
       "area": "Ấp Thuận Lợi xã Hưng Thuận",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-CH-U-2026-12-29-08-00-16-00",
@@ -1057,8 +1119,9 @@
       "endTime": "16:00",
       "area": "Ấp Tân Khai xã Tân Lập",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-D-NG-MINH-CH-U-2026-12-29-08-00-17-00",
@@ -1073,8 +1136,9 @@
       "endTime": "17:00",
       "area": "Ấp Láng, Khởi Nghĩa, Khởi An xã Cầu Khởi",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-29-08-30-09-30",
@@ -1089,8 +1153,9 @@
       "endTime": "09:30",
       "area": "Nguyễn Thành Trung",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-29-09-30-10-30",
@@ -1105,8 +1170,9 @@
       "endTime": "10:30",
       "area": "Chu Tấn Hùng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-29-10-30-11-30",
@@ -1121,8 +1187,9 @@
       "endTime": "11:30",
       "area": "Võ Văn Lời",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-29-14-00-15-00",
@@ -1137,8 +1204,9 @@
       "endTime": "15:00",
       "area": "Cơ sở Như Ý",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-29-15-00-16-00",
@@ -1153,8 +1221,9 @@
       "endTime": "16:00",
       "area": "Hồ Ngọc Mai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-BI-N-2026-12-29-16-00-17-00",
@@ -1169,8 +1238,9 @@
       "endTime": "17:00",
       "area": "Trang trại Lê Như Bình",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-H-A-TH-NH-2026-12-29-07-30-17-00",
@@ -1185,8 +1255,9 @@
       "endTime": "17:00",
       "area": "Khu phố Long Mỹ phường Long Hoa",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-AN-2026-12-29-07-00-17-00",
@@ -1201,8 +1272,9 @@
       "endTime": "17:00",
       "area": "Đườnh TL 834D, xã Mỹ An, tỉnh Tây Ninh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-AN-2026-12-29-08-00-11-30",
@@ -1217,8 +1289,9 @@
       "endTime": "11:30",
       "area": "Đường Huỳnh Hoàng Hiển, phường Tân An, tỉnh Tây Ninh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-AN-2026-12-29-08-00-17-30",
@@ -1233,8 +1306,9 @@
       "endTime": "17:30",
       "area": "Công ty Cổ phần Đầu tư Phát triển Hạ tầng Kỹ thuật điện Mặt trời Red Sun One - Cụm công nghiệp Lợi Bình Nhơn, Phường Khánh Hậu, Tỉnh Tây Ninh, Việt Nam",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-AN-2026-12-29-13-30-17-00",
@@ -1249,8 +1323,9 @@
       "endTime": "17:00",
       "area": "Đường Châu Văn Giác, phường Long An, tỉnh Tây Ninh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-TH-TH-A-2026-12-29-08-00-16-30",
@@ -1265,8 +1340,9 @@
       "endTime": "16:30",
       "area": "Ấp 2, xã Tân Long (khu vực cập kênh Bo Bo từ bến đò Út Được đến ranh Xã Đức Huệ)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-H-A-2026-12-29-08-00-17-00",
@@ -1281,8 +1357,9 @@
       "endTime": "17:00",
       "area": "Ấp Tràm Lạc, xã Đức Lập",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-GIU-C-2026-12-29-07-30-11-30",
@@ -1297,8 +1374,9 @@
       "endTime": "11:30",
       "area": "Khu vực Ngã 3 Tám Chẽo (trên đường QL50 ), thuộc ấp Kim Định, Long Phú, xã Cần Giuộc, tỉnh Tây Ninh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-KI-N-T-NG-2026-12-29-07-30-16-30",
@@ -1313,8 +1391,9 @@
       "endTime": "16:30",
       "area": "Đường Kinh Quảng Cụt, Khu Phố 5, Phường Kiến Tường, tỉnh Tây Ninh.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-C-2026-12-29-13-00-16-00",
@@ -1329,8 +1408,9 @@
       "endTime": "16:00",
       "area": "Ấp Đình xã Cần Đước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-C-2026-12-29-13-30-15-00",
@@ -1345,8 +1425,9 @@
       "endTime": "15:00",
       "area": "Đường Xóm Mương thuộc ấp Cầu Nổi xã Tân Lân",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-C-2026-12-29-15-30-17-00",
@@ -1361,8 +1442,9 @@
       "endTime": "17:00",
       "area": "Ấp Cầu Nổi xã Tân Lân",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-TR-2026-12-29-07-00-16-30",
@@ -1377,8 +1459,9 @@
       "endTime": "16:30",
       "area": "Ấp Lạc Tấn, xã Nhựt Tảo, tỉnh Tây Ninh.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-TR-2026-12-29-07-30-16-30",
@@ -1393,8 +1476,9 @@
       "endTime": "16:30",
       "area": "Ấp Nhựt Ninh, xã Vàm Cỏ, tỉnh Tây Ninh.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-29-08-00-08-30",
@@ -1409,8 +1493,9 @@
       "endTime": "08:30",
       "area": "khuôn viên nhà thờ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-29-09-00-09-30",
@@ -1425,8 +1510,9 @@
       "endTime": "09:30",
       "area": "khuôn viên hộ Duy Khoa",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-29-10-30-11-00",
@@ -1441,8 +1527,9 @@
       "endTime": "11:00",
       "area": "khuôn viên gia đình",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-29-13-30-14-00",
@@ -1457,8 +1544,9 @@
       "endTime": "14:00",
       "area": "khuôn viên HGĐ ông Chúng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-29-14-40-15-10",
@@ -1473,8 +1561,9 @@
       "endTime": "15:10",
       "area": "khuôn viên trạm cấp nước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-HU-2026-12-29-16-00-16-30",
@@ -1489,8 +1578,9 @@
       "endTime": "16:30",
       "area": "khuôn viên hộ Khánh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-N-H-NG-2026-12-29-07-30-16-30",
@@ -1505,8 +1595,9 @@
       "endTime": "16:30",
       "area": "+ Khu vực cặp đường tỉnh 819: Đoạn từ cầu Cả Nổ đến gần cầu Kênh Tỉnh. Ấp Vĩnh Ân, Xã Vĩnh Châu + Khu vực cặp đường tỉnh 837B: Đoạn từ cầu Kênh Số 8 đến cầu Quân Khu 7. Ấp Vĩnh Nguyện, Xã Vĩnh Châu. + Toàn bộ ấp Vườn Chuối. Xã Vĩnh Châu. + Khu vực cặp đường tỉnh 819: Đoạn từ cầu Cả Nổ đến gần cầu Kênh Tỉnh; Khu vực cặp đường tỉnh 831E (Rạch Cả Sách); Khu vực cụm dân cư Vĩnh Lợi cũ; Khu vực cặp kênh Thầu, kênh Cả Sách, kênh Cả Nổ. Ấp Vĩnh Lợi, Xã Tân Hưng. + Khu vực cặp Đê bao Ngọn lớn; Khu vực cặp kênh Thầu, kênh Cả Sách. Ấp Cả Nga, Xã Tân Hưng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-M-VU-2026-12-29-07-30-12-00",
@@ -1521,8 +1612,9 @@
       "endTime": "12:00",
       "area": "Đường 30/4 (Từ Km+1 đến Cống Cầu Đình), ấp Bình Phước, xã Tầm Vu, tỉnh Tây Ninh.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-T-M-VU-2026-12-29-13-30-17-00",
@@ -1537,8 +1629,9 @@
       "endTime": "17:00",
       "area": "Đường TL 827A (Khu vực Tạp Hóa Bảy Chào), ấp Lộ Đá, xã An Lục Long, tỉnh Tây Ninh.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Cao-L-nh-2026-12-29-07-00-17-00",
@@ -1553,8 +1646,9 @@
       "endTime": "17:00",
       "area": "Một phần Rạch Giao Khẩu, tổ 6, khu phố Nguyễn Cử, phường Mỹ Trà, tỉnh Đồng Tháp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Cao-L-nh-2026-12-29-09-00-14-00",
@@ -1569,8 +1663,9 @@
       "endTime": "14:00",
       "area": "Một phần đường Trần Thị Lầu, tổ 2, tổ 3, tổ 6, khu phố Tân Thuận Đông, phường Cao Lãnh, tỉnh Đồng Tháp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Nha-M-n-2026-12-29-07-00-18-00",
@@ -1585,8 +1680,9 @@
       "endTime": "18:00",
       "area": "Khu vực từ Trường Tiểu Học Tân Phú đến Ngã năm Cây Mít thuộc xã Tân Phú Trung.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Lai-Vung-2026-12-29-07-30-17-00",
@@ -1601,8 +1697,9 @@
       "endTime": "17:00",
       "area": "Khách hàng sử dụng điện một phần xã Phong Hòa, tỉnh Đồng Tháp (Từ cầu Cái Bần Trên đến vòng xoay Ngã Năm Lai Vung)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Lai-Vung-2026-12-29-08-00-12-00",
@@ -1617,8 +1714,9 @@
       "endTime": "12:00",
       "area": "Khách hàng sử dụng điện một phần ấp Long Định, xã Hòa Long, tỉnh Đồng Tháp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Lai-Vung-2026-12-29-08-00-17-00",
@@ -1633,8 +1731,9 @@
       "endTime": "17:00",
       "area": "Khách hàng sử dụng điện một phần ấp Hòa Bình, ấp Thành Tấn, xã Hòa Long, tỉnh Đồng Tháp (Khu vực Xẻo Nga, Lung Cá Trê)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Lai-Vung-2026-12-29-13-30-17-00",
@@ -1649,8 +1748,9 @@
       "endTime": "17:00",
       "area": "Khách hàng sử dụng điện một phần ấp Long Khánh B, xã Hòa Long, ấp Thới Mỹ 1, xã Phong Hòa, tỉnh Đồng Tháp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Th-ng-Th-i-Ti-n-2026-12-29-07-00-18-00",
@@ -1665,8 +1765,9 @@
       "endTime": "18:00",
       "area": "Một phần khu vực từ bến đò số 3 đến đình long thuận ấp Long Hưng, ấp Long Thới A, ấp Long Thới B xã Long Phú Thuận tỉnh Đồng Tháp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Th-ng-Th-i-Ti-n-2026-12-29-08-00-17-00",
@@ -1681,8 +1782,9 @@
       "endTime": "17:00",
       "area": "Một phần khu vực ấp Mương Miểu xã Thường Phước tỉnh Đồng Tháp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-T-n-H-ng-2026-12-29-08-00-16-00",
@@ -1697,8 +1799,9 @@
       "endTime": "16:00",
       "area": "Mất điện trạm cơ sở gọt xoài Văn Toàn.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Th-p-M-i-2026-12-29-07-00-17-30",
@@ -1713,8 +1816,9 @@
       "endTime": "17:30",
       "area": "Một phần khu vực ấp Mỹ Thị B xã Tháp Mười, ấp 2 xã Đốc Binh Kiều Tháp Mười tỉnh Đồng Tháp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-M-Th-2026-12-29-08-00-11-30",
@@ -1729,8 +1833,9 @@
       "endTime": "11:30",
       "area": "Một phần khu vực ấp Nhà Hay, xã Phong Mỹ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-M-Th-2026-12-29-08-00-17-00",
@@ -1745,8 +1850,9 @@
       "endTime": "17:00",
       "area": "Một phần khu vực ấp Mỹ Xương, ấp Mỹ Hưng Hòa, ấp Mỹ Thạnh, ấp Mỹ Phú Đất Liền xã Mỹ Thọ (mất điện khu vực Bà Kiểng-Khém Nhum)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-M-Th-2026-12-29-13-30-17-00",
@@ -1761,8 +1867,9 @@
       "endTime": "17:00",
       "area": "Toàn bộ TBA 1P-37,5KVA TB Ông Hảo 2",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-L-p-V-2026-12-29-08-00-11-30",
@@ -1777,8 +1884,9 @@
       "endTime": "11:30",
       "area": "-- Khu vực Mương Tư Ly ấp An Phú xã Mỹ An Hưng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Thanh-B-nh-2026-12-29-07-30-12-30",
@@ -1793,8 +1901,9 @@
       "endTime": "12:30",
       "area": "Một phần ấp Tân Bình Hạ, xã Tân Long (một phần tuyến dân cư Rạch Mã Trường Tân Huề, xã Tân Huề cũ)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Thanh-B-nh-2026-12-29-12-00-17-00",
@@ -1809,8 +1918,9 @@
       "endTime": "17:00",
       "area": "Một phần ấp 1, xã Thanh Bình (khu vực từ trạm bơm Lê Văn Phương đến trường THPT Tân Mỹ)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Tam-N-ng-2026-12-29-07-30-08-00",
@@ -1825,8 +1935,9 @@
       "endTime": "08:00",
       "area": "Một phần khu vực ấp K10, Ấp Hiệp Bình, ấp Phú Nông, ấp Phú Xuân, xã Tam Nông. Một phần khu vực Ấp 4, xã Phú Cường. Toàn bộ khu vực ấp Bưng Sấm và một phần khu vực ấp Tân Lợi, xã Tràm Chim . (Khu vực từ cầu Kinh Phú Hiệp đến cụm dân cư Phú Xuân. Khu vực từ trạm Bơm Nguyễn Văn Tỷ 4 đến trạm Bơm Ranh Tam Nông- Tân Hồng. Khu vực từ cầu Kinh An Bình đến Kinh Công Đông)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Tam-N-ng-2026-12-29-07-30-17-00",
@@ -1841,8 +1952,9 @@
       "endTime": "17:00",
       "area": "Một phần khu vực ấp K9, ấp K10, xã Tam Nông. (Khu vực từ cây xăng Sao Đỏ dọc theo lề trái đường ĐT 843 đến cầu K10).",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Tam-N-ng-2026-12-29-08-00-15-00",
@@ -1857,8 +1969,9 @@
       "endTime": "15:00",
       "area": "Mất điện trạm Bê Tông Hà Thanh 1, trạm Bê Tông Hà Thanh 2, trạm Bê Tông Hà Thanh 3",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Tam-N-ng-2026-12-29-17-00-17-30",
@@ -1873,8 +1986,9 @@
       "endTime": "17:30",
       "area": "Một phần khu vực ấp K10, Ấp Hiệp Bình, ấp Phú Nông, ấp Phú Xuân, xã Tam Nông. Một phần khu vực Ấp 4, xã Phú Cường. Toàn bộ khu vực ấp Bưng Sấm và một phần khu vực ấp Tân Lợi, xã Tràm Chim . (Khu vực từ cầu Kinh Phú Hiệp đến cụm dân cư Phú Xuân. Khu vực từ trạm Bơm Nguyễn Văn Tỷ 4 đến trạm Bơm Ranh Tam Nông- Tân Hồng. Khu vực từ cầu Kinh An Bình đến Kinh Công Đông)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-M-Tho-2026-12-29-07-00-13-30",
@@ -1889,8 +2003,9 @@
       "endTime": "13:30",
       "area": "Đường Phạm Thanh, phường Đạo Thạnh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-M-Tho-2026-12-29-13-30-17-00",
@@ -1905,8 +2020,9 @@
       "endTime": "17:00",
       "area": "Một phần đường Đường Lê Thị Hồng Gấm, phường Thới Sơn",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-V-nh-B-nh-2026-12-29-07-30-12-30",
@@ -1921,8 +2037,9 @@
       "endTime": "12:30",
       "area": "- Một phần ấp Khương Ninh, xã Long Bình",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-V-nh-B-nh-2026-12-29-13-30-17-00",
@@ -1937,8 +2054,9 @@
       "endTime": "17:00",
       "area": "(Mất điện khách hàng trạm chuyên dùng)",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Ch-G-o-2026-12-29-08-00-17-00",
@@ -1953,8 +2071,9 @@
       "endTime": "17:00",
       "area": "Một phần ấp Long Hòa, xã Tân Thuận Bình",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-Ch-u-Th-nh-2026-12-29-08-00-17-00",
@@ -1969,8 +2088,9 @@
       "endTime": "17:00",
       "area": "Một phần ấp Tân Hòa xã Tân Hương Một phần ấp Trung Chánh xã Mỹ Tịnh An",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-T-n-Ph-ng-2026-12-29-07-30-17-00",
@@ -1985,8 +2105,9 @@
       "endTime": "17:00",
       "area": "trạm KH Võ Thị Tuyết Nhung",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Th-p-i-n-l-c-B-nh-Ph-2026-12-29-07-30-17-00",
@@ -2001,8 +2122,9 @@
       "endTime": "17:00",
       "area": "Một phần ấp Bình Ninh, xã Bình Phú",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-n-Tre-2026-12-29-07-30-17-00",
@@ -2017,8 +2139,9 @@
       "endTime": "17:00",
       "area": "Một phần tổ 6, 7, 8 khu phố Tam Phước phường Sơn Đông",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.587Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.587Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ba-Tri-2026-12-29-07-30-11-30",
@@ -2033,8 +2156,9 @@
       "endTime": "11:30",
       "area": "Một phần ấp Bờ Bàu xã Mỹ Chánh Hòa.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ba-Tri-2026-12-29-13-00-16-30",
@@ -2049,8 +2173,9 @@
       "endTime": "16:30",
       "area": "Một phần ấp Tân Thành xã Mỹ Chánh Hòa.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-29-08-00-09-00",
@@ -2065,8 +2190,9 @@
       "endTime": "09:00",
       "area": "-Một phần tổ Ấp Tân Phú Tây A; một phần ấp Tân Phú Đông A; một phần ấp Tân Quới Tây B xã An Định",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-29-09-30-10-30",
@@ -2081,8 +2207,9 @@
       "endTime": "10:30",
       "area": "-Một phần ấp Bình Phú xã Hương Mỹ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-29-11-00-12-30",
@@ -2097,8 +2224,9 @@
       "endTime": "12:30",
       "area": "-Một phần ấp Phú Trạch 2; một phần ấp Thạnh Phó xã Hương Mỹ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-29-13-30-14-30",
@@ -2113,8 +2241,9 @@
       "endTime": "14:30",
       "area": "-Một phần ấp Bình Sơn xã Hương Mỹ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-M-C-y-2026-12-29-15-00-16-30",
@@ -2129,8 +2258,9 @@
       "endTime": "16:30",
       "area": "-Một phần ấp An Thiện xã Thành Thới",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-29-08-00-17-00",
@@ -2145,8 +2275,9 @@
       "endTime": "17:00",
       "area": "- Tổ 1A, 5, 6, 7 ấp Long An xã Châu Hưng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-29-08-00-12-00",
@@ -2161,8 +2292,9 @@
       "endTime": "12:00",
       "area": "- Ấp Thới Hòa 1, Thới Hòa 2, Thừa Lợi xã Thới Thuận",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-29-08-30-09-20",
@@ -2177,8 +2309,9 @@
       "endTime": "09:20",
       "area": "- Khách hàng nuôi tôm công nghiệp Huỳnh Thanh Dũng ấp Bình Thạnh 3 xã Thạnh Trị",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-29-09-30-11-00",
@@ -2193,8 +2326,9 @@
       "endTime": "11:00",
       "area": "- Khách hàng nuôi tôm công nghiệp Nguyễn Hồng Điệp ấp Bình Huề 1 xã Thạnh Phước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-29-13-00-14-30",
@@ -2209,8 +2343,9 @@
       "endTime": "14:30",
       "area": "- Khách hàng nuôi tôm công nghiệp Phạm Tấn Hòa 3 ấp Bình Huề 1 xã Thạnh Phước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-29-14-50-15-30",
@@ -2225,8 +2360,9 @@
       "endTime": "15:30",
       "area": "- Khách hàng nuôi tôm công nghiệp Trần Thị Ma Ri ấp Bình Huề 1 xã Thạnh Phước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ph-T-c-2026-12-29-08-00-11-30",
@@ -2241,8 +2377,9 @@
       "endTime": "11:30",
       "area": "ấp Long Hội; ấp Long Hòa xã Giao Long",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ph-T-c-2026-12-29-13-30-17-00",
@@ -2257,8 +2394,9 @@
       "endTime": "17:00",
       "area": "Ấp Hòa Long; ấp Hòa Hưng; ấp Long Thạnh xã Giao Long",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Gi-ng-Tr-m-2026-12-29-07-30-12-00",
@@ -2273,8 +2411,9 @@
       "endTime": "12:00",
       "area": "Một phần ấp An Thuận xã Hưng Nhượng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Gi-ng-Tr-m-2026-12-29-08-00-16-00",
@@ -2289,8 +2428,9 @@
       "endTime": "16:00",
       "area": "Một phần ấp Kinh Trong xã Giồng Trôm",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ch-L-ch-2026-12-29-08-00-17-00",
@@ -2305,8 +2445,9 @@
       "endTime": "17:00",
       "area": "- Tổ 4, 5 ấp Bình Hòa Phước xã An Bình tỉnh Vĩnh Long.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ph-c-M-Trung-2026-12-29-07-30-11-30",
@@ -2321,8 +2462,9 @@
       "endTime": "11:30",
       "area": "Tổ 11, 12, 13 ấp Đông Thuận, xã Tân Thành Bình",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ph-c-M-Trung-2026-12-29-13-30-16-30",
@@ -2337,8 +2479,9 @@
       "endTime": "16:30",
       "area": "Tổ 7, 8, 9 ấp Thủ Sở, xã Phước Mỹ Trung",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-Ch-u-2026-12-29-08-00-11-30",
@@ -2353,8 +2496,9 @@
       "endTime": "11:30",
       "area": "-Các hộ sử dụng điện trạm Thủ Khoa Nghĩa 4, một phần đường Mậu Thân, phường Phước Hậu",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-Ch-u-2026-12-29-08-00-17-00",
@@ -2369,8 +2513,9 @@
       "endTime": "17:00",
       "area": "-Khu làm việc của Cty Capsule, Đường Đinh Tiên Hoàng, phường Tân Hạnh",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-Ch-u-2026-12-29-10-00-17-00",
@@ -2385,8 +2530,9 @@
       "endTime": "17:00",
       "area": "-Các hộ sử dụng điện trạm Phước Hậu, một phần đường Mậu Thân, phường Phước Hậu",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-n-2026-12-29-08-00-11-30",
@@ -2401,8 +2547,9 @@
       "endTime": "11:30",
       "area": "Khách hàng sử dụng điện trạm Trại Chăn Nuôi Hồ Văn Út, ấp Tích Thiện, xã Trà Ôn.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-n-2026-12-29-08-30-16-00",
@@ -2417,8 +2564,9 @@
       "endTime": "16:00",
       "area": "Khách hàng sử dụng điện trạm Cống Đá 2B, một phần tổ 4,5 ấp Cống Đá, xã Vĩnh Xuân.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-n-2026-12-29-11-00-13-00",
@@ -2433,8 +2581,9 @@
       "endTime": "13:00",
       "area": "Khách hàng sử dụng điện trạm Trường THPT Lê Thanh Mừng, ấp Giồng Thanh Bạch, xã Trà Ôn.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-n-2026-12-29-13-00-17-00",
@@ -2449,8 +2598,9 @@
       "endTime": "17:00",
       "area": "Khách hàng sử dụng điện trạm Trại Chăn Nuôi Nguyễn Văn Tuấn, ấp Tích Thiện, xã Trà Ôn.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-n-2026-12-29-13-30-17-00",
@@ -2465,8 +2615,9 @@
       "endTime": "17:00",
       "area": "Khách hàng sử dụng điện trạm Cống Rạch Chiếc, ấp Tích Phước, xã Trà Ôn.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Trung-Th-nh-2026-12-29-08-00-12-00",
@@ -2481,8 +2632,9 @@
       "endTime": "12:00",
       "area": "Khu vực tổ 16 đến tổ 20, ấp Bình Phụng xã Trung Hiệp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Trung-Th-nh-2026-12-29-13-00-17-00",
@@ -2497,8 +2649,9 @@
       "endTime": "17:00",
       "area": "Khu vực một phần ấp Phước Lý, xã Quới Thiện",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Long-H-2026-12-29-08-00-16-00",
@@ -2513,8 +2666,9 @@
       "endTime": "16:00",
       "area": "Khách hàng sử dụng điện trạm Long Mỹ 7A, ấp Long Phước, xã Bình Phước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-T-n-Qu-i-2026-12-29-08-00-17-00",
@@ -2529,8 +2683,9 @@
       "endTime": "17:00",
       "area": "Một phần tổ 5 ấp Tân Lập, xã Tân Lược",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-C-u-Ngang-2026-12-29-08-00-09-00",
@@ -2545,8 +2700,9 @@
       "endTime": "09:00",
       "area": "trạm Ngô Thanh Tùng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-C-u-Ngang-2026-12-29-09-30-10-30",
@@ -2561,8 +2717,9 @@
       "endTime": "10:30",
       "area": "trạm Ngô Đoàn Dự",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-C-u-Ngang-2026-12-29-13-00-14-00",
@@ -2577,8 +2734,9 @@
       "endTime": "14:00",
       "area": "Trạm Mai Hoàng Lý",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-C-u-K-2026-12-29-08-00-09-00",
@@ -2593,8 +2751,9 @@
       "endTime": "09:00",
       "area": "Khách hàng Công ty Cổ Phần Phát Triển Điện Trà Vinh (trạm Trà Bôn A) thuộc xã Cầu Kè",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-C-u-K-2026-12-29-08-00-10-00",
@@ -2609,8 +2768,9 @@
       "endTime": "10:00",
       "area": "Trạm Khóm 6 thuộc một phần ấp 3, xã Cầu Kè",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-C-2026-12-29-08-00-08-30",
@@ -2625,8 +2785,9 @@
       "endTime": "08:30",
       "area": "-Mất điện một phần ấp Leng- xã Tập Sơn.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-C-2026-12-29-09-00-09-30",
@@ -2641,8 +2802,9 @@
       "endTime": "09:30",
       "area": "-Mất điện một phần ấp Leng- xã Tập Sơn.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-C-2026-12-29-10-00-10-30",
@@ -2657,8 +2819,9 @@
       "endTime": "10:30",
       "area": "-Mất điện một phần ấp Leng- xã Tập Sơn.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-C-2026-12-29-13-00-13-30",
@@ -2673,8 +2836,9 @@
       "endTime": "13:30",
       "area": "-Mất điện khách hàng Cty CPPTĐ Trà Vinh- trạm Sóc Chà 2- thuộc xã Trà Cú.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-C-2026-12-29-14-00-14-30",
@@ -2689,8 +2853,9 @@
       "endTime": "14:30",
       "area": "-Mất điện một phần ấp Giồng Lớn B- xã Đại An.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Tr-C-2026-12-29-15-00-16-00",
@@ -2705,8 +2870,9 @@
       "endTime": "16:00",
       "area": "-Mất điện một phần ấp Giồng Lớn B- xã Đại An.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-Ti-u-C-n-2026-12-29-08-00-09-00",
@@ -2721,8 +2887,9 @@
       "endTime": "09:00",
       "area": "-Một phần ấp Cần Chông, Đại Mong - xã Tiểu Cần",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-C-ng-Long-2026-12-29-07-30-11-30",
@@ -2737,8 +2904,9 @@
       "endTime": "11:30",
       "area": "Một phần ấp An Định Cầu xã An Trường",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ninh-Ki-u-2026-12-29-07-30-16-30",
@@ -2753,8 +2921,9 @@
       "endTime": "16:30",
       "area": "Một phần đường Trần Phú P. Ninh Kiều TPCT",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-M-n-2026-12-29-07-30-08-00",
@@ -2769,8 +2938,9 @@
       "endTime": "08:00",
       "area": "Mất điện các khu vực: KV 2, KV 3, KV 10, KV 13, KV 15 – Phường Ô Môn, TP. Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-M-n-2026-12-29-07-30-12-45",
@@ -2785,8 +2955,9 @@
       "endTime": "12:45",
       "area": "Mất điện các khu vực: , KV Hòa An, KV Hòa An A, KV Hòa Long A, KV Tân Hòa, KV Thới Hòa E, KV Thới Hòa, KV Thới Hòa C, KV Thới Bình A, KV Thới Phong, KV Thới Thuận, KV Thới Thạnh A, KV Thới Trinh C, Thới Trinh B, Phường Ô Môn - KV Thới Thạnh Đông, P. Thới Long, TP. Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-M-n-2026-12-29-12-30-12-45",
@@ -2801,8 +2972,9 @@
       "endTime": "12:45",
       "area": "Mất điện các khu vực: KV 2, KV 3, KV 10, KV 13, KV 15 – Phường Ô Môn, TP. Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-B-nh-Th-y-2026-12-29-07-30-16-30",
@@ -2817,8 +2989,9 @@
       "endTime": "16:30",
       "area": "Từ đầu đường Huỳnh Mẩn Đạt đến đấu đường Nguyễn Thông , Hẻm 444, 474, 476 đường CMT8 Phường Bình Thủy TPCT",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-29-08-30-09-40",
@@ -2833,8 +3006,9 @@
       "endTime": "09:40",
       "area": "KV mất điện: Một phần ấp G2_xã Thạnh Quới_TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-29-09-50-11-00",
@@ -2849,8 +3023,9 @@
       "endTime": "11:00",
       "area": "KV mất điện: Một phần ấp G2_xã Thạnh Quới_TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-29-13-00-14-10",
@@ -2865,8 +3040,9 @@
       "endTime": "14:10",
       "area": "KV mất điện: Một phần ấp G2_xã Thạnh Quới_TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-29-14-20-15-30",
@@ -2881,8 +3057,9 @@
       "endTime": "15:30",
       "area": "KV mất điện: Một phần ấp G2_xã Thạnh Quới_TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Th-nh-2026-12-29-15-00-16-00",
@@ -2897,8 +3074,9 @@
       "endTime": "16:00",
       "area": "KV mất điện: Một phần ấp Vĩnh Qui_xã Vĩnh Trinh_TP Cần Thơ.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Phong-i-n-2026-12-29-08-00-16-00",
@@ -2913,8 +3091,9 @@
       "endTime": "16:00",
       "area": "Các ấp: Ba Cao; Thới Thạnh; Thới Bình; Tân Bình; Thới An – xã Phong Điền",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Th-i-Lai-2026-12-29-07-30-10-30",
@@ -2929,8 +3108,9 @@
       "endTime": "10:30",
       "area": "ấp Thới Phước, Xã Trường Thành, thành phố Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Th-i-Lai-2026-12-29-08-00-15-00",
@@ -2945,8 +3125,9 @@
       "endTime": "15:00",
       "area": "Ấp Trường Ninh 2, Xã Trường Xuân, thành phố Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.588Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.588Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-29-08-00-08-30",
@@ -2961,8 +3142,9 @@
       "endTime": "08:30",
       "area": "Xã Cờ Đỏ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-29-09-00-10-10",
@@ -2977,8 +3159,9 @@
       "endTime": "10:10",
       "area": "Xã Cờ Đỏ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-29-10-30-11-30",
@@ -2993,8 +3176,9 @@
       "endTime": "11:30",
       "area": "Xã Đông Hiệp",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-29-13-00-14-00",
@@ -3009,8 +3193,9 @@
       "endTime": "14:00",
       "area": "Xã Cờ Đỏ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-29-14-15-15-00",
@@ -3025,8 +3210,9 @@
       "endTime": "15:00",
       "area": "Xã Cờ Đỏ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-2026-12-29-15-15-16-30",
@@ -3041,8 +3227,9 @@
       "endTime": "16:30",
       "area": "Xã Cờ Đỏ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-S-c-Tr-ng-2026-12-29-07-30-14-00",
@@ -3057,8 +3244,9 @@
       "endTime": "14:00",
       "area": "Đường Lê Hoàng Chu (từ giáp nhà số 18 đến giáp Đông Lạnh Thái Tân), Khu vực Hẻm 410 đường Võ Văn Kiệt.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-29-07-00-10-30",
@@ -3073,8 +3261,9 @@
       "endTime": "10:30",
       "area": "Một phần ấp Khu 4, xã Nhu Gia",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-29-07-00-17-00",
@@ -3089,8 +3278,9 @@
       "endTime": "17:00",
       "area": "Một phần các ấp: Hòa Trung, Minh Duy – xã Hòa Tú; một phần ấp Lương Văn Huỳnh – xã Ngọc Tố.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-29-08-00-16-30",
@@ -3105,8 +3295,9 @@
       "endTime": "16:30",
       "area": "Một phần ấp Minh Duy – xã Hòa Tú.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Nhu-Gia-2026-12-29-11-00-17-00",
@@ -3121,8 +3312,9 @@
       "endTime": "17:00",
       "area": "Một phần ấp Phú Thành – xã Nhu Gia.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-M-T-2026-12-29-08-00-15-00",
@@ -3137,8 +3329,9 @@
       "endTime": "15:00",
       "area": "Một phần ấp Mỹ Hòa – xã Mỹ Tú – TP Cần Thơ.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-Lao-Dung-2026-12-29-08-00-09-00",
@@ -3153,8 +3346,9 @@
       "endTime": "09:00",
       "area": "1 Khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-Lao-Dung-2026-12-29-09-30-10-30",
@@ -3169,8 +3363,9 @@
       "endTime": "10:30",
       "area": "1 khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-Lao-Dung-2026-12-29-11-00-12-00",
@@ -3185,8 +3380,9 @@
       "endTime": "12:00",
       "area": "1 khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-Lao-Dung-2026-12-29-13-00-14-00",
@@ -3201,8 +3397,9 @@
       "endTime": "14:00",
       "area": "1 khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-Lao-Dung-2026-12-29-14-30-15-30",
@@ -3217,8 +3414,9 @@
       "endTime": "15:30",
       "area": "1 khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-C-Lao-Dung-2026-12-29-16-00-17-00",
@@ -3233,8 +3431,9 @@
       "endTime": "17:00",
       "area": "1 khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-nh-Ch-u-2026-12-29-08-00-13-00",
@@ -3249,8 +3448,9 @@
       "endTime": "13:00",
       "area": "Một phần khu vực Vĩnh An, phường Vĩnh Châu, thành phố Cần Thơ.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ph-L-c-2026-12-29-08-00-17-00",
@@ -3265,8 +3465,9 @@
       "endTime": "17:00",
       "area": "Bao gồm một phần các ấp: Ấp 1, ấp Xa Mau 1, ấp Xa Mau 2, ấp Giồng Chùa, ấp Bào Cát, ấp Chợ Cũ, ấp Xóm Tro 1, ấp Kinh Ngay 1, ấp Số 8, ấp Số 9 – xã Phú Lộc; ấp Kinh Ngay 2, ấp Xóm Tro 2, ấp Tràm Kiến, ấp 13, ấp Vĩnh Thắng.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-K-S-ch-2026-12-29-07-30-17-00",
@@ -3281,8 +3482,9 @@
       "endTime": "17:00",
       "area": "Một phần ấp 9, xã An Lạc Thôn, TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Long-Ph-2026-12-29-08-00-16-30",
@@ -3297,8 +3499,9 @@
       "endTime": "16:30",
       "area": "Ấp Lợi Đức, Ấp Thạnh Đức, xã Đại Ngãi, TP Cần Thơ.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Long-Ph-2026-12-29-08-00-17-30",
@@ -3313,8 +3516,9 @@
       "endTime": "17:30",
       "area": "Ấp Tân Qui B, xã Tân Thạnh, Thành phố Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ng-N-m-2026-12-29-08-00-15-00",
@@ -3329,8 +3533,9 @@
       "endTime": "15:00",
       "area": "Khu vực Tân Thạnh, phường Ngã Năm",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Thu-n-H-a-2026-12-29-08-00-11-30",
@@ -3345,8 +3550,9 @@
       "endTime": "11:30",
       "area": "Một phần ấp Trà Canh A1, xã Thuận Hòa, TPCT",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Thu-n-H-a-2026-12-29-13-00-16-30",
@@ -3361,8 +3567,9 @@
       "endTime": "16:30",
       "area": "Một phần ấp Trà Canh A1, xã Thuận Hòa, TPCT",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Tr-n-2026-12-29-08-00-16-00",
@@ -3377,8 +3584,9 @@
       "endTime": "16:00",
       "area": "Ấp Sóc Lèo - Xã Lịch Hội Thượng - TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-Thanh-2026-12-29-08-00-14-00",
@@ -3393,8 +3601,9 @@
       "endTime": "14:00",
       "area": "Xã Vị Thanh 1 TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-T-n-H-a-2026-12-29-08-00-11-30",
@@ -3409,8 +3618,9 @@
       "endTime": "11:30",
       "area": "Ấp Một Ngàn, xã Tân Hòa, TP. Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-T-n-H-a-2026-12-29-08-00-14-00",
@@ -3425,8 +3635,9 @@
       "endTime": "14:00",
       "area": "Ấp Tầm Vu 1, xã Thạnh Hòa; ấp Láng Hầm C, xã Thạnh Xuân, TP. Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-T-n-H-a-2026-12-29-13-00-16-30",
@@ -3441,8 +3652,9 @@
       "endTime": "16:30",
       "area": "Ấp Một Ngàn, xã Tân Hòa, TP. Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ng-B-y-2026-12-29-08-00-15-00",
@@ -3457,8 +3669,9 @@
       "endTime": "15:00",
       "area": "Xã Thạnh Hòa, TP cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Long-M-2026-12-29-08-00-16-00",
@@ -3473,8 +3686,9 @@
       "endTime": "16:00",
       "area": "Một phần phường Long Bình, TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ch-u-Th-nh-2026-12-29-07-30-11-30",
@@ -3489,8 +3703,9 @@
       "endTime": "11:30",
       "area": "ấp Phú Trí, xã Phú Hữu, TP. Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-Ph-ng-Hi-p-2026-12-29-07-00-14-00",
@@ -3505,8 +3720,9 @@
       "endTime": "14:00",
       "area": "Một phần ấp Mỹ Quới, xã Hiệp Hưng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-Th-y-2026-12-29-08-00-11-00",
@@ -3521,8 +3737,9 @@
       "endTime": "11:00",
       "area": "Xã Vị Thủy, xã Vĩnh Tường - TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-TP-C-n-Th-i-n-l-c-V-Th-y-2026-12-29-11-00-15-00",
@@ -3537,8 +3754,9 @@
       "endTime": "15:00",
       "area": "Xã Vị Thủy, xã Vĩnh Tường - TP Cần Thơ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Long-Xuy-n-2026-12-27-07-00-17-00",
@@ -3604,8 +3822,9 @@
       "endTime": "13:00",
       "area": "Một phần phường Bình Đức (khu vực đường Nguyễn Trường Tộ đoạn từ Trần Hưng Đạo đến Đế Thám, một phần đường Đề Thám, Phó Đức Chính) - Tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Long-Xuy-n-2026-12-29-13-00-17-00",
@@ -3620,8 +3839,9 @@
       "endTime": "17:00",
       "area": "Một phần phường Long Xuyên (khu vực đường Trần Hưng Đạo đoạn từ Lê Hồng Phong đến cầu Nguyễn Trung Trực phía bên trái, đường Lê Hồng Phong đoạn từ Trần Hưng Đạo đến cầu Lê Hồng Phong, đường Lê Văn Nhung đoạn từ ân Vận động AG cũ đến cầu Nguyễn Trung Trực) - Tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-M-i-2026-12-29-08-00-11-00",
@@ -3636,8 +3856,9 @@
       "endTime": "11:00",
       "area": "Thuộc trạm Phạm Hồng Thái (một phần đường Trần Hưng Đạo, ĐD Cầu ông Chưởng, Phạm Hồng Thái, Nguyễn Huệ, Lê Lợi) thuộc xã Chợ Mới - tỉnh An Giang.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-M-i-2026-12-29-08-30-17-00",
@@ -3652,8 +3873,9 @@
       "endTime": "17:00",
       "area": "Một phần xã Hội An (từ Cty Phước Lợi đến Nhà máy Tấn Hiệp Lợi) – tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-u-c-2026-12-29-07-30-17-00",
@@ -3668,8 +3890,9 @@
       "endTime": "17:00",
       "area": "Đường Lê Hồng Phong, phường Vĩnh Tế.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-u-c-2026-12-29-08-00-17-00",
@@ -3684,8 +3907,9 @@
       "endTime": "17:00",
       "area": "Đường Châu Long từ La Thành Thân đến nhà số 260 (dãy chẵn) và 309 (dãy lẻ), phường Châu Đốc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Tho-i-S-n-2026-12-29-07-00-17-00",
@@ -3700,8 +3924,9 @@
       "endTime": "17:00",
       "area": "- Tại trạm T1 Vĩnh Phú trụ 476TS/196/8 tuyến 476TS.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-T-n-2026-12-29-07-30-17-00",
@@ -3716,8 +3941,9 @@
       "endTime": "17:00",
       "area": "Một phần xã Bình Thạnh Đông (khu vực ấp Bình Tây 2) - tỉnh An Giang.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-T-n-2026-12-29-08-00-17-00",
@@ -3732,8 +3958,9 @@
       "endTime": "17:00",
       "area": "Một phần xã Bình Thạnh Đông (từ Dinh Đức Cố Quản đến trạm T6 Hòa Lạc - Phú Bình) - tỉnh An Giang.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-T-n-2026-12-29-10-00-11-00",
@@ -3748,8 +3975,9 @@
       "endTime": "11:00",
       "area": "Trạm TB THT Bắc Hòa Bình (TB Đường Cộ 50) trụ 475PT/451 tuyến 475PT.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-T-n-2026-12-29-11-00-13-00",
@@ -3764,8 +3992,9 @@
       "endTime": "13:00",
       "area": "Trạm KDC Hoà Lạc trụ 475PT/375/85 tuyến 475PT.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-T-n-2026-12-29-15-00-16-00",
@@ -3780,8 +4009,9 @@
       "endTime": "16:00",
       "area": "Trạm TB HTX Hòa Lạc 9 trụ 475PT/329/62/68/26 (475PT/375/93/113/26) tuyến 475PT.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Tri-T-n-2026-12-29-07-00-17-00",
@@ -3796,8 +4026,9 @@
       "endTime": "17:00",
       "area": "Một phần Xã Cô Tô",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-T-nh-Bi-n-2026-12-29-07-30-17-00",
@@ -3812,8 +4043,9 @@
       "endTime": "17:00",
       "area": "Khóm Phú Hòa, Phú Tâm, Phú Nhứt, Xuân Hòa (khu vực từ cua 13 đến đường cặp kênh Vĩnh tế) phường Tịnh Biên, tỉnh An Giang.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-An-Ph-2026-12-29-08-00-17-00",
@@ -3828,8 +4060,9 @@
       "endTime": "17:00",
       "area": "Khu vực từ Chùa Cô đến ranh CDC Xẻo Tre, ấp Phú Nghĩa thuộc xã An Phú; Khu vực CDC Xẻo Tre thuộc xã Nhơn Hội - An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-u-Th-nh-2026-12-29-07-30-09-30",
@@ -3844,8 +4077,9 @@
       "endTime": "09:30",
       "area": "Ấp Hòa Tiến, Xã Thạnh Lộc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-u-Th-nh-2026-12-29-09-30-11-00",
@@ -3860,8 +4094,9 @@
       "endTime": "11:00",
       "area": "Ấp Hòa Thuận 2, Xã Thạnh Lộc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-u-Th-nh-2026-12-29-13-00-15-00",
@@ -3876,8 +4111,9 @@
       "endTime": "15:00",
       "area": "Ấp Thạnh Hưng, Xã Thạnh Lộc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ch-u-Th-nh-2026-12-29-15-00-17-00",
@@ -3892,8 +4128,9 @@
       "endTime": "17:00",
       "area": "Ấp Hòa Lộc, Xã Thạnh Lộc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-H-Ti-n-2026-12-29-08-30-09-30",
@@ -3908,8 +4145,9 @@
       "endTime": "09:30",
       "area": "KH Lê Hồng Khanh, Núi mây phường Tô Châu, Tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-H-Ti-n-2026-12-29-09-30-11-00",
@@ -3924,8 +4162,9 @@
       "endTime": "11:00",
       "area": "KH Tân Thanh, Núi Ong phường Tô Châu, Tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-An-Minh-2026-12-27-07-30-11-00",
@@ -3974,8 +4213,9 @@
       "endTime": "13:00",
       "area": "Một phần khu phố 7 An Thới, ĐK Phú Quốc",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Gi-ng-Ri-ng-2026-12-29-08-00-10-00",
@@ -3990,8 +4230,9 @@
       "endTime": "10:00",
       "area": "Một phần ấp Giồng Đá - thuộc xã Giồng Riềng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Gi-ng-Ri-ng-2026-12-29-13-00-15-00",
@@ -4006,8 +4247,9 @@
       "endTime": "15:00",
       "area": "Kinh Láng Sơn Kinh Ông Tà - thuộc xã Giồng Riềng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-T-n-Th-nh-2026-12-29-08-00-12-00",
@@ -4022,8 +4264,9 @@
       "endTime": "12:00",
       "area": "Một phần đường Lý Thường Kiệt phường Tân Thành tỉnh Cà Mau",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-T-n-Th-nh-2026-12-29-08-00-11-00",
@@ -4038,8 +4281,9 @@
       "endTime": "11:00",
       "area": "Một phần đường Trương Phùng Xuân, phường Lý Văn Lâm, tỉnh Cà Mau",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-T-n-Th-nh-2026-12-29-09-00-15-00",
@@ -4054,8 +4298,9 @@
       "endTime": "15:00",
       "area": "Một phần khóm 17, phường An Xuyên tỉnh Cà Mau",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-T-n-Th-nh-2026-12-29-12-00-16-00",
@@ -4070,8 +4315,9 @@
       "endTime": "16:00",
       "area": "Một phần đường Lý Thường Kiệt phường Tân Thành tỉnh Cà Mau",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-C-i-N-c-2026-12-29-08-00-16-00",
@@ -4086,8 +4332,9 @@
       "endTime": "16:00",
       "area": "Mất điện một phần ấp Năm Đảm xã Lương Thế Trân",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-N-m-C-n-2026-12-29-08-00-16-00",
@@ -4102,8 +4349,9 @@
       "endTime": "16:00",
       "area": "Một phần ấp Truyền Huấn xã Năm Căn",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-N-m-C-n-2026-12-29-09-00-12-00",
@@ -4118,8 +4366,9 @@
       "endTime": "12:00",
       "area": "Một phần ấp Láng Chiếu xã Đất Mới",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-Tr-n-V-n-Th-i-2026-12-29-08-00-16-00",
@@ -4134,8 +4383,9 @@
       "endTime": "16:00",
       "area": "Một phần ấp Thị Kẹo, xã Sông Đốc, tỉnh Cà Mau",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-m-D-i-2026-12-29-08-00-16-00",
@@ -4150,8 +4400,9 @@
       "endTime": "16:00",
       "area": "Một phần ấp Bà Hính, Bến Bào, xã Quách Phẩm, tỉnh Cà Mau",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-m-D-i-2026-12-29-09-00-12-00",
@@ -4166,8 +4417,9 @@
       "endTime": "12:00",
       "area": "Một phần ấp Tân Hiệp Lợi, Tân Thuận, Xóm Mới, xã Tạ An Khương, tỉnh Cà Mau",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-Th-i-B-nh-2026-12-29-08-00-16-00",
@@ -4182,8 +4434,9 @@
       "endTime": "16:00",
       "area": "Một phần ấp Đầu Nai, ấp Giao Khẩu, xã Trí Phải",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-Ng-c-Hi-n-2026-12-29-08-00-16-00",
@@ -4198,8 +4451,9 @@
       "endTime": "16:00",
       "area": "Một phần ấp Xưởng Tiện, xã Phan Ngọc Hiển, tỉnh Cà Mau",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.589Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.589Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-B-c-Li-u-2026-12-29-07-30-15-30",
@@ -4214,8 +4468,9 @@
       "endTime": "15:30",
       "area": "Khóm Vĩnh An - phường Vĩnh Trạch",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-Gi-Rai-2026-12-29-07-30-11-30",
@@ -4230,8 +4485,9 @@
       "endTime": "11:30",
       "area": "Khóm 5 - phường Giá Rai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-ng-D-n-2026-12-29-07-30-10-00",
@@ -4246,8 +4502,9 @@
       "endTime": "10:00",
       "area": "Trạm khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-ng-D-n-2026-12-29-11-00-13-00",
@@ -4262,8 +4519,9 @@
       "endTime": "13:00",
       "area": "Trạm khách hàng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-ng-H-i-2026-12-29-07-00-16-00",
@@ -4278,8 +4536,9 @@
       "endTime": "16:00",
       "area": "Ấp Văn Đức - xã An Trạch",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-ng-H-i-2026-12-29-08-00-15-00",
@@ -4294,8 +4553,9 @@
       "endTime": "15:00",
       "area": "Ấp Ngọc Điền, Thanh Hải - xã Gành Hào",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-a-B-nh-2026-12-29-07-00-16-00",
@@ -4310,8 +4570,9 @@
       "endTime": "16:00",
       "area": "Ấp Thị Trấn A, Thị Trấn B, Láng Giài - xã Hòa Bình; Ấp 33, An Khoa - xã Vĩnh Mỹ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-a-B-nh-2026-12-29-07-30-10-00",
@@ -4326,8 +4587,9 @@
       "endTime": "10:00",
       "area": "nhánh rẽ trạm ĐMT Nắng Vàng và Cty TNHH Nguyễn Thắng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-a-B-nh-2026-12-29-08-00-09-30",
@@ -4342,8 +4604,9 @@
       "endTime": "09:30",
       "area": "Ấp Vĩnh Mẫu - xã Vĩnh Hậu",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-a-B-nh-2026-12-29-10-30-13-00",
@@ -4358,8 +4621,9 @@
       "endTime": "13:00",
       "area": "nhánh rẽ trạm NĐ Hải Dương",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-H-a-B-nh-2026-12-29-14-00-15-30",
@@ -4374,8 +4638,9 @@
       "endTime": "15:30",
       "area": "Ấp 17, Cây Gừa - xã Vĩnh Hậu",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-24T21:49:00.590Z"
+      "status": "sent",
+      "createdAt": "2026-12-24T21:49:00.590Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-30-07-30-08-10",
@@ -4566,8 +4831,9 @@
       "endTime": "08:30",
       "area": "Một phần xã Bù Đăng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-00-08-20",
@@ -4582,8 +4848,9 @@
       "endTime": "08:20",
       "area": "Một phần xã Bom Bo TP Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-00-09-30",
@@ -4598,8 +4865,9 @@
       "endTime": "09:30",
       "area": "Một phần xã Nghĩa Trung, thành phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-30-08-50",
@@ -4614,8 +4882,9 @@
       "endTime": "08:50",
       "area": "Một phần xã Bom Bo TP Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-08-50-09-20",
@@ -4630,8 +4899,9 @@
       "endTime": "09:20",
       "area": "Một phần xã Bù Đăng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-09-00-09-20",
@@ -4646,8 +4916,9 @@
       "endTime": "09:20",
       "area": "1 KH Nguyễn Thanh Tùng xã Bom Bo TP Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-09-30-09-50",
@@ -4662,8 +4933,9 @@
       "endTime": "09:50",
       "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-09-40-10-00",
@@ -4678,8 +4950,9 @@
       "endTime": "10:00",
       "area": "Một phần xã Bom Bo TP Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-00-10-20",
@@ -4694,8 +4967,9 @@
       "endTime": "10:20",
       "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-30-10-50",
@@ -4710,8 +4984,9 @@
       "endTime": "10:50",
       "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-30-12-00",
@@ -4726,8 +5001,9 @@
       "endTime": "12:00",
       "area": "Một phần xã Bù Đăng, thành phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-10-40-11-00",
@@ -4742,8 +5018,9 @@
       "endTime": "11:00",
       "area": "Một phần xã Đak Nhau TP Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-11-10-11-30",
@@ -4758,8 +5035,9 @@
       "endTime": "11:30",
       "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-11-40-12-00",
@@ -4774,8 +5052,9 @@
       "endTime": "12:00",
       "area": "Một phần xã Bù Đăng. Thành Phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-13-30-14-00",
@@ -4790,8 +5069,9 @@
       "endTime": "14:00",
       "area": "Một phần xã Thọ Sơn. Thành Phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-14-20-14-50",
@@ -4806,8 +5086,9 @@
       "endTime": "14:50",
       "area": "Một phần xã Thọ Sơn. Thành Phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-14-30-15-00",
@@ -4822,8 +5103,9 @@
       "endTime": "15:00",
       "area": "Một phần xã Đak Nhau TP Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-29-15-30-16-00",
@@ -4838,8 +5120,9 @@
       "endTime": "16:00",
       "area": "Một phần xã Thọ Sơn TP Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-B-ng-2026-12-30-08-00-11-00",
@@ -5432,8 +5715,9 @@
       "endTime": "11:30",
       "area": "Mất điện một phần khu phố Tín Nghĩa, phường Bình Lộc, thành phố Đồng Nai.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-30-08-00-11-00",
@@ -5776,8 +6060,9 @@
       "endTime": "17:00",
       "area": "Một phần khu vực phường Trảng Dài",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-30-07-00-17-00",
@@ -5968,8 +6253,9 @@
       "endTime": "09:00",
       "area": "Một phần thôn 4 xã Đạ Huoai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.201Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.201Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-B-o-L-m-2026-12-30-08-30-16-00",
@@ -7331,8 +7617,9 @@
       "endTime": "16:00",
       "area": "- Khách hàng nuôi tôm công nghiệp Bùi Văn Minh; Công ty TNHH năng lượng mặt trời SAT1, SAT2, SAT3, SAT4, SAT5; Công ty TNHH SV Solar 1, Solar 2, Solar 3 ấp Phước Thạnh xã Thạnh Phước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.202Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.202Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-V-nh-Long-i-n-l-c-B-nh-i-2026-12-30-08-00-17-00",
@@ -8806,8 +9093,9 @@
       "endTime": "13:00",
       "area": "Ấp Vĩnh Trung, xã Vĩnh Hòa, tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.203Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.203Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-U-Minh-Th-ng-2026-12-29-07-30-14-00",
@@ -8822,8 +9110,9 @@
       "endTime": "14:00",
       "area": "Ấp Lê Minh Bằng, xã Vĩnh Hòa, tỉnh An Giang",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-25T21:51:05.203Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T21:51:05.203Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-T-n-Th-nh-2026-12-30-08-00-12-00",
@@ -9177,8 +9466,9 @@
       "endTime": "14:00",
       "area": "Một phần Khu phố Long Tân, phường Nhơn trạch",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-29-09-00-15-00",
@@ -9193,8 +9483,9 @@
       "endTime": "15:00",
       "area": "Một phần Khu phố Phú Thạnh, phường Nhơn Trạch",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-ng-Bom-2026-12-27-08-00-16-00",
@@ -9226,8 +9517,9 @@
       "endTime": "09:00",
       "area": "Tại trạm biến áp 39 Ngọc Hải trục đường Nguyễn Thông thuộc một phần phường Phú Thủy",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Phan-Thi-t-2026-12-29-09-00-10-00",
@@ -9242,8 +9534,9 @@
       "endTime": "10:00",
       "area": "Tại trạm biến áp Tiểu khu 19 trục đường Phan Trung thuộc một phần phường Phú Thủy",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Phan-Thi-t-2026-12-29-10-00-11-00",
@@ -9258,8 +9551,9 @@
       "endTime": "11:00",
       "area": "Tại trạm biến áp Bùi Thị Xuân trục đường Bùi Thị Xuân thuộc một phần phường Hàm Thắng",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Phan-Thi-t-2026-12-29-11-00-12-00",
@@ -9274,8 +9568,9 @@
       "endTime": "12:00",
       "area": "Tại trạm biến áp DC Tam Biên trục đường Hùng Vương thuộc một phần phường Phú Thủy",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Phan-Thi-t-2026-12-29-13-00-14-00",
@@ -9290,8 +9585,9 @@
       "endTime": "14:00",
       "area": "Tại trạm biến áp Dân cư thương mại 3 trục đường Tôn Đức Thắng thuộc một phần phường Phú Thủy",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Phan-Thi-t-2026-12-29-14-00-15-00",
@@ -9306,8 +9602,9 @@
       "endTime": "15:00",
       "area": "Tại trạm biến áp Dân cư thương mại 6 trục đường Tôn Đức Thắng thuộc một phần phường Phú Thủy",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Phan-Thi-t-2026-12-29-15-00-16-00",
@@ -9322,8 +9619,9 @@
       "endTime": "16:00",
       "area": "Tại trạm biến áp Hùng Vương 2A trục đường Hùng Vương thuộc một phần phường Phú Thủy",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Phan-Thi-t-2026-12-29-16-00-17-00",
@@ -9338,8 +9636,9 @@
       "endTime": "17:00",
       "area": "Tại trạm biến áp Trường Chuyên trục đường Trần Hưng Đạo một phần phường Phan Thiết",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T15:21:41.270Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T15:21:41.270Z",
+      "sentAt": "2026-12-29T04:59:24+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-Phan-Thi-t-2026-12-30-08-00-10-00",
