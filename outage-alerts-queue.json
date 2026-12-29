@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:59:24+07:00",
+  "updatedAt": "2026-12-29T00:53:36.252Z",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -10892,6 +10892,294 @@
       "status": "sent",
       "createdAt": "2026-12-27T21:16:01.537Z",
       "sentAt": "2026-12-28T09:42:00+07:00"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-L-c-Ninh-2026-12-30-09-00-16-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Lộc Ninh|2026-12-30|09:00|16:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Lộc Ninh",
+      "targetUnits": [
+        "Điện lực Lộc Ninh"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "16:30",
+      "area": "Một phần xã Lộc Quang, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Xu-n-L-c-2026-12-30-09-00-10-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Xuân Lộc|2026-12-30|09:00|10:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Xuân Lộc",
+      "targetUnits": [
+        "Điện lực Xuân Lộc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "area": "Một phần khu phố Xuân Hiệp - phường Xuân Lộc - Trạm biến áp Thi Công Chứa Chan - phường Xuân Lộc",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-29-07-30-09-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Thành|2026-12-29|07:30|09:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Thành",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "date": "2026-12-29",
+      "startTime": "07:30",
+      "endTime": "09:00",
+      "area": "Thành phố Đồng Nai: Một phần ấp Thái Hiệp Thành - xã Long Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-30-07-30-17-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Thành|2026-12-30|07:30|17:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Thành",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "area": "Thành phố Đồng Nai: Một phần khu phố 7 - phường Long Bình",
+      "changeType": "changed",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-30-08-30-14-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Thành|2026-12-30|08:30|14:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Thành",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:30",
+      "endTime": "14:00",
+      "area": "Thành phố Đồng Nai: Một phần khu phố An Lâm - phường Long Thành",
+      "changeType": "changed",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-30-10-30-12-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Long Thành|2026-12-30|10:30|12:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Long Thành",
+      "targetUnits": [
+        "Điện lực Long Thành"
+      ],
+      "date": "2026-12-30",
+      "startTime": "10:30",
+      "endTime": "12:30",
+      "area": "Thành phố Đồng Nai: Một phần khu phố Long Đức - phường Tam Phước",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-29-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Nhơn Trạch|2026-12-29|08:00|16:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Nhơn Trạch",
+      "targetUnits": [
+        "Điện lực Nhơn Trạch"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần Khu phố Phú Hội - Phường Nhơn Trạch, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-30-08-00-11-30",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Nhơn Trạch|2026-12-30|08:00|11:30",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Nhơn Trạch",
+      "targetUnits": [
+        "Điện lực Nhơn Trạch"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "area": "Một phần ấp Bà Trường - xã Phước An, TP Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-ng-Bom-2026-12-29-08-00-16-00",
+      "dedupeKey": "Công ty Điện lực Đồng Nai|Điện lực Trảng Bom|2026-12-29|08:00|16:00",
+      "company": "Công ty Điện lực Đồng Nai",
+      "unit": "Điện lực Trảng Bom",
+      "targetUnits": [
+        "Điện lực Trảng Bom"
+      ],
+      "date": "2026-12-29",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "area": "Một phần ấp Cây Gáo thuộc xã Bàu Hàm; Một; phần các khu phố Sông Trầu 1, khu phố Sông Trầu 2, khu phố Sông Trầu 3 thuộc phường Trảng Bom, TP. Đồng Nai",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2026-12-29-07-30-23-59",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2026-12-29|07:30|23:59",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2026-12-29",
+      "startTime": "07:30",
+      "endTime": "23:59",
+      "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2026-12-30-00-00-23-59",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2026-12-30|00:00|23:59",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2026-12-30",
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2026-12-31-00-00-23-59",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2026-12-31|00:00|23:59",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2026-12-31",
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2027-01-01-00-00-23-59",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2027-01-01|00:00|23:59",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2027-01-01",
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2027-01-02-00-00-23-59",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2027-01-02|00:00|23:59",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2027-01-02",
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2027-01-03-00-00-23-59",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2027-01-03|00:00|23:59",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2027-01-03",
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2027-01-04-00-00-23-59",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2027-01-04|00:00|23:59",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2027-01-04",
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2027-01-05-00-00-23-59",
+      "dedupeKey": "Công ty Điện lực Lâm Đồng|Điện lực Đắk Mil|2027-01-05|00:00|23:59",
+      "company": "Công ty Điện lực Lâm Đồng",
+      "unit": "Điện lực Đắk Mil",
+      "targetUnits": [
+        "Điện lực Đắk Mil"
+      ],
+      "date": "2027-01-05",
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
+    },
+    {
+      "id": "outage-alert-C-ng-ty-i-n-l-c-An-Giang-i-n-l-c-Ph-Qu-c-2026-12-30-08-00-17-00",
+      "dedupeKey": "Công ty Điện lực An Giang|Điện lực Phú Quốc|2026-12-30|08:00|17:00",
+      "company": "Công ty Điện lực An Giang",
+      "unit": "Điện lực Phú Quốc",
+      "targetUnits": [
+        "Điện lực Phú Quốc"
+      ],
+      "date": "2026-12-30",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "area": "Một phần khu phố Đường Bào Dương Tơ, ĐK Phú Quốc, tĩnh An Giang",
+      "changeType": "new",
+      "status": "queued",
+      "createdAt": "2026-12-29T00:53:36.252Z"
     }
   ]
 }
