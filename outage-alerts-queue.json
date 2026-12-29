@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:53:36.252Z",
+  "updatedAt": "2026-12-29T11:34:35+07:00",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -10938,8 +10938,9 @@
       "endTime": "09:00",
       "area": "Thành phố Đồng Nai: Một phần ấp Thái Hiệp Thành - xã Long Phước",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T00:53:36.252Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T00:53:36.252Z",
+      "sentAt": "2026-12-29T11:34:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Th-nh-2026-12-30-07-30-17-00",
@@ -11002,8 +11003,9 @@
       "endTime": "16:00",
       "area": "Một phần Khu phố Phú Hội - Phường Nhơn Trạch, TP Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T00:53:36.252Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T00:53:36.252Z",
+      "sentAt": "2026-12-29T11:34:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Nh-n-Tr-ch-2026-12-30-08-00-11-30",
@@ -11034,8 +11036,9 @@
       "endTime": "16:00",
       "area": "Một phần ấp Cây Gáo thuộc xã Bàu Hàm; Một; phần các khu phố Sông Trầu 1, khu phố Sông Trầu 2, khu phố Sông Trầu 3 thuộc phường Trảng Bom, TP. Đồng Nai",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T00:53:36.252Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T00:53:36.252Z",
+      "sentAt": "2026-12-29T11:34:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2026-12-29-07-30-23-59",
@@ -11050,8 +11053,9 @@
       "endTime": "23:59",
       "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T00:53:36.252Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T00:53:36.252Z",
+      "sentAt": "2026-12-29T11:34:35+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2026-12-30-00-00-23-59",

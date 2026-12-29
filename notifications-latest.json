@@ -1,9 +1,25 @@
 {
   "ok": true,
   "source": "github-snapshot",
-  "updatedAt": "2026-12-29T04:59:24+07:00",
-  "count": 402,
+  "updatedAt": "2026-12-29T11:34:35+07:00",
+  "count": 403,
   "items": [
+    {
+      "id": "auto-outage-dien-luc-trang-bom-2026-12-29",
+      "title": "Hôm nay cúp điện · Điện lực Trảng Bom",
+      "body": "Điện lực Trảng Bom có lịch ngừng cung cấp điện: 08:00 - 16:00.",
+      "targetUnits": [
+        "Điện lực Trảng Bom"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-29T11:34:35+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-29T11:34:35+07:00",
+      "channel": "outage",
+      "date": "2026-12-29"
+    },
     {
       "id": "auto-outage-dien-luc-dong-xoai-2026-12-29",
       "title": "Hôm nay cúp điện · Điện lực Đồng Xoài",
