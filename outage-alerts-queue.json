@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:16:53+07:00",
+  "updatedAt": "2026-12-31T02:03:39+07:00",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -11014,8 +11014,9 @@
       "endTime": "14:00",
       "area": "- Mã trạm - tên trạm: 030200454 - 477/487/25 LỘC NAM - Mã trạm - tên trạm: 030200402 - 477/488/1 LỘC NAM - Mã trạm - tên trạm: 030280806 - 477/511/11 Lộc Nam",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T20:39:19.233Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T20:39:19.233Z",
+      "sentAt": "2026-12-31T02:03:39+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-KI-N-T-NG-2026-12-31-07-30-16-30",
@@ -11030,8 +11031,9 @@
       "endTime": "16:30",
       "area": "Đường Lê Lợi, Khu Phố 5, Phường Kiến Tường, tỉnh Tây Ninh.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-26T20:39:19.233Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T20:39:19.233Z",
+      "sentAt": "2026-12-31T02:03:39+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-Kh-nh-2026-12-30-07-00-17-00",
@@ -11351,8 +11353,9 @@
       "endTime": "23:59",
       "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T00:53:36.252Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T00:53:36.252Z",
+      "sentAt": "2026-12-31T02:03:39+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2027-01-01-00-00-23-59",
