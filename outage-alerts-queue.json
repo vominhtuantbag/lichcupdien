@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:36:31.384Z",
+  "updatedAt": "2026-12-30T10:16:53+07:00",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -11464,8 +11464,9 @@
       "endTime": "16:00",
       "area": "Thành phố Đồng Nai: Một phần ấp Sa Cá, ấp Bàu Tre - xã Bình An",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T22:36:31.383Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T22:36:31.383Z",
+      "sentAt": "2026-12-30T10:16:53+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-30-08-00-17-00",
@@ -11480,8 +11481,9 @@
       "endTime": "17:00",
       "area": "01 phần phường Long Bình",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T22:36:31.383Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T22:36:31.383Z",
+      "sentAt": "2026-12-30T10:16:53+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-30-10-00-11-00",
@@ -11496,8 +11498,9 @@
       "endTime": "11:00",
       "area": "01 phần phường Long Bình",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T22:36:31.383Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T22:36:31.383Z",
+      "sentAt": "2026-12-30T10:16:53+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Long-B-nh-2026-12-30-14-30-15-00",
@@ -11512,8 +11515,9 @@
       "endTime": "15:00",
       "area": "01 phần phường Long Bình",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T22:36:31.383Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T22:36:31.383Z",
+      "sentAt": "2026-12-30T10:16:53+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-T-y-Ninh-I-N-L-C-C-N-GIU-C-2027-01-03-08-00-16-30",
@@ -11544,8 +11548,9 @@
       "endTime": "15:00",
       "area": "-Tổ 14, 15 ấp Bình Thành xã Giồng Trôm",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T22:36:31.384Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T22:36:31.384Z",
+      "sentAt": "2026-12-30T10:16:53+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-C-Mau-i-n-l-c-B-c-Li-u-2026-12-30-09-00-14-30",
@@ -11560,8 +11565,9 @@
       "endTime": "14:30",
       "area": "Ấp Cái Tràm, Phước Thạnh - xã Hòa Bình.",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T22:36:31.384Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T22:36:31.384Z",
+      "sentAt": "2026-12-30T10:16:53+07:00"
     }
   ]
 }

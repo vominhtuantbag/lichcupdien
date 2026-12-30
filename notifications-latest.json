@@ -1,9 +1,25 @@
 {
   "ok": true,
   "source": "github-snapshot",
-  "updatedAt": "2026-12-30T02:38:47+07:00",
-  "count": 498,
+  "updatedAt": "2026-12-30T10:16:53+07:00",
+  "count": 499,
   "items": [
+    {
+      "id": "auto-outage-dien-luc-long-binh-2026-12-30",
+      "title": "Hôm nay cúp điện · Điện lực Long Bình",
+      "body": "Điện lực Long Bình có lịch ngừng cung cấp điện: 08:00 - 17:00, 10:00 - 11:00, 14:30 - 15:00.",
+      "targetUnits": [
+        "Điện lực Long Bình"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2026-12-30T10:16:53+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2026-12-30T10:16:53+07:00",
+      "channel": "outage",
+      "date": "2026-12-30"
+    },
     {
       "id": "auto-outage-dien-luc-dong-xoai-2026-12-30",
       "title": "Hôm nay cúp điện · Điện lực Đồng Xoài",
