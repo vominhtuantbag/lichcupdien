@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:27:51+07:00",
+  "updatedAt": "2027-01-01T02:31:31+07:00",
   "items": [
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-ng-Xo-i-2026-12-29-07-30-08-10",
@@ -11065,8 +11065,9 @@
       "endTime": "13:00",
       "area": "- Mất điện khách hàng Công Ty TNHH Ever Young",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-27T21:16:01.537Z"
+      "status": "sent",
+      "createdAt": "2026-12-27T21:16:01.537Z",
+      "sentAt": "2027-01-01T02:31:31+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-ng-Nai-i-n-l-c-Tr-ng-Bom-2026-12-28-08-00-16-00",
@@ -11370,8 +11371,9 @@
       "endTime": "23:59",
       "area": "T3013(ĐD473ĐMI)_CÔNG TY TNHH ĐẦU TƯ CHĂN NUÔI HƯNG PHÚ",
       "changeType": "new",
-      "status": "queued",
-      "createdAt": "2026-12-29T00:53:36.252Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T00:53:36.252Z",
+      "sentAt": "2027-01-01T02:31:31+07:00"
     },
     {
       "id": "outage-alert-C-ng-ty-i-n-l-c-L-m-ng-i-n-l-c-k-Mil-2027-01-02-00-00-23-59",

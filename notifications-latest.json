@@ -1,9 +1,25 @@
 {
   "ok": true,
   "source": "github-snapshot",
-  "updatedAt": "2026-12-31T10:27:51+07:00",
-  "count": 499,
+  "updatedAt": "2027-01-01T02:31:31+07:00",
+  "count": 500,
   "items": [
+    {
+      "id": "auto-outage-dien-luc-long-khanh-2027-01-01",
+      "title": "Hôm nay cúp điện · Điện lực Long Khánh",
+      "body": "Điện lực Long Khánh có lịch ngừng cung cấp điện: 07:00 - 13:00.",
+      "targetUnits": [
+        "Điện lực Long Khánh"
+      ],
+      "audience": "all",
+      "priority": "urgent",
+      "scheduledAt": "2027-01-01T02:31:31+07:00",
+      "deepLink": "/search",
+      "status": "sent",
+      "sentAt": "2027-01-01T02:31:31+07:00",
+      "channel": "outage",
+      "date": "2027-01-01"
+    },
     {
       "id": "auto-outage-dien-luc-long-binh-2026-12-30",
       "title": "Hôm nay cúp điện · Điện lực Long Bình",
